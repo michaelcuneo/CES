@@ -1,0 +1,32 @@
+name: Publish Self-Booking Portal IT Handover PDF
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/IT-Notes/Self-Booking-Portal-IT-Handover-source.txt'
+      - 'scripts/publish_self_booking_it_pdf.py'
+      - '.github/workflows/publish-self-booking-it-pdf.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install reportlab
+      - run: python scripts/publish_self_booking_it_pdf.py
+      - name: Commit PDF only when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/docs/Self-Booking-Portal-IT-Functional-Handover.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish Self-Booking Portal IT handover PDF"
+            git push
+          fi

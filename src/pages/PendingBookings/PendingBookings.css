@@ -1,0 +1,60 @@
+.pending-row-action-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.pending-row-actions .pending-welfare-button[aria-pressed="true"],
+.pending-drawer-actions .pending-welfare-button[aria-pressed="true"] {
+  color: #176b4e;
+  background: #eaf6ef;
+  border-color: #badcc8;
+}
+
+.pending-row-actions .pending-safety-button[aria-pressed="true"],
+.pending-drawer-actions .pending-safety-button[aria-pressed="true"] {
+  color: #a32929;
+  background: #fff0ee;
+  border-color: #efc5c5;
+}
+
+
+/* Reuse Confirmed Bookings pastel action colours and pressed-down interactions. */
+.pending-row-action-buttons button,
+.pending-drawer-actions button {
+  border:1px solid #d7e5f0;border-radius:10px;
+  background:#f6faff;color:#193c5b;font-weight:650;
+  box-shadow:0 2px 0 #c4d7e6;cursor:pointer;
+  transition:transform .15s ease,background .15s ease,box-shadow .15s ease,border-color .15s ease;
+}
+.pending-row-action-buttons .pending-no-show-button,
+.pending-drawer-actions .pending-no-show-button {background:#fff5ef;border-color:#f4d6bf;}
+.pending-row-action-buttons .pending-rebook-button,
+.pending-drawer-actions .pending-rebook-button {background:#edf5ff;border-color:#cbdff9;}
+.pending-row-action-buttons .pending-welfare-button,
+.pending-drawer-actions .pending-welfare-button {background:#f5efff;border-color:#dfcff5;}
+.pending-row-action-buttons .pending-safety-button,
+.pending-drawer-actions .pending-safety-button {background:#edf9f3;border-color:#c6e7d4;}
+.pending-row-action-buttons .pending-cancel-button,
+.pending-drawer-actions .pending-cancel-button {background:#fff5ef;border-color:#f4d6bf;}
+.pending-drawer-actions .pending-confirm-button{background:#edf9f3;border-color:#c6e7d4;}
+.pending-row-action-buttons button:hover:not(:disabled),
+.pending-drawer-actions button:hover:not(:disabled) {
+  transform:translateY(2px);filter:saturate(1.12);
+  box-shadow:inset 0 3px 8px #1b405f23;border-color:#8badc8;
+}
+.pending-row-action-buttons button:active:not(:disabled),
+.pending-drawer-actions button:active:not(:disabled) {
+  transform:translateY(3px) scale(.99);box-shadow:inset 0 4px 9px #173f5a33;
+}
+.pending-row-action-buttons button[aria-pressed="true"],
+.pending-drawer-actions button[aria-pressed="true"] {
+  outline:2px solid #377aa9;outline-offset:-2px;
+  box-shadow:inset 0 3px 8px #14517a22;
+}
+.pending-row-action-buttons button:disabled,
+.pending-drawer-actions button:disabled{opacity:.48;cursor:not-allowed;box-shadow:none;}
+@media(prefers-reduced-motion:reduce){
+ .pending-row-action-buttons button,.pending-drawer-actions button{transition:none;transform:none!important;}
+}

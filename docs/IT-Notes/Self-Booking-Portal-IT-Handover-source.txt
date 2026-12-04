@@ -1,0 +1,596 @@
+                                                   CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+FUNCTIONAL REQUIREMENTS & TECHNICAL HANDOVER
+
+
+Self-Booking Portal
+Client Engagement System | Financial Counselling Service
+
+Version 1.0 • Prepared 18 November 2026 • Current prototype review
+
+
+Executive overview
+The Self-Booking Portal is a controlled appointment-access function inside the Client Engagement System. It is
+designed to reduce the amount of admin in booking clients. Only those selected sessions, once validated
+against notice, calendar, capacity, weekday and access rules, appear through a client-facing link. A completed
+client request is recorded as a Confirmed appointment for staff to manage.
+
+
+What IT must understand immediately
+     The empty space in Outlook is not public appointment availability. A specific FC-authorised slot must be
+      released first.
+     Each visible start time represents a 60-90-minute appointment slots
+     Both staff-created active appointments and self-booked appointments consume the same per-FC daily
+      capacity.
+     A Pending booking reserves capacity; a Cancelled or No Show outcome does not. Confirmed and Attended
+      also count in the current demo rules.
+     A client may not create a second active self-booking while one Pending or Confirmed self-booking exists;
+      separately, staff can block portal access.
+     Active Conflict of Interest (COI) matches must prevent client self-booking and prompt staff review without
+      disclosing the internal reason.
+     Current data, client identity and settings live in one browser. Microsoft identity, Outlook/Graph, SMS
+      delivery, shared secure storage and production-grade identity checks are future IT work.
+
+
+1. Service objective and expected outcomes
+Financial counselling clients may have difficulty attending, returning calls or finding an appointment. The portal
+gives clients a low-friction path to a staff-approved time without giving them power to browse or alter the entire
+practitioner calendar. The function aims to support timely engagement while protecting working capacity and
+practitioner boundaries.
+
+     Give clients a simple mobile-friendly, repeatable booking link.
+     Enable the FC to decide exactly which times are released.
+     Prevent double booking, over-capacity and bookings inside the minimum notice period.
+     Create an immediate visible Confirmed appointment, ready for staff action.
+     Maintain controlled restrictions for repeat misuse, existing appointments and COI.
+     Support meaningful evaluation of released supply, booking use, attendance and follow-up.
+     Provide auditability for who published/withdrew times and how booking status changed.
+
+
+1.1 Roles and responsibilities
+    Role                                                    Authority / responsibility
+
+                                                            View eligible released times; provide identifying
+    Client                                                  details; request one permitted self-booking. Cannot
+                                                            see practitioner calendar or internal COI reasons.
+
+    Financial counsellor                                    Choose and withdraw release times; manage
+                                                            subsequent appointment status; set per-user
+
+                        Self-Booking Portal • Functional specification • November 2026 | 1
+
+                                                   CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+                                                             preferences; review exceptions.
+                                                             Approve service rules, limits, restrictions, escalation
+ Service lead / authorised manager
+                                                             and reporting governance.
+                                                             Implement authenticated identity, central storage,
+ IT / security                                               Outlook/Graph sync, SMS supplier, transactional
+                                                             booking, audit and access control.
+                                                             Validate workflow intent, language, reporting
+ Project lead / subject matter expert
+                                                             measures, acceptance criteria and user testing.
+
+
+1.2 Functional boundaries
+Included in the intended design: staff availability selection, released-slot controls, client booking page, matching
+and restrictions, confirmation into the booking record, reporting and integration hooks. Excluded: counselling
+notes, financial hardship information, case plans, emergency response, clinical triage and replacing the existing
+CRM.
+
+
+2. Location in the application and entry points
+Staff navigation: Self-Booking Portal in the sidebar, if enabled for display. The title opens links for Self-Booking
+Settings, Block Client Access, Client Engagement Report and Slot Availability & Usage Report. These are workflow
+shortcuts, not separate databases.
+
+Other entry points: Settings → Self-Booking Portal; Reporting → Self-Booking Client Engagement and Self-
+Booking Slot Availability & Usage; the staff-facing shareable-link panel; and the client demonstration route /self-
+booking/book.
+
+The sidebar visibility toggle only hides the staff navigation item. It must not be confused with turning off the
+public booking service. Those settings are distinct.
+
+3. Staff workflow: releasing and managing sessions
+
+1.   FC opens Self-Booking Portal and confirms their own schedule and active appointment load.
+2.   FC uses Settings to select permitted weekdays, daily capacity, minimum notice and outer booking window;
+     enables the client portal only when ready.
+3.   FC chooses a Day or Week calendar view. Staff see start-time candidates on half-hour increments from 09:00
+     to 15:00.
+4.   For each candidate, the system checks eligible date/weekday, active booking conflicts, release overlaps and
+     daily capacity. Booked slots appear as booked; disallowed candidates are not offered for release.
+5.   FC clicks a permissible start time; that exact date/time becomes a released 90-minute session, available
+     publicly only if the portal is enabled and all other rules remain true.
+6.   FC can click the released slot again or use Withdraw from the availability summary to remove an unbooked
+     released slot. Once booked, management moves to Confirmed Bookings.
+7.   FC copies the reusable client link or previews the client page. The link itself does not confer additional
+     booking rights.
+8.   Staff monitor Confirmed self-booked count, review booking details, and manage attendance, cancellation,
+     no-show and welfare/rebooking elsewhere in the application.
+
+
+3.1 Staff summary counters
+ Counter                                 Meaning                                 Important limitation
+
+                                         Count of future, released,
+                                         unbooked, valid 90-minute
+                                                                                 Not total empty Outlook hours;
+ Available                               sessions; the staff preview may
+                                                                                 not completed bookings.
+                                         show these even when the public
+                                         portal is paused.
+
+
+                       Self-Booking Portal • Functional specification • November 2026 | 2
+
+                                                  CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+                                        Self-booked appointments in
+                                                                              Not identical to all-time self-
+                                        Confirmed or Attended status
+ Confirmed self-booked                                                        booking volume or report-period
+                                        within the chosen Day/Week
+                                                                              booked count.
+                                        summary period.
+
+
+3.2 Day/Week and availability summary controls
+The Day/Week calendar view controls the slot-selection date presentation. Separately, clicking the Available
+counter opens a summary with Day, Week and View all modes. The Day availability summary displays up to two
+available dates side by side and pages by two dates to minimise excessive scrolling; Week shows the selected
+available week, and View all shows all currently eligible released times.
+
+The summary supports direct Withdraw actions. Its previous/next controls are grouped close to the date range
+for reduced mouse movement. The Confirmed self-booked counter opens a client/time listing and a shortcut to
+Confirmed Bookings.
+
+
+3.3 Release and withdrawal history
+The prototype records release events and withdrawal timestamps. Withdrawing and later publishing the same
+time is a new release event, not a rewrite of the previous record. Legacy records may carry “date unknown”
+because their original publish time was not captured. Production requires actor, tenant, FC, timestamps and
+outcome tracking in an immutable audit log.
+
+
+3.4 Preserving existing bookings
+Withdrawing a public slot must NOT cancel an existing Confirmed appointment. In the current staff view, a
+released slot overlapping a booking is protected, and the FC is directed to manage that appointment in
+Confirmed Bookings. Production must use a state machine rather than merely deleting a calendar item. This can
+be revisited
+
+
+4. Complete setting-by-setting specification
+The following describes the controls available in the staff Portal settings panel and/or Settings → Self-Booking
+Portal. The production application must keep the shared options consistent across both screens.
+
+
+SB-SET-01 Enable client self-booking
+Control and default: Off by default. Toggle allows/disallows public booking requests.
+
+Expected behaviour: Off: no client-available slots; existing Confirmed bookings remain intact. Staff may still view
+release intentions.
+
+IT delivery consideration: Per-FC or service-level authorisation; explicit pause reason/audit recommended.
+
+
+SB-SET-02 Available weekdays
+Control and default: Five checkboxes: Monday, Tuesday, Wednesday, Thursday and Friday. Default all five.
+
+Expected behaviour: Only selected weekdays pass the eligibility check. No Saturday/Sunday option in the present
+design.
+
+IT delivery consideration: Store against individual FC; do not accidentally apply one FC’s days to another.
+
+
+SB-SET-03 Minimum booking notice
+Control and default: Dropdown 1–14 calendar days. Default 3.
+
+Expected behaviour: Earliest date = local current date + notice days; e.g. Monday +3 days = Thursday (subject to
+weekday).
+
+IT delivery consideration: Use the FC’s correct Australian service timezone and a defined midnight policy.
+                      Self-Booking Portal • Functional specification • November 2026 | 3
+
+                                                   CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+SB-SET-04 Booking window
+Control and default: Numeric 1–14 calendar days; shortcuts “1 week” = 7, “2 weeks” = 14. Default 14.
+
+Expected behaviour: Latest client-eligible date = current date + window days, inclusive. If notice > window, no
+eligible dates; show warning.
+
+IT delivery consideration: Validate server-side. Do not silently change contradictory user choices.
+
+
+SB-SET-05 Daily appointment limit
+Control and default: Dropdown values 2 (recommended/default), 3, 4.
+
+Expected behaviour: One shared FC daily capacity covering active staff-created and self-booked bookings plus
+unbooked released sessions.
+
+IT delivery consideration: Authenticated per-FC isolation and atomic cap check are mandatory.
+
+
+SB-SET-06 Request automatic reminders
+Control and default: On by default in current demo.
+
+Expected behaviour: Stores a reminder intention on confirmed self-bookings; no live message is sent.
+
+IT delivery consideration: Integrate approved SMS/communication service, consent, status, retries and delivery
+log.
+
+
+SB-SET-07 Reminder timing
+Control and default: Dropdown 1 day before (default), 2 days before, 1 week before. Disabled if reminders off.
+
+Expected behaviour: Stores a relative reminder schedule preference. No job scheduler currently executes it.
+
+IT delivery consideration: Schedule server-side at booking time, handle changes/cancellations, after-hours and
+timezone.
+
+
+SB-SET-08 Show Self-Booking Portal in sidebar
+Control and default: On by default.
+
+Expected behaviour: Hides/shows staff-side navigation only; does not pause public booking.
+
+IT delivery consideration: Retain route security independently of sidebar visibility.
+
+
+SB-SET-09 Block client access: service phone and email
+Control and default: Optional saved booking phone and booking email.
+
+Expected behaviour: Displayed as staff-contact alternatives for clients who cannot self-book. No contact values
+are assumed.
+
+IT delivery consideration: Approved verified service contacts; validation and centrally managed deployment.
+
+
+SB-SET-10 Restrict client
+Control and default: Enter full name + mobile (required); DOB and internal reason optional. Existing self-booked
+client picker available.
+
+Expected behaviour: Creates a browser-local restriction and prevents online booking when the identity rule
+matches. Does not prevent staff arranging appropriate support.
+
+IT delivery consideration: Access-controlled reason, audited restriction/unrestriction, false-positive review.
+
+
+SB-SET-11 Restore client access
+Control and default: Button beside restricted client.
+
+                       Self-Booking Portal • Functional specification • November 2026 | 4
+
+                                                  CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+Expected behaviour: Removes the browser-local individual restriction; the one-active-appointment and COI
+checks still apply.
+
+IT delivery consideration: Restrict who may restore; preserve the history rather than silently erasing it.
+
+
+SB-SET-12 Reset sidebar order
+Control and default: Button in Self-Booking Settings.
+
+Expected behaviour: Restores default nav order in the browser.
+
+IT delivery consideration: UI preference only; no booking impact.
+
+
+SB-SET-13 Shareable link / Copy / Preview
+Control and default: Reusable URL to /self-booking/book.
+
+Expected behaviour: Link does not expire by itself; available times change as FC releases, books or withdraws
+sessions.
+
+IT delivery consideration: Actual public endpoint, secure token approach if required, stable deployment URL, no
+browser-local dependency.
+
+
+SB-SET-14 Show / Minimise staff panels
+Control and default: Calendar availability, Portal settings and Shareable link panels.
+
+Expected behaviour: Each panel’s collapsed state persists locally.
+
+IT delivery consideration: Personal visual preference only; must not affect rule enforcement.
+
+
+
+
+                      Self-Booking Portal • Functional specification • November 2026 | 5
+
+                                                    CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+6. Business rules (authoritative intended behaviour)
+SB-BR-01 Staff-selected availability
+
+Only deliberately released 90-minute sessions become public. Free Outlook space must never be auto-published
+without explicit FC consent.
+
+Implementation boundary: Demo uses released-slot records, not Outlook free/busy.
+
+SB-BR-02 Time grid and duration
+
+Staff may select starts from 09:00 through 15:00 on half-hour steps, Monday–Friday; each selected start reserves
+90 minutes. A 15:00 start therefore finishes at 16:30.
+
+Implementation boundary: Actual service opening hours and the permissible final end time require service-
+owner confirmation before deployment.
+
+SB-BR-03 Date eligibility
+
+An offered date must be selected in the FC’s weekdays, fall on a weekday, be no earlier than minimum notice and
+no later than the booking window.
+
+Implementation boundary: Practice mode uses fixed fictional October–December 2026 dates to support testing
+and is not a production calendar.
+
+SB-BR-04 Maximum daily capacity
+
+Default two appointments per FC per day; optionally three/four. Count Pending, Confirmed and Attended
+bookings irrespective of source, plus released unbooked sessions when determining release capacity. Do not
+count Cancelled or No Show bookings as active capacity.
+
+Implementation boundary: The current single-user demo does not enforce independent capacity for multiple
+authenticated staff members.
+
+SB-BR-05 No overlapping bookings or releases
+
+Reject any 90-minute release that overlaps an active appointment or another released 90-minute session.
+Overlaps are intervals, not just identical start times.
+
+Implementation boundary: Demo checks application bookings only; no live Outlook events.
+
+SB-BR-06 Public slot visibility
+
+Show only released, unbooked, date-eligible, capacity-eligible and conflict-free starts, and only when the portal is
+enabled.
+
+Implementation boundary: A public link on another browser cannot currently share local release records.
+
+SB-BR-07 Final atomic recheck
+
+Immediately before committing a booking, revalidate the exact slot, date, capacity, COI, identity restrictions and
+all Outlook/internal conflicts within one transaction. If no longer available, decline without creating any
+appointment.
+
+Implementation boundary: Browser checks are not atomic or sufficient for concurrent users.
+
+SB-BR-08 Confirmed booking outcome
+
+Successful self-booking is saved as Confirmed with origin “Client Self-Booking”, FC/site, client fields, date/time
+and 90-minute duration. It must appear in Confirmed Bookings for subsequent lifecycle actions.
+
+Implementation boundary: Demo uses a fixed practitioner and site; production must derive these from the
+released slot.
+
+SB-BR-09 One active self-booking per client
+
+Do not permit another self-booking if the same person already has Pending or Confirmed self-booking. After
+staff record Attended, No Show or Cancelled, a later booking may be allowed unless separately restricted.
+
+                       Self-Booking Portal • Functional specification • November 2026 | 6
+
+                                                   CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+Implementation boundary: Demo identity matching uses name/mobile/DOB in local storage; central identity
+resolution is required.
+
+SB-BR-10 Individual client restriction
+
+Staff may restrict the online booking channel for a named client with matching identifiers. Restriction must not
+constitute a denial of financial counselling itself; offer a telephone/email contact pathway.
+
+Implementation boundary: Current demo restriction removal loses the historical entry; production must audit
+restriction events.
+
+SB-BR-11 Conflict of Interest (COI)
+
+Any active COI match blocks public self-booking and requests staff review; never display the internal COI reason
+to the client. Staff booking override decisions require a reason and audit history in the COI Register.
+
+Implementation boundary: COI data is a new browser-local prototype module; IT must validate matching and
+ownership.
+
+SB-BR-12 Cancellation / no-show capacity
+
+A genuine Cancelled or No Show booking frees capacity; however a slot may reappear publicly only if specifically
+released and still eligible against notice/window, calendar and security. Do not auto-publish arbitrary empty
+time.
+
+Implementation boundary: Status calculations and cancellation reconciliation require end-to-end verification.
+
+SB-BR-13 Booked slot protection
+
+After a released slot becomes a booking, its calendar hold/appointment remains protected and must be
+managed through Confirmed Bookings. Withdraw is for unbooked release supply, not cancellation of an existing
+appointment.
+
+SB-BR-14 Portal pause
+
+Disabling the portal removes new client booking capability without cancelling saved appointments or deleting
+release history.
+
+SB-BR-15 Reminders
+
+Reminders are optional and based on a chosen relative timing, but only after approved communications and
+consent processing. An intended reminder is not proof of an SMS sent or delivered.
+
+SB-BR-16 History and accountability
+
+Record release, withdrawal, re-release, booking, cancellation, override and restriction decisions with acting user,
+timestamps, before/after state and cause; retain auditable originals.
+
+SB-BR-17 Access and tenancy
+
+Every release and booking belongs to one authenticated FC, with site/organisation scoping. No staff member’s
+cap or Outlook busy time should be unintentionally pooled with another FC.
+
+SB-BR-18 Private client fields
+
+DOB/address are optional; ensure data minimisation and prevent disclosing other clients’ identities, COI
+reasons, restriction history or full calendar details through public interfaces.
+
+
+
+
+                       Self-Booking Portal • Functional specification • November 2026 | 7
+
+                                                         CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+7. Status mapping, exception handling and cross-tab effects
+    State/event                            Portal and capacity consequence           Where staff act
+
+                                           Counts as reserved release
+    Released / unbooked                    capacity; visible to client if eligible   Self-Booking staff calendar
+                                           and enabled.
+                                           Consumes capacity and blocks
+    Pending staff booking                                                            Pending Bookings
+                                           overlap; not a public self-booking.
+                                           Consumes capacity; public slot no
+    Confirmed self-booking                                                           Confirmed Bookings
+                                           longer open.
+                                           Current daily counter retains
+    Attended                               occupied session; separate session        Confirmed / reporting
+                                           outcome/reporting.
+                                           No longer consumes active daily
+    Cancelled                              capacity; original booking still          Bookings management
+                                           retained for history.
+                                           No longer consumes active daily
+    No Show                                capacity; triggers welfare/re-            No Show / Welfare
+                                           engagement rules elsewhere.
+                                           Stop new client bookings; do not
+    Portal paused                                                                    Portal settings
+                                           cancel existing.
+                                           Block public booking, prompt
+    COI match                                                                        COI Register
+                                           private staff review.
+                                           Refuse another self-booking until
+    Active duplicate                                                                 Client contact / staff review
+                                           first has final status.
+                                           Refuse online booking; show               Self-Booking Settings → Block
+    Restricted client
+                                           service contact.                          client access
+
+
+7.1 Exceptions to define for production
+     Client holds multiple phones, shared family mobile or changes surname; provide an authorised false-
+      positive review, not a silent denial of service.
+     Two clients select the last free time simultaneously; only one transaction may succeed.
+     Graph calendar becomes unavailable during release or booking; fail safely and do not falsely confirm a
+      session.
+     External Outlook user edits or deletes a held/booked appointment; reconcile, notify staff, retain audit and
+      protect the client booking.
+     FC changes the booking window or weekdays after releasing future times; previously released records must
+      be preserved but non-eligible dates must not be publicly bookable.
+     FC raises or lowers daily limit while appointments and future releases exist; retain booked commitments and
+      warn about affected remaining release supply.
+     Minimum notice exceeds outer booking window; warn clearly and present zero bookable dates.
+     Client cancels inside/outside notice or window; capacity may free but only an explicitly released, valid slot
+      can return to the client portal.
+     Reminder setting is switched off after an appointment is booked; IT must decide whether already queued
+      reminders cancel automatically.
+     Client’s location/timezone differs from FC’s; all released time and notifications must reflect the FC’s calendar
+      timezone.
+
+
+
+
+                        Self-Booking Portal • Functional specification • November 2026 | 8
+
+                                                   CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+
+
+
+9. Microsoft / SMS / security delivery specification
+9.1 Microsoft Entra ID and access control
+Authenticate staff through organisational Microsoft Entra ID. Associate each FC with one or more approved sites
+and calendars. Scope records, settings, releases and capacity per individual FC. Limit administrative policy
+changes to authorised roles. Recheck rights server-side; hiding a navigation tab does not authorise or restrict
+data access.
+
+
+9.2 Outlook / Microsoft Graph calendar
+    Use Graph availability to assess true FC busy/free time before allowing a release. Busy non-client meetings
+     must block appointment releases.
+    Create a distinct “FC Client Session Available” hold or equivalent controlled availability state; record the
+     Graph event ID.
+    On successful client confirmation, convert/replace the hold with a booked 90-minute calendar event exactly
+     once.
+    Synchronise reschedule, cancellation, busy/free changes and external changes in both directions.
+    Prevent ghost holds, duplicate events, collisions and accidental deletion of confirmed appointments.
+    Implement retry and reconciliation queues for Graph failures; separate “requested” from “confirmed”
+     actions.
+
+
+9.3 Transaction workflow (minimum)
+9.   Resolve the published slot against the authenticated FC and check it has not been withdrawn.
+10. Verify notice/window/weekday/capacity against current service time and rules.
+11. Check active booking and restriction/COI rules using centrally persisted identity records.
+12. Recheck Outlook busy/free and lock the candidate interval against concurrent requests.
+13. Atomically create the confirmed booking and transition the slot state, with a unique idempotency key.
+14. Update/confirm the calendar event, resolve failures consistently and log reconciliation work.
+15. Only then display a reliable success state and queue permitted communications.
+
+
+9.4 SMS and client communication
+Implement the approved SMS provider only after privacy, template, sender-ID and consent decisions. Capture
+requested, queued, sent, delivered and failed as distinct states. Respect contact preferences, avoid unnecessary
+identifying or hardship information in the message, and handle cancellation/reschedule. Use the configured 1-
+day, 2-day or 1-week reminder options.
+
+
+9.5 Privacy, security and resilience
+    Encryption in transit and at rest; Australian privacy/legal requirements and organisational records policies.
+    Minimal client data on the public form; staff-only restriction and COI reasons.
+    Server-side validation, rate limiting, anti-automation controls, bot protection and monitoring.
+    Immutable audit log, user identity, retention schedule and protected backup/restore.
+    Accessible responsive interface including keyboard-only navigation and clear error messages.
+    Maintain performance under multiple concurrent users, with timezone-safe calendar arithmetic.
+
+
+10. Evaluation and reporting
+Two distinct report families exist; their numbers must not be conflated. The booking portal’s on-screen
+“Available” summary is a current-state snapshot, while the reports can analyse historical periods.
+
+
+                       Self-Booking Portal • Functional specification • November 2026 | 9
+
+                                                  CLIENT ENGAGEMENT SYSTEM | IT FUNCTIONAL HANDOVER
+
+10.1 Self-Booking Client Engagement Report
+Purpose: quantify client use of the self-booking pathway and subsequent appointment/contact outcomes, not
+merely number of released appointments. The current report includes Overview, Pending, Confirmed, Attended,
+No Show, Client Sessions and Attendance Outcomes views; appointment/first-versus-repeat and
+welfare/safety/rebooking filters; staff and time-period filtering; and comparison/CSV and three print-format
+options where available.
+
+Definitions to preserve: origin is “Client Self-Booking”; count actual booking records; identify a repeat only with
+supported client identity/session history; a later appointment by itself is not evidence of completed rebooking.
+Where welfare or safety follow-up is recorded, separate those activities from attendance outcomes.
+
+
+10.2 Self-Booking Slot Availability & Usage Report
+Purpose: quantify the supply of FC-released 90-minute sessions and their outcomes. The report distinguishes
+published/released supply, open/unbooked, expired/unbooked, withdrawn, unavailable or unverified release
+and client-cancelled bookings. The implementation includes an Overview plus detailed extra registers and CSV
+exports. The historical release log must distinguish an original release from withdrawal and later republication.
+
+
+10.3 Report period, format and evidence
+Day, Week, Month, 3 Months, 6 Months, Year and Custom ranges are available in the report component. Reports
+should display a complete “Reporting Period: [start] – [end]” label, scope and definitions; maintain a detailed
+register, visual charts and pictograph formats with consistent A4 styling. Some PDF format options have been
+recently revised and require print QA.
+
+Counts must remain reconcilable: a release event, an open slot, a confirmed self-booking and an attended
+appointment are different measures. Avoid summing them into a single “total usage” without a carefully defined
+denominator.
+
+
+
+
+                      Self-Booking Portal • Functional specification • November 2026 | 10

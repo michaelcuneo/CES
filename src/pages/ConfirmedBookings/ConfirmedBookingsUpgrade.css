@@ -1,0 +1,80 @@
+/* Confirmed Bookings: reuse SMS title menu and Bookings-style Quick Actions. */
+.confirmed-filter-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:12px 0 16px; }
+.confirmed-filter-bar button, .confirmed-filter-bar input { border:1px solid var(--border,#dbe3ec); border-radius:8px; background:var(--card-bg,#fff); color:var(--text-primary,#233a50); padding:8px 12px; font:inherit; font-size:13px; cursor:pointer; }
+.confirmed-view-switch { display:flex; gap:5px; margin-right:6px; }
+.confirmed-filter-bar button.active { background:var(--primary,#216892); color:#fff; }
+.confirmed-self-booked { display:inline-block; margin-top:5px; border-radius:5px; padding:3px 6px; background:var(--secondary,#eef5f9); color:var(--primary,#216892); font-size:11px; font-weight:700; }
+.confirmed-quick-actions { display:grid; gap:9px; margin-top:14px; }
+.confirmed-action { display:flex; align-items:center; gap:10px; padding:8px; border:1px solid var(--border,#dbe3ec); border-radius:8px; cursor:pointer; }
+.confirmed-action input { flex:none; }
+.confirmed-quick-actions > button { width:100%; }
+.confirmed-quick-actions .booking-demo-note { font-size:12px; color:var(--text-secondary,#667789); line-height:1.45; }
+.confirmed-client-select { text-align:left; }
+
+/* Keep frequent actions together; infrequent actions sit in a short nearby menu. */
+.confirmed-primary-action-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; align-items:start; }
+.confirmed-primary-action-row .confirmed-action { min-width:0; margin:0; }
+.confirmed-more-actions { position:relative; grid-column:1 / -1; }
+.confirmed-more-trigger { width:100%; min-height:38px; }
+.confirmed-more-menu {
+  position:absolute; top:calc(100% + 5px); left:0; right:0; z-index:25;
+  display:grid; gap:6px; padding:9px; background:var(--card-bg,#fff);
+  border:1px solid var(--border,#dbe3ec); border-radius:10px;
+  box-shadow:0 10px 28px rgba(13,43,67,.16);
+}
+@media(max-width:450px) {
+  .confirmed-primary-action-row { grid-template-columns:1fr; }
+}
+
+
+/* Clear, tactile action tiles consistent with the pressable page headings. */
+.confirmed-primary-action-row .confirmed-action {
+  position:relative; border-radius:11px; background:#f6faff; border:1px solid #d7e5f0;
+  box-shadow:0 2px 0 #c4d7e6; color:#193c5b;
+  transition:transform .15s ease,background .15s ease,box-shadow .15s ease,border-color .15s ease;
+}
+.confirmed-primary-action-row .confirmed-action:nth-child(1) {background:#edf9f3;border-color:#c6e7d4;}
+.confirmed-primary-action-row .confirmed-action:nth-child(2) {background:#edf5ff;border-color:#cbdff9;}
+.confirmed-primary-action-row .confirmed-action:nth-child(3) {background:#fff5ef;border-color:#f4d6bf;}
+.confirmed-primary-action-row .confirmed-action:nth-child(4) {background:#f5efff;border-color:#dfcff5;}
+.confirmed-primary-action-row .confirmed-action:hover,
+.confirmed-primary-action-row .confirmed-action:focus-within {
+  transform:translateY(2px); filter:saturate(1.12);
+  box-shadow:inset 0 3px 8px #1b405f23; border-color:#8badc8;
+}
+.confirmed-primary-action-row .confirmed-action:active {transform:translateY(3px) scale(.99);box-shadow:inset 0 4px 9px #173f5a33;}
+.confirmed-primary-action-row .confirmed-action:has(input:checked) {
+  outline:2px solid #377aa9;outline-offset:-2px;box-shadow:inset 0 3px 8px #14517a22;
+}
+.confirmed-more-trigger {transition:transform .15s ease,background .15s ease,box-shadow .15s ease;background:#eaf3fa;}
+.confirmed-more-trigger:hover {transform:translateY(2px);background:#dcebf6;box-shadow:inset 0 3px 8px #1b405f23;}
+.confirmed-more-trigger:active {transform:translateY(3px) scale(.995);}
+.confirmed-more-menu .confirmed-action {background:#f4f8fc;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;}
+.confirmed-more-menu .confirmed-action:hover,.confirmed-more-menu .confirmed-action:focus-within {transform:translateY(2px);background:#e7f1fa;box-shadow:inset 0 3px 7px #1b405f20;}
+.confirmed-more-menu .confirmed-action:active {transform:translateY(3px) scale(.995);}
+.confirmed-more-menu .confirmed-action:has(input:checked){border-color:#438bb8;background:#e2f1fd;}
+@media(prefers-reduced-motion:reduce){.confirmed-primary-action-row .confirmed-action,.confirmed-more-menu .confirmed-action,.confirmed-more-trigger{transition:none;transform:none!important;}}
+
+/* Book Next stays in Confirmed Bookings: select the destination, then a free slot. */
+.confirmed-next-backdrop{position:fixed;inset:0;z-index:1100;background:#102d46a6;display:flex;align-items:center;justify-content:center;padding:16px;}
+.confirmed-next-dialog{width:min(940px,100%);max-height:90vh;overflow:auto;display:grid;gap:14px;padding:20px;}
+.confirmed-next-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;}
+.confirmed-next-heading h3{margin:0 0 4px;}
+.confirmed-next-heading p{margin:0;color:var(--text-secondary,#667789);}
+.confirmed-next-status-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.confirmed-next-status-options button,.confirmed-next-duration button{border:1px solid #b9cddd;border-radius:10px;padding:12px;background:#eff6fc;color:#173f5e;font:inherit;font-weight:700;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;}
+.confirmed-next-status-options button:hover,.confirmed-next-duration button:hover{transform:translateY(2px);box-shadow:inset 0 3px 8px #163e5929;}
+.confirmed-next-status-options button.selected,.confirmed-next-duration button.selected{background:#235e88;color:#fff;}
+.confirmed-next-calendar-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.confirmed-next-duration{display:flex;gap:6px;margin-left:auto;}
+.confirmed-next-duration button{padding:8px;}
+.confirmed-next-calendar-scroll{overflow-x:auto;}
+.confirmed-next-calendar-grid{display:grid;grid-template-columns:95px repeat(5,minmax(115px,1fr));min-width:680px;gap:5px;}
+.confirmed-next-day-heading{background:#eaf2f9;border-radius:7px;padding:10px 5px;text-align:center;}
+.confirmed-next-time-row{display:contents;}
+.confirmed-next-time-row>strong{font-size:12px;padding:12px 4px;text-align:center;align-self:center;}
+.confirmed-next-time-row>button{border:1px solid #d0e1ec;background:#eef7ff;color:#1a527b;border-radius:7px;padding:12px 4px;min-height:42px;cursor:pointer;font-weight:650;transition:transform .12s ease,background .12s ease,box-shadow .12s ease;}
+.confirmed-next-time-row>button:hover:not(:disabled){background:#cbe7fa;transform:translateY(2px);box-shadow:inset 0 3px 6px #154a6929;}
+.confirmed-next-time-row>button:active:not(:disabled){transform:translateY(3px);}
+.confirmed-next-time-row>button:disabled{background:#f1f2f3;color:#9ba5ae;cursor:not-allowed;}
+@media(max-width:600px){.confirmed-next-dialog{padding:12px;}.confirmed-next-status-options{gap:7px;}.confirmed-next-calendar-controls{gap:5px;}}

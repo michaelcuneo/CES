@@ -1,0 +1,311 @@
+/* Targeted enhancements. Existing Bookings layout, typography and colours remain untouched. */
+.booking-heading-actions,.booking-quick-heading { display:flex;align-items:center;justify-content:space-between;gap:9px }
+.booking-quick-heading { position:relative;margin-bottom:10px }
+.booking-quick-heading-toggle { display:flex;align-items:center;justify-content:space-between;width:calc(100% + 40px);margin:-20px -20px 12px;padding:14px 20px;border:0;border-radius:13px 13px 0 0;background:#35205f;color:#fff;text-align:left;transition:transform .15s ease,box-shadow .15s ease; }
+.booking-quick-heading-toggle h3 { margin:0;color:inherit;font:700 17px "Segoe UI",Arial,sans-serif;letter-spacing:.01em; }
+.booking-quick-settings-menu { position:absolute;top:calc(100% + 4px);left:0;z-index:20;display:grid;min-width:190px;padding:5px;border:1px solid var(--border,#dbe3ec);border-radius:9px;background:var(--card-bg,#fff);box-shadow:0 9px 20px #12263b20; }
+.booking-quick-settings-menu button { width:100%;padding:9px 10px;border:0;border-radius:5px;background:transparent;color:var(--text-primary,#183e60);font-size:12px;text-align:left; }
+.booking-quick-settings-menu button:hover,.booking-quick-settings-menu button:focus-visible { background:var(--secondary,#eef5f9); }
+.booking-quick-heading-toggle:focus-visible { outline:2px solid #287eae;outline-offset:2px; }
+@media(max-width:1080px){.booking-quick-actions .booking-quick-heading{grid-column:1/-1;}}
+.booking-menu-wrap { position:relative;display:inline-flex }
+.booking-settings-dot { min-width:34px; min-height:32px; display:inline-flex; align-items:center; justify-content:center; font-size:22px; line-height:1; padding:3px 9px; cursor:pointer }
+.booking-settings-dropdown { position:absolute;top:calc(100% + 4px);right:0;z-index:12;min-width:168px;background:var(--card-bg,#fff);border:1px solid var(--border,#dce6ef);border-radius:9px;box-shadow:0 9px 20px #12263b20;padding:4px }
+.booking-settings-dropdown button { width:100%; text-align:left; padding:10px; font-size:12px; border:0; background:transparent; color:var(--text-primary,#183e60) }
+.booking-settings-dropdown button:hover { background:var(--secondary,#eef5f9) }
+.booking-autofill,.booking-remember { width:100%;justify-content:center;margin:5px 0 12px;font-size:12px }
+.booking-remember { border:1px solid var(--primary,#216892);background:var(--secondary,#eef5f9);color:var(--primary,#216892);font-weight:700 }
+.booking-quick-actions .booking-settings-dot { color:inherit;border:1px solid #ffffff55;background:#ffffff1a }
+.booking-quick-actions .booking-settings-dropdown button { color:var(--text-primary,#183e60) }
+@media(max-width:550px){.booking-heading-actions{flex-wrap:wrap}.booking-settings-dropdown{min-width:150px}}
+
+/* Ergonomic booking form: compact optional details and tactile controls. */
+.booking-pressable-heading { border:1px solid transparent;background:transparent;color:inherit;font:inherit;font-weight:inherit;letter-spacing:inherit;text-align:left;cursor:pointer;padding:8px 12px;margin:-8px -12px;border-radius:12px;display:inline-flex;align-items:center;gap:13px;transition:transform .15s ease,background-color .15s ease,box-shadow .15s ease; }
+.booking-pressable-heading span {font-size:18px;color:#477694;}
+.booking-heading-shortcuts {display:flex;gap:8px;margin-top:9px;}
+.booking-heading-shortcuts button {min-height:34px;}
+.booking-client-history {margin:13px 0;padding:14px;background:#f5f9fc;border:1px solid #d2e2ec;border-radius:12px;}
+.booking-client-history h4 {margin:0 0 10px;color:#224d69;}
+.booking-client-history>div {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:9px 0;border-top:1px solid #dbe6ee;font-size:12px;}
+.booking-client-history span {color:#5c7488;}
+.booking-session-setting {display:flex;align-items:center;gap:8px;padding:10px;color:#264d68;font-size:12px;cursor:pointer;}
+.booking-quick-actions .booking-action {cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease;}
+.booking-quick-actions .booking-save-button,.booking-quick-actions .booking-autofill {transition:transform .14s ease,box-shadow .14s ease;}
+@media(hover:hover) and (pointer:fine) {
+ .booking-pressable-heading:hover {background:#edf5fa;transform:translateY(2px);box-shadow:inset 0 2px 6px #214d6d17;}
+ .booking-quick-actions .booking-action:hover {transform:translateY(2px);background-color:#edf5fa;box-shadow:inset 0 2px 7px #163e591a;}
+ .booking-quick-actions .booking-save-button:hover,.booking-quick-actions .booking-autofill:hover {transform:translateY(2px);box-shadow:inset 0 2px 7px #163e591a;}
+}
+.booking-pressable-heading:active,.booking-quick-actions .booking-save-button:active,.booking-quick-actions .booking-autofill:active {transform:translateY(4px) scale(.99);box-shadow:inset 0 3px 9px #173e5b27;}
+.booking-quick-heading-toggle:active {transform:translateY(3px) scale(.995);box-shadow:inset 0 3px 8px #173e5b27;}
+.booking-quick-actions .booking-action:active {transform:translateY(3px) scale(.995);box-shadow:inset 0 3px 8px #173e5b25;}
+@media(prefers-reduced-motion:reduce){.booking-pressable-heading,.booking-quick-heading-toggle,.booking-quick-actions .booking-action,.booking-quick-actions .booking-save-button,.booking-quick-actions .booking-autofill{transition:none;}}
+
+/* High-contrast, restrained New Client Booking heading only. */
+.booking-form-panel > .panel-heading {
+  background:#f5f9fc;
+  border:1px solid #d9e5ee;
+  border-radius:12px;
+  padding:14px 17px;
+  margin-bottom:17px;
+  box-shadow:none;
+}
+.booking-form-panel > .panel-heading h3 { margin:0 0 7px;font:750 20px/1.3 "Segoe UI",Arial,sans-serif;letter-spacing:-.025em;color:#173c55; }
+.booking-form-panel .booking-pressable-heading {color:#173c55;font:inherit;letter-spacing:inherit;line-height:inherit;}
+.booking-form-panel > .panel-heading .booking-panel-note {color:#476174;font:500 14px/1.5 "Segoe UI",Arial,sans-serif;margin:0;opacity:1;}
+.booking-form-panel .booking-pressable-heading:hover {background:#e6f0f7;}
+
+/* Individually saved field visibility controlled from New Client Booking. */
+.booking-client-field-menu {display:flex;align-items:center;flex-wrap:wrap;gap:7px 12px;padding:11px 12px;margin:10px 0 6px;border:1px solid #d3e2ec;border-radius:11px;background:#fff;}
+.booking-client-field-menu > span {width:100%;font-size:12px;font-weight:700;color:#355c76;}
+.booking-client-field-menu label {display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:6px 10px;border:1px solid #dfebf2;border-radius:8px;background:#f7fafc;color:#284d65;font-size:12px;cursor:pointer;}
+.booking-client-field-menu input {accent-color:#2878a5;width:16px;height:16px;}
+
+/* Searchable existing-client dropdown integrated into Client Name. */
+.booking-client-name-field {position:relative;min-width:0;display:grid;gap:6px;}
+.booking-client-name-field > label {font-weight:650;}
+.booking-client-input-row {display:flex;align-items:stretch;min-width:0;}
+.booking-client-input-row input {flex:1;min-width:0;border-radius:9px 0 0 9px;}
+.booking-client-picker-button {width:43px;min-height:40px;flex:0 0 43px;border:1px solid #c8dbe8;border-left:0;border-radius:0 9px 9px 0;background:#edf5fa;color:#245977;cursor:pointer;font-size:22px;transition:transform .14s ease,background-color .14s ease;}
+.booking-client-picker-button:hover {background:#dcecf7;}
+.booking-client-picker-button:active {background:#bedaea;box-shadow:inset 0 2px 6px #214d6d33;}
+.booking-client-picker-list {position:absolute;top:100%;left:0;right:0;z-index:25;max-height:245px;overflow:auto;padding:5px;border:1px solid #c9dce9;border-radius:10px;background:#fff;box-shadow:0 12px 24px #173d5d30;}
+.booking-client-picker-list button {display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:10px 12px;border:0;border-radius:7px;background:transparent;text-align:left;color:#244b65;cursor:pointer;}
+.booking-client-picker-list button:hover,.booking-client-picker-list button:focus-visible {background:#eaf4fb;}
+.booking-client-picker-list button span {color:#617a8d;font-size:12px;}
+.booking-client-picker-list p {padding:8px 12px;font-size:12px;color:#5b7283;}
+
+/* Bookings header uses a dark-blue theme: keep heading and supporting copy legible. */
+.booking-form-panel > .panel-heading h3,
+.booking-form-panel > .panel-heading .booking-pressable-heading,
+.booking-form-panel > .panel-heading .booking-pressable-heading span { color:#fff !important; }
+.booking-form-panel > .panel-heading .booking-panel-note { color:#eef6ff !important; opacity:1 !important; }
+.booking-form-panel > .panel-heading { background:#173c55 !important; border-color:#315b77 !important; }
+.booking-form-panel .booking-pressable-heading:hover {background:rgba(255,255,255,.12);}
+
+/* CRM paste helper is separate from manual client entry and never blocks typing. */
+.booking-crm-import {grid-column:1/-1;min-width:0;}
+.booking-crm-toggle {display:inline-flex;align-items:center;gap:12px;padding:8px 12px;border:1px solid #ccdeeb;border-radius:9px;background:#f1f7fb;color:#245574;font-size:13px;font-weight:750;cursor:pointer;}
+.booking-crm-toggle:hover {background:#e5f1f8;}
+.booking-crm-toggle:active {transform:translateY(2px);box-shadow:inset 0 2px 6px #17476726;}
+.booking-crm-body {display:grid;gap:9px;margin-top:9px;padding:13px;border:1px solid #d6e4ed;border-radius:12px;background:#f8fbfd;}
+.booking-crm-body label {font-size:13px;font-weight:650;color:#264c67;}
+.booking-crm-body textarea {width:100%;min-height:110px;resize:vertical;font:13px/1.5 inherit;}
+.booking-crm-body button {justify-self:start;}
+.booking-crm-body small {color:#567286;line-height:1.5;}
+.booking-crm-body p {margin:0;font-size:12px;color:#265c74;}
+
+/* Name and CRM paste are adjacent without expanding the everyday booking form. */
+.booking-name-crm-row {display:grid;grid-column:1/-1;grid-template-columns:minmax(0,1.35fr) minmax(180px,.65fr);align-items:start;gap:12px;}
+.booking-name-crm-row .booking-crm-import {grid-column:auto;align-self:end;min-width:0;}
+.booking-name-crm-row .booking-crm-toggle {min-height:41px;}
+.booking-name-crm-row .booking-crm-body {position:relative;z-index:12;}
+@media(max-width:700px){.booking-name-crm-row{grid-template-columns:1fr;}.booking-name-crm-row .booking-crm-import{align-self:start;}}
+
+.booking-address-autocomplete{position:relative;min-width:0;display:grid;gap:5px}
+.booking-address-autocomplete input{width:100%}
+.booking-address-autocomplete small{font-size:12px;color:#55748a;line-height:1.5}
+.booking-address-results{position:absolute;top:100%;left:0;right:0;z-index:30;max-height:235px;overflow-y:auto;display:grid;background:#fff;border:1px solid #c5dce9;border-radius:10px;box-shadow:0 12px 30px #123c5524;padding:4px}
+.booking-address-results button{width:100%;background:#fff;color:#24485e;border:0;border-radius:7px;text-align:left;line-height:1.45;padding:10px 12px;cursor:pointer}
+.booking-address-results button:hover,.booking-address-results button:focus-visible{background:#eaf4fb;outline:2px solid #78b4d4;outline-offset:-2px}
+.booking-address-results button:active{transform:translateY(1px)}
+
+/* Let visible fields pack into the next available two-column position. */
+.booking-form-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-flow:row dense;align-items:start;column-gap:18px;row-gap:12px}
+.booking-form-grid>.booking-name-crm-row{grid-column:1/-1}
+.booking-form-grid>label,.booking-form-grid>.booking-optional-field{grid-column:auto!important;min-width:0;margin:0}
+.booking-form-grid>label>input,.booking-form-grid>.booking-optional-field input{width:100%}
+@media(max-width:700px){.booking-form-grid{grid-template-columns:minmax(0,1fr)!important}.booking-form-grid>.booking-name-crm-row{grid-column:1}}
+
+/* Keep the required asterisk on the label line, never as a separate grid item. */
+.booking-form-grid .booking-required{display:inline!important;position:static!important;float:none!important;margin-left:2px!important;vertical-align:baseline!important;line-height:inherit!important}
+.booking-form-grid .booking-client-name-field>label{display:block!important;white-space:nowrap}
+.booking-form-grid>label{display:block!important}
+.booking-form-grid>label>.booking-required{display:inline!important}
+
+/* All booking rows use the same label height and input baseline. */
+.booking-form-grid > .booking-optional-field { display:grid;grid-template-rows:22px auto;align-content:start;gap:7px; }
+.booking-form-grid .booking-field-heading{height:22px;min-height:22px;align-items:center;}
+.booking-form-grid .booking-field-heading label{display:inline!important;line-height:22px;margin:0;white-space:nowrap;}
+.booking-form-grid > .booking-optional-field > input,
+.booking-form-grid > .booking-optional-field > .booking-address-autocomplete > input {height:53px;min-height:53px;box-sizing:border-box;}
+.booking-form-grid .booking-client-name-field > label {line-height:22px;min-height:22px;margin:0 0 7px;}
+.booking-form-grid .booking-client-input-row input{height:53px;min-height:53px;box-sizing:border-box;}
+.booking-form-grid .booking-client-picker-button{min-height:53px;}
+.booking-name-crm-row .booking-crm-import{align-self:start;padding-top:29px;}
+
+/* Staff calendar: booked slots open details while remaining unavailable to select. */
+.booking-calendar-grid button.booking-calendar-booked{background:#e1eee8;border:1px solid #9cc6b4;color:#245c48;cursor:pointer;font-weight:750}
+.booking-calendar-grid button.booking-calendar-booked:hover{background:#d5e9e0}
+.booking-calendar-details-backdrop{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:16px;background:#112e477b}
+.booking-calendar-details{width:min(430px,100%);padding:22px;box-shadow:0 20px 50px #1733493a}
+.booking-calendar-details h3{margin:0 0 15px}
+.booking-calendar-details p{margin:10px 0}
+.booking-calendar-details button{margin-top:8px}
+
+
+/* Match Confirmed Bookings' pastel, tactile action tiles. */
+.booking-quick-actions > label.booking-action {
+  position:relative; border:1px solid #d7e5f0; border-radius:11px;
+  background:#f6faff; color:#193c5b; box-shadow:0 2px 0 #c4d7e6;
+  transition:transform .15s ease,background .15s ease,box-shadow .15s ease,border-color .15s ease;
+}
+.booking-quick-actions > label.booking-action:nth-of-type(1) {background:#edf9f3;border-color:#c6e7d4;}
+.booking-quick-actions > label.booking-action:nth-of-type(2) {background:#edf5ff;border-color:#cbdff9;}
+.booking-quick-actions > label.booking-action:nth-of-type(3) {background:#fff5ef;border-color:#f4d6bf;}
+.booking-quick-actions > label.booking-action:nth-of-type(4) {background:#f5efff;border-color:#dfcff5;}
+.booking-quick-actions > label.booking-action:nth-of-type(5) {background:#edf9f3;border-color:#c6e7d4;}
+.booking-quick-actions > label.booking-action:hover,
+.booking-quick-actions > label.booking-action:focus-within {
+  transform:translateY(2px);filter:saturate(1.12);
+  box-shadow:inset 0 3px 8px #1b405f23;border-color:#8badc8;
+}
+.booking-quick-actions > label.booking-action:active {transform:translateY(3px) scale(.99);box-shadow:inset 0 4px 9px #173f5a33;}
+.booking-quick-actions > label.booking-action:has(> input:checked) {
+  outline:2px solid #377aa9;outline-offset:-2px;
+  box-shadow:inset 0 3px 8px #14517a22;
+}
+@media(prefers-reduced-motion:reduce) {
+ .booking-quick-actions > label.booking-action{transition:none;transform:none!important;}
+}
+
+
+/* Keep the checkbox comfortably inset and aligned with the action title. */
+.booking-quick-actions > label.booking-action {
+  display:grid;
+  grid-template-columns:20px minmax(0,1fr);
+  align-items:start;
+  column-gap:12px;
+  padding:12px 14px;
+  min-height:48px;
+  box-sizing:border-box;
+}
+.booking-quick-actions > label.booking-action > input[type="checkbox"] {
+  appearance:auto;
+  width:18px;
+  height:18px;
+  min-width:18px;
+  margin:1px 0 0;
+  padding:0;
+  justify-self:center;
+  align-self:start;
+  accent-color:#216892;
+  cursor:pointer;
+}
+.booking-quick-actions > label.booking-action > span {
+  min-width:0;
+  margin:0;
+}
+
+/* Opt-in Bookings quick actions Sass View. Classic rules above remain intact. */
+.booking-quick-view-picker {
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  margin:0 0 10px;padding:2px 0 7px;
+}
+.booking-quick-view-picker label {font:700 12px/1.3 "Segoe UI",Arial,sans-serif;color:#405b73;}
+.booking-quick-view-picker select {
+  min-width:125px;min-height:33px;padding:5px 9px;
+  border:1px solid #c9dbe8;border-radius:9px;background:#fff;color:#214966;
+  font:650 12px "Segoe UI",Arial,sans-serif;cursor:pointer;
+}
+.booking-quick-view-picker select:focus-visible {outline:2px solid #347cae;outline-offset:2px;}
+
+/* A native checkbox remains inside each full-area clickable label.
+   Pressed (checked) appearance follows actual booking state, not a separate visual flag. */
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action {
+  --sass-base:#edf9f3;--sass-border:#bde2ce;--sass-down:#b9dfca;--sass-ink:#184c38;
+  border-radius:999px;
+  background:var(--sass-base);
+  border:1.5px solid var(--sass-border);
+  color:var(--sass-ink);
+  min-height:55px;
+  padding:12px 20px;
+  box-shadow:0 5px 0 rgba(27,67,71,.18),0 7px 11px rgba(28,53,69,.08);
+  transform:translateY(0);
+  filter:none;
+  cursor:pointer;
+  transition:background-color .16s ease,transform .15s ease,box-shadow .15s ease,border-color .16s ease;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:nth-of-type(2) {
+  --sass-base:#edf5ff;--sass-border:#c6dbf6;--sass-down:#bad3f4;--sass-ink:#1b456d;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:nth-of-type(3) {
+  --sass-base:#fff5ef;--sass-border:#f0d2bc;--sass-down:#f4d0b9;--sass-ink:#744424;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:nth-of-type(4) {
+  --sass-base:#f5efff;--sass-border:#d9c8f5;--sass-down:#d7bdf1;--sass-ink:#53347f;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:nth-of-type(5) {
+  --sass-base:#edf9f3;--sass-border:#bde2ce;--sass-down:#b0dcbf;--sass-ink:#184c38;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action > input[type="checkbox"] {
+  accent-color:#296d8f;
+  width:19px;height:19px;min-width:19px;margin-top:1px;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action > span strong {
+  color:var(--sass-ink);
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:has(> input:checked) {
+  background:var(--sass-down);
+  border-color:var(--sass-ink);
+  transform:translateY(4px);
+  box-shadow:inset 0 4px 10px rgba(20,45,55,.22),0 1px 1px rgba(20,45,55,.10);
+  outline:none;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:has(> input:checked) > span strong {
+  font-weight:800;
+}
+@media(hover:hover) and (pointer:fine) {
+  .booking-quick-actions.booking-quick-actions--sass > label.booking-action:hover {
+    filter:none;
+    border-color:var(--sass-ink);
+    background:var(--sass-base);
+    transform:translateY(1px);
+    box-shadow:0 3px 0 rgba(27,67,71,.19),0 6px 10px rgba(20,45,55,.09);
+  }
+  .booking-quick-actions.booking-quick-actions--sass > label.booking-action:has(> input:checked):hover {
+    background:var(--sass-down);
+    transform:translateY(4px);
+    box-shadow:inset 0 4px 10px rgba(20,45,55,.22),0 1px 1px rgba(20,45,55,.10);
+  }
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:active {
+  background:var(--sass-down);
+  transform:translateY(5px);
+  box-shadow:inset 0 4px 10px rgba(20,45,55,.23);
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:focus-within {
+  border-color:var(--sass-ink);
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action:focus-within:has(> input:focus-visible) {
+  outline:2px solid #266b9d;outline-offset:3px;
+}
+@media(prefers-reduced-motion:reduce) {
+  .booking-quick-actions.booking-quick-actions--sass > label.booking-action {transition:none;}
+  .booking-quick-actions.booking-quick-actions--sass > label.booking-action:has(> input:checked) {transform:none!important;}
+}
+
+/* Sass trial: show only the original-size action name with clean,
+   understated typography; Classic appearance and behaviour are unaffected. */
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action > span > small {
+  display: none;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action > span > strong {
+  display: block;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action {
+  align-items: center;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action > input[type="checkbox"] {
+  align-self: center;
+  margin-top: 0;
+}
+.booking-quick-actions.booking-quick-actions--sass > label.booking-action > span > select {
+  margin-top: 8px;
+}

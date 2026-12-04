@@ -1,0 +1,27 @@
+
+/* Printable, in-app Development History (avoids displaying stale static PDF exports). */
+.it-development-history {display:grid;gap:14px;max-width:1100px}
+.it-development-history-header {border-bottom:2px solid #2e6485;padding-bottom:12px}
+.it-development-history-header h2 {margin:4px 0;font-size:24px;color:var(--text-primary)}
+.it-development-history-header p {margin:4px 0;color:var(--text-secondary)}
+.it-history-metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.it-history-metrics>div {display:grid;gap:5px;padding:19px;background:#eef5fa;border:1px solid #d0e0eb;border-radius:10px}
+.it-history-metrics strong {font-size:22px;color:#1e5073}
+.it-history-metrics span {font-size:12px;color:#516d81}
+.it-history-milestones {display:grid;gap:10px}
+.it-history-milestones section {padding:13px 16px;border:1px solid #dce5ed;border-left:4px solid #397aa4;border-radius:8px;background:#f6f9fc}
+.it-history-milestones section:nth-child(2) {border-left-color:#548e70}
+.it-history-milestones section:nth-child(3) {border-left-color:#a58b5b}
+.it-history-milestones h4 {margin:0 0 6px;font-size:14px;color:#274c68}
+.it-history-milestones p {margin:5px 0;line-height:1.55;font-size:12px}
+.it-history-controls {display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.it-history-controls label {display:grid;gap:5px;min-width:190px;font-size:12px}
+.it-history-controls input,.it-history-controls select {padding:9px;border:1px solid #cbdce8;border-radius:7px;background:var(--card-bg)}
+.it-history-table-wrap {overflow:auto;max-height:650px;border:1px solid #d9e3eb;border-radius:9px}
+.it-history-table {width:100%;border-collapse:collapse;font-size:12px}
+.it-history-table th,.it-history-table td {border-bottom:1px solid #e1e9ef;text-align:left;padding:9px;vertical-align:top;overflow-wrap:anywhere}
+.it-history-table th {background:#eaf2f8;color:#244963;position:sticky;top:0}
+.it-history-table td:first-child {white-space:nowrap}
+.it-history-count,.it-history-footnote {font-size:12px;color:var(--text-secondary)}
+@media(max-width:640px){.it-history-metrics {grid-template-columns:1fr}.it-history-table td:first-child {white-space:normal}}
+@media print {body:has(.it-development-history) .it-development-history {display:block;border:0;box-shadow:none;max-width:none} .it-history-controls,.it-history-count,.it-history-footnote,.it-development-history button {display:none!important}.it-history-table-wrap {max-height:none;overflow:visible}.it-history-table th {position:static}.it-history-table tr {break-inside:avoid}.it-history-milestones section{break-inside:avoid}}

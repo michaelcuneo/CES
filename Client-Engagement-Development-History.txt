@@ -1,0 +1,5445 @@
+commit 8c24c4576f4104960d2a12681e56ad32ddc4d096
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 27
+
+ src/pages/PendingBookings/PendingBookings.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit a1d9cc137b542b9cc1d9cb7da2c46317c2e3ccb5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 27 start
+
+commit ceb93f6ff4766ca6879de7e5701017142524a9c1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Keep Pending no-show and cancel actions visible
+    
+    Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+ src/pages/PendingBookings/PendingBookings.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 099b9f6862e99a08a07e1efa1cf401664b359eb4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 26
+
+ src/pages/PendingBookings/PendingBookings.css | 20 +++++++++++++++++
+ src/pages/PendingBookings/PendingBookings.tsx | 31 +++++++++++++--------------
+ 2 files changed, 35 insertions(+), 16 deletions(-)
+
+commit 8668953c79c7bed09fbd67d5e03f18475128231c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 26 start
+
+ src/styles.css | 45 +++++++++++++++++++++++++++++++--------------
+ 1 file changed, 31 insertions(+), 14 deletions(-)
+
+commit de3c5e58922e444aa51d73f21a95b9474ded21bb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Restore visible Pending booking actions
+    
+    Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+ src/pages/PendingBookings/PendingBookings.css | 20 +++++++++++++++++
+ src/pages/PendingBookings/PendingBookings.tsx | 31 +++++++++++++--------------
+ 2 files changed, 35 insertions(+), 16 deletions(-)
+
+commit 2cfe30c1ec66195ad7858324c19b6c2115c3b0ab
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 25
+
+ src/styles.css | 6 ++----
+ 1 file changed, 2 insertions(+), 4 deletions(-)
+
+commit 5a1e5c96e415f71a3d52ba1faf78749ecab7a702
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 25 start
+
+commit ab88ff0bf1af685a9172bcc4d2c3f365b44457c3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 24
+
+ src/styles.css | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+commit e0f5e94e7e5e3f8f1f22f62957715ae5f8535cdf
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 24 start
+
+commit b8e26ae638093f89f26ca107199ef81fa4c45720
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 23
+
+ src/styles.css | 37 ++++++-------------------------------
+ 1 file changed, 6 insertions(+), 31 deletions(-)
+
+commit d4f753a85574860c6eebb8a0ef008e78797a901b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 23 start
+
+ src/styles.css | 37 +++++++++++++++++++++++++++++++------
+ 1 file changed, 31 insertions(+), 6 deletions(-)
+
+commit 54fae09dfd0851aa75e9e26757ea19ad901b8d1e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 22
+
+ src/styles.css | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+commit b26455f6d2e41b364bf020c2150c88b3f6199eb2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 22 start
+
+commit f4228af5d1d6193bead74efcc45434cee34a7d60
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 21
+
+ src/styles.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit d6a93ce269278f8628081f4f17b47592fe1cd7ed
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 21 start
+
+ src/styles.css | 21 +++++++++++++++++----
+ 1 file changed, 17 insertions(+), 4 deletions(-)
+
+commit 63e3bba604743a75829eb367b443034b034a4a51
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 20
+
+ src/pages/Bookings/BookingsUpgrade.css | 3 +--
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+
+commit ba6e1078a0fe48aa2f7423b87e0c0c49d699860f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 20 start
+
+ src/pages/Bookings/Bookings.tsx        | 20 ++++++++++++++++++--
+ src/pages/Bookings/BookingsUpgrade.css | 14 +++++++++++---
+ 2 files changed, 29 insertions(+), 5 deletions(-)
+
+commit c438df6e66199687ab6be5ec31a0ab9c6f06a9a0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Improve Bookings quick actions menu
+    
+    Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+ public/images/login-background.png     | Bin 2061846 -> 1460823 bytes
+ src/pages/Bookings/Bookings.tsx        |  20 ++++++++++++++++++--
+ src/pages/Bookings/BookingsUpgrade.css |  13 ++++++++++---
+ 3 files changed, 28 insertions(+), 5 deletions(-)
+
+commit 0a35b58058e3487b9b6105d441be5820fc5f2c40
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 19
+
+ src/styles.css | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 60132da446b9ea0196db54e9c3e89d4c439239f9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 19 start
+
+ src/styles.css | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+commit f9224b8236435df3a4bfe17b761aabe7a455c3a3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 18
+
+ src/styles.css | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 355897d79a12bf3baf00e43dd6126a9db543aef3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 18 start
+
+commit 61b28a414e28336a3cf711c8209c5d82e5ba90fd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 17
+
+ src/pages/SmsEmail/SmsEmail.css | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 4b50176ee0092d6aeb0c0f37e27f5f2e74c9745e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 17 start
+
+commit d3c198d245573bd99e3eb6baec3e29a9d92725f3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 16
+
+ src/pages/SmsEmail/SmsEmail.css | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit da3987dfce8bfb861a86665e8ca5c68b8c2e1412
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 16 start
+
+ src/pages/SmsEmail/SmsEmail.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 00934074092558ba8ca5951860a30022092056d4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 15
+
+commit c096ab839989603c40aa544ef7ecc4551df4e26a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 15 start
+
+ src/styles.css | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 9c8d9496fe76e7cf92516c63364e0c5368183dc1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 14
+
+ src/styles.css | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 3e01be3e8774b0bd6bf93b0b8abce7ba01591956
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 14 start
+
+commit 6d6def9a313506798d5e8ca10f2d1fca08095c4b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 13
+
+ src/styles.css | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 63ae11ba820579446a7f1cabcfbbb1efb1d1a871
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 13 start
+
+commit 0d3fff6007e7587c73960d204032098bf600c226
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 12
+
+commit 1db5b25756637f2635881a59a68514be1e20d4d6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 12 start
+
+commit 3301d167384577dadead5f34bb7af54d4f0745f5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 11
+
+ src/pages/Settings/Settings.tsx |  2 +-
+ src/styles.css                  | 25 +++++++++++++++----------
+ 2 files changed, 16 insertions(+), 11 deletions(-)
+
+commit 02dd1b125de58c4f81f4f1a46862680f73fe83a5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 11 start
+
+ src/styles.css | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+commit 10de5886805d3cab87df180ca6a8237396c2aee1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 10
+
+commit 23fe6ab4d5e33e389243f69be85a55d87917c01c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 10 start
+
+commit 8ce2b4dfbf66b340bd0d4f0cae2dbb038bda2b20
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 9
+
+ src/styles.css | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 12dd910be8bc6a5823477683820879073d98332f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 9 start
+
+commit 559ace1863a5ef7ee8e89e6fa7e8b561722aca44
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 8
+
+commit 9747dfd47c940ab342302e97cce392c20c15a1ac
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 8 start
+
+commit 1da73961dba43a6805a72ae3de04420921163642
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 7
+
+commit 80761fe277091ab04127b206bfd9f012024065cc
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 7 start
+
+commit ac275e7846c09b6fc99963b8845688aa5148d4c8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 6
+
+ src/styles.css | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit f6389f4acc857b30f324734cc8164b7564fce07e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 6 start
+
+commit 2d16ec1976edd3489c86f9b0ca4e68d368c46062
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 5
+
+commit 00d874083c4f0c7f6235563457827796f02da2a8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 5 start
+
+ src/styles.css | 58 +++++++++++++++++++++++++++++++++++-----------------------
+ 1 file changed, 35 insertions(+), 23 deletions(-)
+
+commit 0b13e54f956d6ccd11000511649763a7fd98127e
+Merge: 3e47b31 0a4b0ac 706a2e8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    On main: Backup latest Copilot styling changes
+
+commit 0a4b0acad07b24afceaefb7ed7430c7acc3c79d9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    index on main: 3e47b31 Style distinct gold, sage, emerald, rainbow and silver main headings with consistent tactile motion
+
+commit 706a2e8646bcdbc99e81331b4ffd706e27809408
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    untracked files on main: 3e47b31 Style distinct gold, sage, emerald, rainbow and silver main headings with consistent tactile motion
+
+commit 948f00df281d0825828bdc0b0a4a824ac05d63c1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 4
+
+commit 60757d91f5be1e2626455a6c0287c6af2b72dad1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 4 start
+
+commit d413e7a15e41ddd899867d5d9fc19d623bf2571f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Keep permanent coloured section heading backgrounds with black typography and readable emerald
+
+ src/styles.css | 36 +++++++++++++++++++++---------------
+ 1 file changed, 21 insertions(+), 15 deletions(-)
+
+commit 0655da11d45a82ef785470251ae141d0914bbd22
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 3
+
+commit 91c7aed044eb8052f28e891472c26568995bb252
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 3 start
+
+ src/styles.css | 35 ++++++++++++++---------------------
+ 1 file changed, 14 insertions(+), 21 deletions(-)
+
+commit ed9d020d148940fed81a2af77a25edfe3e938549
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 2
+
+ src/styles.css | 19 ++++++++++---------
+ 1 file changed, 10 insertions(+), 9 deletions(-)
+
+commit 8c703acbe7a5a842b31bb8bf9f50f8bdb649a152
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 2 start
+
+ README.md                                         |   8 +-
+ package.json                                      |   1 -
+ src/pages/Bookings/Bookings.tsx                   |   9 +-
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx |  18 ++--
+ src/pages/Dashboard/Dashboard.tsx                 |   1 -
+ src/pages/PendingBookings/PendingBookings.tsx     |  35 ++++---
+ src/pages/Reporting/Reporting.tsx                 |  26 ++++-
+ src/pages/SelfBookingPortal/SelfBookingPortal.css |  30 ++++++
+ src/pages/Settings/Settings.tsx                   |  42 +++++++-
+ src/pages/SmsEmail/SmsEmail.css                   |  10 +-
+ src/pages/SmsEmail/SmsEmail.tsx                   |  24 ++++-
+ src/pages/Welfare/Welfare.tsx                     |   9 +-
+ src/styles.css                                    | 119 +++++++++++++++++++++-
+ src/vite-env.d.ts                                 |   1 -
+ 14 files changed, 282 insertions(+), 51 deletions(-)
+
+commit 3e47b314e02f525389e769b0b5531f3bd90612c0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Style distinct gold, sage, emerald, rainbow and silver main headings with consistent tactile motion
+
+ src/styles.css | 93 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 93 insertions(+)
+
+commit f5fe6f5b3ead92072794b2513410f3e428f2f58c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Assign unique colour identity to reporting heading
+
+ src/pages/Reporting/Reporting.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 2b5451e9f0824a05e569b84e1fd33371b720f0f6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Assign unique colour identity to welfare heading
+
+ src/pages/Welfare/Welfare.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 34e38d7776845b909bf00663fdb90118d7eda7df
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Assign unique colour identity to confirmed heading
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 45dead12e2ecab0620a8349522c8a21c2a9e5c3b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Assign unique colour identity to bookings heading
+
+ src/pages/Bookings/Bookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 96146585abca1a5a2e50ef3edeed3c03a87bcc95
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Assign unique colour identity to sms heading
+
+ src/pages/SmsEmail/SmsEmail.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 0245695f1976cbd7c1e0793def5a7b5c07f7c5dd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Remove duplicate button movement so the whole heading floats consistently
+
+ src/pages/SmsEmail/SmsEmail.css | 10 +++++++---
+ 1 file changed, 7 insertions(+), 3 deletions(-)
+
+commit 244885bcbd563a85cb766cc81b13fb46447fa224
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Match Self-Booking Portal heading hover float to Dashboard motion
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 7 +++++--
+ 1 file changed, 5 insertions(+), 2 deletions(-)
+
+commit 822e388fbd1e967aa4b374e8906199fe2fcb5224
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Standardise Dashboard-style floating hover and depressed click across interactive page headers
+
+ src/styles.css | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 0ff9140de468f805e944ef06240c816f030ac9e4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Allow clicking anywhere in heading box to toggle menu, preserving option clicks
+
+ src/pages/Welfare/Welfare.tsx | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit ba542f49641375bbf9abe99ad5e59beeefdd1cd1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Allow clicking anywhere in heading box to toggle menu, preserving option clicks
+
+ src/pages/Bookings/Bookings.tsx | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit 9800af20b30d552b52f7efbb91f17df1639f0504
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Allow clicking anywhere in heading box to toggle menu, preserving option clicks
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit 7ebb6309de2ff9bfac83aef5cca495e99e8ddae0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Allow clicking anywhere in heading box to toggle menu, preserving option clicks
+
+ src/pages/SmsEmail/SmsEmail.tsx | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit e93553fe86f8f910b7ef010908bac788972e8b91
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Allow clicking anywhere in heading box to toggle menu, preserving option clicks
+
+ src/pages/Reporting/Reporting.tsx | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit 15e41dca68a979b0968f8767885108bc4f2443e1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Allow clicking anywhere in heading box to toggle menu, preserving option clicks
+
+ src/pages/Settings/Settings.tsx | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit 0fa772e1fff39a56cca7e4cc438de822d490c729
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Import useEffect for Reporting dropdown dismissal handler
+
+ src/pages/Reporting/Reporting.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 5035654e713256f5b47702714f75540285df6c96
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Close sectionMenuOpen dropdown when clicking outside or pressing Escape
+
+ src/pages/SmsEmail/SmsEmail.tsx | 19 ++++++++++++++++++-
+ 1 file changed, 18 insertions(+), 1 deletion(-)
+
+commit 068543a453de1b03f3e5216a29dd0af5dc1b6b5f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Close reportTitleOpen dropdown when clicking outside or pressing Escape
+
+ src/pages/Reporting/Reporting.tsx | 21 +++++++++++++++++++--
+ 1 file changed, 19 insertions(+), 2 deletions(-)
+
+commit a91f1b17c87577380cd88f098b9d450993e7fdd6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Close settingsTitleOpen dropdown when clicking outside or pressing Escape
+
+ src/pages/Settings/Settings.tsx | 37 +++++++++++++++++++++++++++++++++++--
+ 1 file changed, 35 insertions(+), 2 deletions(-)
+
+commit 7a072ff093065d8622108ee3cd4d8bae33b16568
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 1
+
+ README.md    | 8 +++++++-
+ package.json | 1 +
+ 2 files changed, 8 insertions(+), 1 deletion(-)
+
+commit 9f5ce8ee157aa3229a18136390cdb98ecdc925a1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - turn 1 start
+
+commit 4e62197016a94f68c6cee1bc31d4dc63531e920e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Give full Self-Booking header a prominent persistent depressed state while dropdown is open
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 27 +++++++++++++++++++++++
+ 1 file changed, 27 insertions(+)
+
+commit ace725708611eb350a49ece9b5d5d2b2dc11e197
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 75fd80ff-be50-4e25-83a7-f149ab5d86ad - baseline checkpoint
+
+ .gitignore                                         |  143 ++
+ .vscode/settings.json                              |    9 +
+ README.md                                          |   61 +
+ docs/IT-Notes/Bookings.md                          |  115 +
+ docs/IT-Notes/Confirmed-Bookings.md                |   73 +
+ docs/IT-Notes/Dashboard.md                         |  119 +
+ docs/IT-Notes/Login-Access.md                      |  146 ++
+ docs/IT-Notes/Pending-Bookings.md                  |   94 +
+ docs/IT-Notes/README.md                            |   60 +
+ docs/IT-Notes/Reporting.md                         |   76 +
+ docs/IT-Notes/SMS-Email.md                         |   36 +
+ docs/IT-Notes/Self-Booking-Portal.md               |  137 ++
+ docs/IT-Notes/Settings.md                          |   89 +
+ docs/IT-Notes/Welfare.md                           |   76 +
+ .../Architecture-and-Microsoft-365.md              |   59 +
+ docs/IT-Software-Strategy/README.md                |   39 +
+ docs/IT-Software-Strategy/Roadmap-and-Decisions.md |   63 +
+ .../IT-Software-Strategy/Workflows-and-Adoption.md |   38 +
+ docs/architecture.md                               |   79 +
+ index.html                                         |   13 +
+ package-lock.json                                  | 1899 +++++++++++++++
+ package.json                                       |   23 +
+ public/images/login-background.png                 |  Bin 0 -> 1460823 bytes
+ src/App.tsx                                        |  202 ++
+ src/SidebarOrganiser.css                           |   23 +
+ src/components/BookingOutcomeDialog.tsx            |   15 +
+ src/components/BookingSectionReport.tsx            |   42 +
+ src/components/FeedbackRequestModal.css            |  125 +
+ src/components/FeedbackRequestModal.tsx            |  197 ++
+ src/components/ui/ITNotes.css                      |  175 ++
+ src/components/ui/ITNotes.tsx                      |  102 +
+ src/components/ui/OptionsMenu.css                  |    8 +
+ src/components/ui/PageHeader.tsx                   |   17 +
+ src/components/ui/StatCard.tsx                     |   18 +
+ src/components/ui/StatusBadge.tsx                  |    4 +
+ src/data/dummyData.ts                              |  114 +
+ src/data/itNotes.ts                                |   92 +
+ src/hooks/useBookings.ts                           |    6 +
+ src/hooks/useCommunicationRecords.ts               |    6 +
+ src/main.tsx                                       |   13 +
+ src/pages/About/About.css                          |   93 +
+ src/pages/About/About.tsx                          |  222 ++
+ src/pages/Bookings/Bookings.tsx                    |  657 +++++
+ src/pages/Bookings/BookingsUpgrade.css             |  137 ++
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx  |  352 +++
+ .../ConfirmedBookings/ConfirmedBookingsUpgrade.css |   12 +
+ src/pages/Dashboard/Dashboard.tsx                  |  653 +++++
+ src/pages/LoginAccess/LoginAccess.css              |  497 ++++
+ src/pages/LoginAccess/LoginAccess.tsx              |  335 +++
+ src/pages/PendingBookings/PendingBookings.tsx      |  488 ++++
+ src/pages/Reporting/Reporting.tsx                  | 1116 +++++++++
+ src/pages/Reporting/reporting.css                  |  633 +++++
+ src/pages/Reporting/reportingData.ts               |  141 ++
+ src/pages/SelfBookingPortal/SelfBookingPortal.css  |  715 ++++++
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx  |  296 +++
+ src/pages/Settings/AnimalDashboardArt.tsx          |  119 +
+ src/pages/Settings/BrandingProfile.tsx             |  300 +++
+ src/pages/Settings/CommunicationSettings.tsx       |  593 +++++
+ src/pages/Settings/DashboardPreferences.tsx        |  441 ++++
+ src/pages/Settings/FeedbackSettings.css            |  213 ++
+ src/pages/Settings/ITSoftwareStrategy.tsx          |  138 ++
+ src/pages/Settings/PeopleAccess.css                | 1109 +++++++++
+ src/pages/Settings/ReportingControls.css           |  325 +++
+ src/pages/Settings/ReportingControls.tsx           |  371 +++
+ src/pages/Settings/SelfBookingSettings.css         |   12 +
+ src/pages/Settings/SelfBookingSettings.tsx         |   74 +
+ src/pages/Settings/Settings.tsx                    |  956 ++++++++
+ src/pages/Settings/SidebarPreferences.css          |    1 +
+ src/pages/Settings/SidebarPreferences.tsx          |   47 +
+ src/pages/Settings/WelfareSettings.tsx             |  400 ++++
+ src/pages/Settings/dashboardBranding.ts            |   78 +
+ src/pages/Settings/reportingControlSettings.ts     |  131 +
+ src/pages/SmsEmail/SmsEmail.css                    |  171 ++
+ src/pages/SmsEmail/SmsEmail.tsx                    |  731 ++++++
+ src/pages/Welfare/Welfare.tsx                      |  324 +++
+ .../bookings/bookingQuickActionPreferences.ts      |   32 +
+ src/services/bookings/bookingStore.ts              |  179 ++
+ src/services/bookings/cdsLinkStore.ts              |   18 +
+ .../bookings/confirmedActionPreferences.ts         |   31 +
+ src/services/bookings/confirmedViewPreferences.ts  |    7 +
+ src/services/bookings/pendingLayoutPreferences.ts  |   18 +
+ src/services/bookings/selfBookingStore.ts          |  167 ++
+ src/services/bookings/welfareAutomationStore.ts    |   86 +
+ .../dashboard/appointmentActionPreferences.ts      |   23 +
+ .../dashboard/dashboardPreferencesStore.ts         |  235 ++
+ src/services/dashboard/sidebarOrderStore.ts        |   49 +
+ src/services/demo/demoEnvironment.ts               |   76 +
+ src/services/feedback/feedbackSettingsStore.ts     |  185 ++
+ src/services/feedback/formsService.ts              |   23 +
+ src/services/outlook/outlookService.ts             |   15 +
+ src/services/sms/communicationStore.ts             |   62 +
+ src/services/sms/smsService.ts                     |   17 +
+ src/services/sms/smsTemplateStore.ts               |   52 +
+ src/styles.css                                     | 2528 ++++++++++++++++++++
+ src/types/index.ts                                 |  104 +
+ src/utils/bookingFormat.ts                         |   30 +
+ src/vite-env.d.ts                                  |    1 +
+ tsconfig.json                                      |   18 +
+ vite.config.ts                                     |   11 +
+ 99 files changed, 21454 insertions(+)
+
+commit b002fbc3c6fc41cd6379543aa2e08897986f18b8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Style full Self-Booking heading press and match SMS chevron dropdown
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 66 +++++++++++++++++++++++
+ 1 file changed, 66 insertions(+)
+
+commit ecd25b4cc0147af1b9faee4c33d5a297b5c75619
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Make Self-Booking title bar pressable with SMS-style chevron and outside-click menu dismissal
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 13 ++++++++-----
+ 1 file changed, 8 insertions(+), 5 deletions(-)
+
+commit a139c347965f3f9df42e649c69e88a4d5291391e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 5f15aff9-c0b3-4acf-a828-ef47780f237d - turn 2
+
+commit bd1d5f4ccf5c2e7aae0b22c1ecbd592390162a28
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Agent host session 5f15aff9-c0b3-4acf-a828-ef47780f237d - turn 2 start
+
+commit 17e8fa954f8f9fedbd2164670ec7bb3b89983fc3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 5f15aff9-c0b3-4acf-a828-ef47780f237d - turn 1
+
+ public/images/login-background.png                | Bin 2061846 -> 1460823 bytes
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx |   9 ++++++++-
+ src/pages/Dashboard/Dashboard.tsx                 |   1 +
+ 3 files changed, 9 insertions(+), 1 deletion(-)
+
+commit b474d97f62d763b51821cc4853be527b5171a494
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 5f15aff9-c0b3-4acf-a828-ef47780f237d - turn 1 start
+
+commit 90e94be975e4ceb5e72d003c7489476068706081
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 5f15aff9-c0b3-4acf-a828-ef47780f237d - baseline checkpoint
+
+ .gitignore                                         |  143 ++
+ .vscode/settings.json                              |    9 +
+ README.md                                          |   61 +
+ docs/IT-Notes/Bookings.md                          |  115 +
+ docs/IT-Notes/Confirmed-Bookings.md                |   73 +
+ docs/IT-Notes/Dashboard.md                         |  119 +
+ docs/IT-Notes/Login-Access.md                      |  146 ++
+ docs/IT-Notes/Pending-Bookings.md                  |   94 +
+ docs/IT-Notes/README.md                            |   60 +
+ docs/IT-Notes/Reporting.md                         |   76 +
+ docs/IT-Notes/SMS-Email.md                         |   36 +
+ docs/IT-Notes/Self-Booking-Portal.md               |  137 ++
+ docs/IT-Notes/Settings.md                          |   89 +
+ docs/IT-Notes/Welfare.md                           |   76 +
+ .../Architecture-and-Microsoft-365.md              |   59 +
+ docs/IT-Software-Strategy/README.md                |   39 +
+ docs/IT-Software-Strategy/Roadmap-and-Decisions.md |   63 +
+ .../IT-Software-Strategy/Workflows-and-Adoption.md |   38 +
+ docs/architecture.md                               |   79 +
+ index.html                                         |   13 +
+ package-lock.json                                  | 1899 +++++++++++++++
+ package.json                                       |   23 +
+ public/images/login-background.png                 |  Bin 0 -> 2061846 bytes
+ src/App.tsx                                        |  202 ++
+ src/SidebarOrganiser.css                           |   23 +
+ src/components/BookingOutcomeDialog.tsx            |   15 +
+ src/components/BookingSectionReport.tsx            |   42 +
+ src/components/FeedbackRequestModal.css            |  125 +
+ src/components/FeedbackRequestModal.tsx            |  197 ++
+ src/components/ui/ITNotes.css                      |  175 ++
+ src/components/ui/ITNotes.tsx                      |  102 +
+ src/components/ui/OptionsMenu.css                  |    8 +
+ src/components/ui/PageHeader.tsx                   |   17 +
+ src/components/ui/StatCard.tsx                     |   18 +
+ src/components/ui/StatusBadge.tsx                  |    4 +
+ src/data/dummyData.ts                              |  114 +
+ src/data/itNotes.ts                                |   92 +
+ src/hooks/useBookings.ts                           |    6 +
+ src/hooks/useCommunicationRecords.ts               |    6 +
+ src/main.tsx                                       |   13 +
+ src/pages/About/About.css                          |   93 +
+ src/pages/About/About.tsx                          |  222 ++
+ src/pages/Bookings/Bookings.tsx                    |  657 +++++
+ src/pages/Bookings/BookingsUpgrade.css             |  137 ++
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx  |  345 +++
+ .../ConfirmedBookings/ConfirmedBookingsUpgrade.css |   12 +
+ src/pages/Dashboard/Dashboard.tsx                  |  652 +++++
+ src/pages/LoginAccess/LoginAccess.css              |  497 ++++
+ src/pages/LoginAccess/LoginAccess.tsx              |  335 +++
+ src/pages/PendingBookings/PendingBookings.tsx      |  488 ++++
+ src/pages/Reporting/Reporting.tsx                  | 1116 +++++++++
+ src/pages/Reporting/reporting.css                  |  633 +++++
+ src/pages/Reporting/reportingData.ts               |  141 ++
+ src/pages/SelfBookingPortal/SelfBookingPortal.css  |  649 +++++
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx  |  293 +++
+ src/pages/Settings/AnimalDashboardArt.tsx          |  119 +
+ src/pages/Settings/BrandingProfile.tsx             |  300 +++
+ src/pages/Settings/CommunicationSettings.tsx       |  593 +++++
+ src/pages/Settings/DashboardPreferences.tsx        |  441 ++++
+ src/pages/Settings/FeedbackSettings.css            |  213 ++
+ src/pages/Settings/ITSoftwareStrategy.tsx          |  138 ++
+ src/pages/Settings/PeopleAccess.css                | 1109 +++++++++
+ src/pages/Settings/ReportingControls.css           |  325 +++
+ src/pages/Settings/ReportingControls.tsx           |  371 +++
+ src/pages/Settings/SelfBookingSettings.css         |   12 +
+ src/pages/Settings/SelfBookingSettings.tsx         |   74 +
+ src/pages/Settings/Settings.tsx                    |  956 ++++++++
+ src/pages/Settings/SidebarPreferences.css          |    1 +
+ src/pages/Settings/SidebarPreferences.tsx          |   47 +
+ src/pages/Settings/WelfareSettings.tsx             |  400 ++++
+ src/pages/Settings/dashboardBranding.ts            |   78 +
+ src/pages/Settings/reportingControlSettings.ts     |  131 +
+ src/pages/SmsEmail/SmsEmail.css                    |  171 ++
+ src/pages/SmsEmail/SmsEmail.tsx                    |  731 ++++++
+ src/pages/Welfare/Welfare.tsx                      |  324 +++
+ .../bookings/bookingQuickActionPreferences.ts      |   32 +
+ src/services/bookings/bookingStore.ts              |  179 ++
+ src/services/bookings/cdsLinkStore.ts              |   18 +
+ .../bookings/confirmedActionPreferences.ts         |   31 +
+ src/services/bookings/confirmedViewPreferences.ts  |    7 +
+ src/services/bookings/pendingLayoutPreferences.ts  |   18 +
+ src/services/bookings/selfBookingStore.ts          |  167 ++
+ src/services/bookings/welfareAutomationStore.ts    |   86 +
+ .../dashboard/appointmentActionPreferences.ts      |   23 +
+ .../dashboard/dashboardPreferencesStore.ts         |  235 ++
+ src/services/dashboard/sidebarOrderStore.ts        |   49 +
+ src/services/demo/demoEnvironment.ts               |   76 +
+ src/services/feedback/feedbackSettingsStore.ts     |  185 ++
+ src/services/feedback/formsService.ts              |   23 +
+ src/services/outlook/outlookService.ts             |   15 +
+ src/services/sms/communicationStore.ts             |   62 +
+ src/services/sms/smsService.ts                     |   17 +
+ src/services/sms/smsTemplateStore.ts               |   52 +
+ src/styles.css                                     | 2528 ++++++++++++++++++++
+ src/types/index.ts                                 |  104 +
+ src/utils/bookingFormat.ts                         |   30 +
+ src/vite-env.d.ts                                  |    1 +
+ tsconfig.json                                      |   18 +
+ vite.config.ts                                     |   11 +
+ 99 files changed, 21377 insertions(+)
+
+commit 7689f44c5fed87e8e6dca316876c0a168f0eabc1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 78feb90c-7b1d-4af0-b40b-a0a23393c743 - turn 3
+
+commit 1b766dc5bbdee825beaa6ac06dd6ccb545bc05b1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 78feb90c-7b1d-4af0-b40b-a0a23393c743 - turn 3 start
+
+commit 5305828ed533f4ec7ad38410076ed181511e973d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 78feb90c-7b1d-4af0-b40b-a0a23393c743 - turn 2
+
+ src/pages/PendingBookings/PendingBookings.tsx | 35 ++++++++++++---------------
+ 1 file changed, 15 insertions(+), 20 deletions(-)
+
+commit 788478563fdb008f5cac69c574cc94cf7887e0ef
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 78feb90c-7b1d-4af0-b40b-a0a23393c743 - turn 2 start
+
+commit 98f470b82f8c468f85b0c1c793609ce1986a435f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 78feb90c-7b1d-4af0-b40b-a0a23393c743 - turn 1
+
+ src/pages/PendingBookings/PendingBookings.tsx | 10 ++++++----
+ src/styles.css                                |  5 +++--
+ 2 files changed, 9 insertions(+), 6 deletions(-)
+
+commit d76fd63946a523beef01d31df6d2b85664affacb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 78feb90c-7b1d-4af0-b40b-a0a23393c743 - turn 1 start
+
+commit 578adb0229a34ec9a3ffc99606bdf01e2cde269a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-05
+
+    Agent host session 78feb90c-7b1d-4af0-b40b-a0a23393c743 - baseline checkpoint
+
+ .gitignore                                         |  143 ++
+ .vscode/settings.json                              |    9 +
+ README.md                                          |   61 +
+ docs/IT-Notes/Bookings.md                          |  115 +
+ docs/IT-Notes/Confirmed-Bookings.md                |   73 +
+ docs/IT-Notes/Dashboard.md                         |  119 +
+ docs/IT-Notes/Login-Access.md                      |  146 ++
+ docs/IT-Notes/Pending-Bookings.md                  |   94 +
+ docs/IT-Notes/README.md                            |   60 +
+ docs/IT-Notes/Reporting.md                         |   76 +
+ docs/IT-Notes/SMS-Email.md                         |   36 +
+ docs/IT-Notes/Self-Booking-Portal.md               |  137 ++
+ docs/IT-Notes/Settings.md                          |   89 +
+ docs/IT-Notes/Welfare.md                           |   76 +
+ .../Architecture-and-Microsoft-365.md              |   59 +
+ docs/IT-Software-Strategy/README.md                |   39 +
+ docs/IT-Software-Strategy/Roadmap-and-Decisions.md |   63 +
+ .../IT-Software-Strategy/Workflows-and-Adoption.md |   38 +
+ docs/architecture.md                               |   79 +
+ index.html                                         |   13 +
+ package-lock.json                                  | 1899 +++++++++++++++
+ package.json                                       |   23 +
+ public/images/login-background.png                 |  Bin 0 -> 2061846 bytes
+ src/App.tsx                                        |  202 ++
+ src/SidebarOrganiser.css                           |   23 +
+ src/components/BookingOutcomeDialog.tsx            |   15 +
+ src/components/BookingSectionReport.tsx            |   42 +
+ src/components/FeedbackRequestModal.css            |  125 +
+ src/components/FeedbackRequestModal.tsx            |  197 ++
+ src/components/ui/ITNotes.css                      |  175 ++
+ src/components/ui/ITNotes.tsx                      |  102 +
+ src/components/ui/OptionsMenu.css                  |    8 +
+ src/components/ui/PageHeader.tsx                   |   17 +
+ src/components/ui/StatCard.tsx                     |   18 +
+ src/components/ui/StatusBadge.tsx                  |    4 +
+ src/data/dummyData.ts                              |  114 +
+ src/data/itNotes.ts                                |   92 +
+ src/hooks/useBookings.ts                           |    6 +
+ src/hooks/useCommunicationRecords.ts               |    6 +
+ src/main.tsx                                       |   13 +
+ src/pages/About/About.css                          |   93 +
+ src/pages/About/About.tsx                          |  222 ++
+ src/pages/Bookings/Bookings.tsx                    |  657 +++++
+ src/pages/Bookings/BookingsUpgrade.css             |  137 ++
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx  |  345 +++
+ .../ConfirmedBookings/ConfirmedBookingsUpgrade.css |   12 +
+ src/pages/Dashboard/Dashboard.tsx                  |  652 +++++
+ src/pages/LoginAccess/LoginAccess.css              |  497 ++++
+ src/pages/LoginAccess/LoginAccess.tsx              |  335 +++
+ src/pages/PendingBookings/PendingBookings.tsx      |  491 ++++
+ src/pages/Reporting/Reporting.tsx                  | 1116 +++++++++
+ src/pages/Reporting/reporting.css                  |  633 +++++
+ src/pages/Reporting/reportingData.ts               |  141 ++
+ src/pages/SelfBookingPortal/SelfBookingPortal.css  |  649 +++++
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx  |  293 +++
+ src/pages/Settings/AnimalDashboardArt.tsx          |  119 +
+ src/pages/Settings/BrandingProfile.tsx             |  300 +++
+ src/pages/Settings/CommunicationSettings.tsx       |  593 +++++
+ src/pages/Settings/DashboardPreferences.tsx        |  441 ++++
+ src/pages/Settings/FeedbackSettings.css            |  213 ++
+ src/pages/Settings/ITSoftwareStrategy.tsx          |  138 ++
+ src/pages/Settings/PeopleAccess.css                | 1109 +++++++++
+ src/pages/Settings/ReportingControls.css           |  325 +++
+ src/pages/Settings/ReportingControls.tsx           |  371 +++
+ src/pages/Settings/SelfBookingSettings.css         |   12 +
+ src/pages/Settings/SelfBookingSettings.tsx         |   74 +
+ src/pages/Settings/Settings.tsx                    |  956 ++++++++
+ src/pages/Settings/SidebarPreferences.css          |    1 +
+ src/pages/Settings/SidebarPreferences.tsx          |   47 +
+ src/pages/Settings/WelfareSettings.tsx             |  400 ++++
+ src/pages/Settings/dashboardBranding.ts            |   78 +
+ src/pages/Settings/reportingControlSettings.ts     |  131 +
+ src/pages/SmsEmail/SmsEmail.css                    |  171 ++
+ src/pages/SmsEmail/SmsEmail.tsx                    |  731 ++++++
+ src/pages/Welfare/Welfare.tsx                      |  324 +++
+ .../bookings/bookingQuickActionPreferences.ts      |   32 +
+ src/services/bookings/bookingStore.ts              |  179 ++
+ src/services/bookings/cdsLinkStore.ts              |   18 +
+ .../bookings/confirmedActionPreferences.ts         |   31 +
+ src/services/bookings/confirmedViewPreferences.ts  |    7 +
+ src/services/bookings/pendingLayoutPreferences.ts  |   18 +
+ src/services/bookings/selfBookingStore.ts          |  167 ++
+ src/services/bookings/welfareAutomationStore.ts    |   86 +
+ .../dashboard/appointmentActionPreferences.ts      |   23 +
+ .../dashboard/dashboardPreferencesStore.ts         |  235 ++
+ src/services/dashboard/sidebarOrderStore.ts        |   49 +
+ src/services/demo/demoEnvironment.ts               |   76 +
+ src/services/feedback/feedbackSettingsStore.ts     |  185 ++
+ src/services/feedback/formsService.ts              |   23 +
+ src/services/outlook/outlookService.ts             |   15 +
+ src/services/sms/communicationStore.ts             |   62 +
+ src/services/sms/smsService.ts                     |   17 +
+ src/services/sms/smsTemplateStore.ts               |   52 +
+ src/styles.css                                     | 2527 ++++++++++++++++++++
+ src/types/index.ts                                 |  104 +
+ src/utils/bookingFormat.ts                         |   30 +
+ src/vite-env.d.ts                                  |    1 +
+ tsconfig.json                                      |   18 +
+ vite.config.ts                                     |   11 +
+ 99 files changed, 21379 insertions(+)
+
+commit 8a53dc70ee36bb132f6860aee76448fb648d030a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Document mandatory Pending actions, contextual previews and distinction between cancellations and no-shows
+
+ docs/IT-Notes/Pending-Bookings.md | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+
+commit d0b75ddf403e43756ab3fab88b3b37d28b258e9e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Apply press-down feedback when clicking anywhere on Pending heading
+
+ src/styles.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit c4d6efcf73878ec482fc8e51c0e6085166062c99
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Automatically log client cancellation and No Show status changes in demo engagement timeline
+
+ src/services/bookings/bookingStore.ts | 20 +++++++++++++++++---
+ 1 file changed, 17 insertions(+), 3 deletions(-)
+
+commit c1de4e3a67d1820cdf636b00a13c2d6d70aef6bc
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add inline Welfare and No Show report preview
+
+ src/pages/Welfare/Welfare.tsx | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit 28f1642090c70d7b43564c606fc9325f18f41c0b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add inline Bookings report preview without leaving booking form
+
+ src/pages/Bookings/Bookings.tsx | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit 731dbd8361700b1ea37925e2bde1725c5f32a116
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add inline Confirmed appointment report preview
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit 36697077c2bf3f61f27ed1b1d5fcd423c842383f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Display inline Pending reports from the heading menu
+
+ src/pages/PendingBookings/PendingBookings.tsx | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit 02133a88ca854fa0b35d299503b0bd515847c2de
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add reusable inline booking-section report preview
+
+ src/components/BookingSectionReport.tsx | 42 +++++++++++++++++++++++++++++++++
+ 1 file changed, 42 insertions(+)
+
+commit 79056745fcac248fdec29c9ac49741dbfce15ba6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Scope Confirmed report to appointments shown on screen
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 1de451761f6e5aa7da893a635aca9a64391a9df2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Open Pending report for actual selected date range
+
+ src/pages/PendingBookings/PendingBookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit eee54e2e5ff92c7f56416ae9555e238aed9732b5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Use date scope supplied by contextual page reports
+
+ src/pages/Reporting/Reporting.tsx | 9 ++++++---
+ 1 file changed, 6 insertions(+), 3 deletions(-)
+
+commit 04126c9073e9deba49a11ff2c7510e0691d393e7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Dismiss Bookings dropdown when clicking outside or pressing Escape
+
+ src/pages/Bookings/Bookings.tsx | 13 +++++++++++--
+ 1 file changed, 11 insertions(+), 2 deletions(-)
+
+commit 7c64e089796d7352c1151ea7bbb9cce7d21217a7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Dismiss Welfare dropdown on outside click or Escape
+
+ src/pages/Welfare/Welfare.tsx | 13 +++++++++++--
+ 1 file changed, 11 insertions(+), 2 deletions(-)
+
+commit 8a29e5b8c126b24094c207f732610bbfefebb7aa
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Dismiss Confirmed Bookings dropdown on outside click or Escape
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 13 +++++++++++--
+ 1 file changed, 11 insertions(+), 2 deletions(-)
+
+commit f38f741db80838dd8fe7123744c3d1142dbf4639
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Provide return-to-page navigation for contextual reports
+
+ src/pages/Reporting/Reporting.tsx | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 6539b9381042938f4efb21df3909b0c8631d202f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Let clicks anywhere on Pending heading block toggle dropdown
+
+ src/pages/PendingBookings/PendingBookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 2b6b0c817c2b2565eb74affc0634c06a2efe8314
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Include appointment and reminder context in No Show activity notes
+
+ src/pages/PendingBookings/PendingBookings.tsx | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit b13c76c02e672b6141cc89abfa649d2389ca8c8d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Make Pending Actions mandatory beside Client in Settings controls
+
+ src/pages/Settings/Settings.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit c758b99020723dd0cfff349453b14940abb3af29
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Give Pending heading a tactile pressed-card response
+
+ src/styles.css | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit e1ad11e6247f12ed5b281daa48ef1a81919dd2b6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add contextual report access to existing page heading dropdown
+
+ src/pages/Welfare/Welfare.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 353f56122cad840843e4abeb265fb352ace50c6c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add contextual report access to existing page heading dropdown
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 8e62aa78efd5f626cc5bee2a0e674cefab1e5068
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add contextual report access to existing page heading dropdown
+
+ src/pages/Bookings/Bookings.tsx | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 895fc8b768fa304708312de99710ec19d6a309c9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Open relevant existing report directly from section menus
+
+ src/pages/Reporting/Reporting.tsx | 11 ++++++++---
+ 1 file changed, 8 insertions(+), 3 deletions(-)
+
+commit 1d6061c10ada987005d4df3acb3229e332258af1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Mirror Pending actions in Client Details and record local action timeline
+
+ src/pages/PendingBookings/PendingBookings.tsx | 16 ++++++++++++++--
+ 1 file changed, 14 insertions(+), 2 deletions(-)
+
+commit 8bbd9636512094ed4c8bfec5fcf94492f45759ba
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Improve Pending header tactile behavior, dismiss dropdown and link reporting
+
+ src/pages/PendingBookings/PendingBookings.tsx | 16 +++++++++++++---
+ 1 file changed, 13 insertions(+), 3 deletions(-)
+
+commit bb3b726ebb8c4b5b311f27efd765c5cff6e41a50
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Keep Pending Actions visible directly beside Client even with saved old column settings
+
+ src/services/bookings/pendingLayoutPreferences.ts | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit f491672d2d4de6c19b929eee332472442eaf196d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Document combined Pending Actions, staff cancellation and reviewed reminders
+
+ docs/IT-Notes/Pending-Bookings.md | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+commit 6494f8df18da923351021e3ed1adb1612abc842f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Update Pending settings explanation after consolidating the Actions column
+
+ src/pages/Settings/Settings.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 2796e95c47ac0198d47c6ab4e018e3281aee49bb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add editable Pending reminder preview with SMS communication log
+
+ src/pages/PendingBookings/PendingBookings.tsx | 58 +++++++++++++++++----------
+ 1 file changed, 37 insertions(+), 21 deletions(-)
+
+commit 6be42281cb8cdffbb11b48447842e0939431c89a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add tactile pressed feedback to Pending date navigation arrows
+
+ src/styles.css | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+
+commit d21a5f4b218ff5b5328770f930b05b84fe479ba9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Remove obsolete Follow-up switch branch after merging into Actions
+
+ src/pages/PendingBookings/PendingBookings.tsx | 7 -------
+ 1 file changed, 7 deletions(-)
+
+commit 8a3d0c76d4f3ff5147d2395e5f520ef105566497
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Consolidate Pending action controls and make staff cancellation explicit
+
+ src/pages/PendingBookings/PendingBookings.tsx | 36 ++++++++++++++++++++-------
+ 1 file changed, 27 insertions(+), 9 deletions(-)
+
+commit 1eda2e4e1f2597c3484abeeb97fea18ecf7fda53
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Consolidate Pending Follow-up column under Actions
+
+ src/services/bookings/pendingLayoutPreferences.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 29dd3b8e6e34f2534dc6cafac65b1c4646b477e1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Document summary-card period-aware navigation and preview validation
+
+ docs/IT-Notes/Dashboard.md | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit e4b28974cc1d849220ceea9f499ede910382d23e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Route no-show and welfare appointment rows to their exact case
+
+ src/pages/Dashboard/Dashboard.tsx | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 6bf259bde827b0a4e83c46f8ca34c275ca5fed06
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Clarify calendar controls when opened with Dashboard date range
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 6ea0e9911bea4785ae6ea71c7a56840e851b083f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Clarify calendar controls when opened with Dashboard date range
+
+ src/pages/PendingBookings/PendingBookings.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 535a1d1261cecaebc61c2edc3947f5839d01d63b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Show selected Dashboard period above confirmed appointment list
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit bf6c7702fbb71bd3de0be355caf2974f640c8613
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Apply Dashboard period to No Show and Welfare summary cards
+
+ src/pages/Welfare/Welfare.tsx | 16 ++++++++++++++--
+ 1 file changed, 14 insertions(+), 2 deletions(-)
+
+commit 41f0129a00155e50aeed26cac7992211b1b0d5f8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Preserve Dashboard selected date range when opening Pending card
+
+ src/pages/PendingBookings/PendingBookings.tsx | 16 ++++++++++++----
+ 1 file changed, 12 insertions(+), 4 deletions(-)
+
+commit 4ba4acfd820f4bacf46f326af97b05010814be6f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Preserve Dashboard date range in Confirmed Bookings card navigation
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 18 ++++++++++++------
+ 1 file changed, 12 insertions(+), 6 deletions(-)
+
+commit 1b47a198ade18d8ac8247db1015ad146e1882ebf
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Pass Dashboard summary date range to destination screens
+
+ src/pages/Dashboard/Dashboard.tsx | 17 ++++++++++++++---
+ 1 file changed, 14 insertions(+), 3 deletions(-)
+
+commit 0630f9710be2963d73404587fdd695074ecbeb8e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Document Dashboard View All, targeted appointment navigation and return state
+
+ docs/IT-Notes/Dashboard.md | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit ce7397a7583cba086a7ac51c3d50048b0e74fe30
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Make Dashboard appointment links clearly visible and keyboard accessible
+
+ src/styles.css | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 9a106d4d69f778b35703639ebab666d77373bba4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Restore Dashboard scroll position after viewing an appointment
+
+ src/pages/Dashboard/Dashboard.tsx | 17 ++++++++++++++++-
+ 1 file changed, 16 insertions(+), 1 deletion(-)
+
+commit 41c0802c94ca9d2675f03bb2224d219e9e963d83
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Open exact pending appointment from Dashboard and return
+
+ src/pages/PendingBookings/PendingBookings.tsx | 12 +++++++++---
+ 1 file changed, 9 insertions(+), 3 deletions(-)
+
+commit 05ef7e45c1cb4f8059a8af853296f262e41ec0b6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Deep link to exact confirmed appointment with return to Dashboard
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 16 ++++++++++++----
+ 1 file changed, 12 insertions(+), 4 deletions(-)
+
+commit 437f0f757e571e10820732a97b6aa59385794498
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Link Dashboard clients to their actual appointment record
+
+ src/pages/Dashboard/Dashboard.tsx | 17 ++++++++++++++---
+ 1 file changed, 14 insertions(+), 3 deletions(-)
+
+commit 0b31b1141c3dc853928f0d6dc57ce41042edd0c2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Add Dashboard View All, remember period/filter, clarify Hide quick actions
+
+ src/pages/Dashboard/Dashboard.tsx | 34 ++++++++++++++++++++++------------
+ 1 file changed, 22 insertions(+), 12 deletions(-)
+
+commit b2fd2fba28a62518a08756402d3633e2a4ccbc2b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Support all booking dates in Dashboard preferences
+
+ src/services/dashboard/dashboardPreferencesStore.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit caebf838443d7975dc6fddb0a908b28c1448e655
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Immediately apply adjusted daily release limit to visible calendar slots
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit dc3f40c3fd7f401869f3e5b0fadfd098d7ad24d4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Move Create SMS to top of SMS page, keep existing summary cards below
+
+ src/pages/SmsEmail/SmsEmail.tsx | 48 +++++++++++++++++++++--------------------
+ 1 file changed, 25 insertions(+), 23 deletions(-)
+
+commit 52ca63a409d5aa84aa8a5e1727a6a3bdc6575102
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Enforce released slot limit in appointment times without blocking withdrawals
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit ab55f8845ab12ebcf8dd288ecd60cde85779c3d0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Cap FC released appointment slots plus active bookings by daily setting
+
+ src/services/bookings/selfBookingStore.ts | 37 ++++++++++++++++++++++++++++---
+ 1 file changed, 34 insertions(+), 3 deletions(-)
+
+commit 81ecd58dbc9e3095feccfa535614009990b67dec
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Document 90-day fictional calendar and 50-entry practice reset procedure
+
+ docs/IT-Notes/Bookings.md | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit 2d43961ac1dd04852c7501d5837046541a047ab2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Keep practice appointment views within October–December 2026
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 11 +++++++----
+ 1 file changed, 7 insertions(+), 4 deletions(-)
+
+commit ac0e20a4b5120a6dcb2c53a74899890ca087afdf
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Keep practice appointment views within October–December 2026
+
+ src/pages/PendingBookings/PendingBookings.tsx | 11 +++++++----
+ 1 file changed, 7 insertions(+), 4 deletions(-)
+
+commit dd9d4560a03115667abdaedc2483b8ef8fbd0cd8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Keep practice appointment views within October–December 2026
+
+ src/pages/Dashboard/Dashboard.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 6d5c7cf99b71ec5ddd21aab01437a2d3fe2c70c1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Use the existing booking calendar for the 90-day practice test
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 15 ++++++++-------
+ 1 file changed, 8 insertions(+), 7 deletions(-)
+
+commit d727459b4e0eff6aae83fd7e643d8ed736e8e92e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Use the existing booking calendar for the 90-day practice test
+
+ src/pages/Bookings/Bookings.tsx | 26 ++++++++++++++++++++++----
+ 1 file changed, 22 insertions(+), 4 deletions(-)
+
+commit b4f35abae2854173d19e4339e8667d8a2507ec13
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Introduce isolated October–December 2026 practice testing
+
+ src/services/bookings/selfBookingStore.ts | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit 798a5c50b18b168ce3e9de5ebdec57f7a1ba2d1a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Introduce isolated October–December 2026 practice testing
+
+ src/services/bookings/bookingStore.ts | 10 +++++++---
+ 1 file changed, 7 insertions(+), 3 deletions(-)
+
+commit 5310d46a337e2ef4ee1a864a55febaa8cb343200
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-06
+
+    Introduce isolated October–December 2026 practice testing
+
+ src/services/demo/demoEnvironment.ts | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit 0a12ffba067e12c41d9facdc65e0c76f63d31751
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Agent host session 06bb3d47-5076-4305-82cd-8bf7f93abd8c - turn 2
+
+commit b00d283b82cb9cb4771e844602a3343dd14558cf
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Agent host session 06bb3d47-5076-4305-82cd-8bf7f93abd8c - turn 2 start
+
+commit 920af34333ca7d7b8d74e6a1588dd4f801ef3f62
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Agent host session 06bb3d47-5076-4305-82cd-8bf7f93abd8c - turn 1
+
+ vite.config.ts | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit 3df551bda3b9d390b719110614a95bce3d4e48c4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Agent host session 06bb3d47-5076-4305-82cd-8bf7f93abd8c - turn 1 start
+
+commit 64d88c4ea8c620d7d28d84408f45262511cd1835
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Agent host session 06bb3d47-5076-4305-82cd-8bf7f93abd8c - baseline checkpoint
+
+ .gitignore                                         |  143 ++
+ .vscode/settings.json                              |    9 +
+ README.md                                          |   61 +
+ docs/IT-Notes/Bookings.md                          |  107 +
+ docs/IT-Notes/Confirmed-Bookings.md                |   73 +
+ docs/IT-Notes/Dashboard.md                         |  105 +
+ docs/IT-Notes/Login-Access.md                      |  146 ++
+ docs/IT-Notes/Pending-Bookings.md                  |   73 +
+ docs/IT-Notes/README.md                            |   60 +
+ docs/IT-Notes/Reporting.md                         |   76 +
+ docs/IT-Notes/SMS-Email.md                         |   36 +
+ docs/IT-Notes/Self-Booking-Portal.md               |  137 ++
+ docs/IT-Notes/Settings.md                          |   89 +
+ docs/IT-Notes/Welfare.md                           |   76 +
+ .../Architecture-and-Microsoft-365.md              |   59 +
+ docs/IT-Software-Strategy/README.md                |   39 +
+ docs/IT-Software-Strategy/Roadmap-and-Decisions.md |   63 +
+ .../IT-Software-Strategy/Workflows-and-Adoption.md |   38 +
+ docs/architecture.md                               |   79 +
+ index.html                                         |   13 +
+ package-lock.json                                  | 1899 +++++++++++++++
+ package.json                                       |   23 +
+ public/images/login-background.png                 |  Bin 0 -> 1460823 bytes
+ src/App.tsx                                        |  202 ++
+ src/SidebarOrganiser.css                           |   23 +
+ src/components/BookingOutcomeDialog.tsx            |   15 +
+ src/components/FeedbackRequestModal.css            |  125 +
+ src/components/FeedbackRequestModal.tsx            |  197 ++
+ src/components/ui/ITNotes.css                      |  175 ++
+ src/components/ui/ITNotes.tsx                      |  102 +
+ src/components/ui/OptionsMenu.css                  |    8 +
+ src/components/ui/PageHeader.tsx                   |   17 +
+ src/components/ui/StatCard.tsx                     |   18 +
+ src/components/ui/StatusBadge.tsx                  |    4 +
+ src/data/dummyData.ts                              |  114 +
+ src/data/itNotes.ts                                |   92 +
+ src/hooks/useBookings.ts                           |    6 +
+ src/hooks/useCommunicationRecords.ts               |    6 +
+ src/main.tsx                                       |   13 +
+ src/pages/About/About.css                          |   93 +
+ src/pages/About/About.tsx                          |  222 ++
+ src/pages/Bookings/Bookings.tsx                    |  626 +++++
+ src/pages/Bookings/BookingsUpgrade.css             |  137 ++
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx  |  321 +++
+ .../ConfirmedBookings/ConfirmedBookingsUpgrade.css |   12 +
+ src/pages/Dashboard/Dashboard.tsx                  |  604 +++++
+ src/pages/LoginAccess/LoginAccess.css              |  497 ++++
+ src/pages/LoginAccess/LoginAccess.tsx              |  335 +++
+ src/pages/PendingBookings/PendingBookings.tsx      |  421 ++++
+ src/pages/Reporting/Reporting.tsx                  | 1104 +++++++++
+ src/pages/Reporting/reporting.css                  |  633 +++++
+ src/pages/Reporting/reportingData.ts               |  141 ++
+ src/pages/SelfBookingPortal/SelfBookingPortal.css  |  649 +++++
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx  |  292 +++
+ src/pages/Settings/AnimalDashboardArt.tsx          |  119 +
+ src/pages/Settings/BrandingProfile.tsx             |  300 +++
+ src/pages/Settings/CommunicationSettings.tsx       |  593 +++++
+ src/pages/Settings/DashboardPreferences.tsx        |  441 ++++
+ src/pages/Settings/FeedbackSettings.css            |  213 ++
+ src/pages/Settings/ITSoftwareStrategy.tsx          |  138 ++
+ src/pages/Settings/PeopleAccess.css                | 1109 +++++++++
+ src/pages/Settings/ReportingControls.css           |  325 +++
+ src/pages/Settings/ReportingControls.tsx           |  371 +++
+ src/pages/Settings/SelfBookingSettings.css         |   12 +
+ src/pages/Settings/SelfBookingSettings.tsx         |   74 +
+ src/pages/Settings/Settings.tsx                    |  956 ++++++++
+ src/pages/Settings/SidebarPreferences.css          |    1 +
+ src/pages/Settings/SidebarPreferences.tsx          |   47 +
+ src/pages/Settings/WelfareSettings.tsx             |  400 ++++
+ src/pages/Settings/dashboardBranding.ts            |   78 +
+ src/pages/Settings/reportingControlSettings.ts     |  131 ++
+ src/pages/SmsEmail/SmsEmail.css                    |  171 ++
+ src/pages/SmsEmail/SmsEmail.tsx                    |  729 ++++++
+ src/pages/Welfare/Welfare.tsx                      |  300 +++
+ .../bookings/bookingQuickActionPreferences.ts      |   32 +
+ src/services/bookings/bookingStore.ts              |  161 ++
+ src/services/bookings/cdsLinkStore.ts              |   18 +
+ .../bookings/confirmedActionPreferences.ts         |   31 +
+ src/services/bookings/confirmedViewPreferences.ts  |    7 +
+ src/services/bookings/pendingLayoutPreferences.ts  |   17 +
+ src/services/bookings/selfBookingStore.ts          |  131 ++
+ src/services/bookings/welfareAutomationStore.ts    |   86 +
+ .../dashboard/appointmentActionPreferences.ts      |   23 +
+ .../dashboard/dashboardPreferencesStore.ts         |  235 ++
+ src/services/dashboard/sidebarOrderStore.ts        |   49 +
+ src/services/demo/demoEnvironment.ts               |   71 +
+ src/services/feedback/feedbackSettingsStore.ts     |  185 ++
+ src/services/feedback/formsService.ts              |   23 +
+ src/services/outlook/outlookService.ts             |   15 +
+ src/services/sms/communicationStore.ts             |   62 +
+ src/services/sms/smsService.ts                     |   17 +
+ src/services/sms/smsTemplateStore.ts               |   52 +
+ src/styles.css                                     | 2483 ++++++++++++++++++++
+ src/types/index.ts                                 |  104 +
+ src/utils/bookingFormat.ts                         |   30 +
+ src/vite-env.d.ts                                  |    1 +
+ tsconfig.json                                      |   18 +
+ vite.config.ts                                     |   11 +
+ 98 files changed, 20978 insertions(+)
+
+commit a3d9f89af7ef9bf956814105b606f8b61d4c61e3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Agent host session 54c17b86-f605-4440-98cd-d8bc13c986ed - turn 1
+
+commit f446ec110355cb6dfdf20645c8a86de202d30317
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Agent host session 54c17b86-f605-4440-98cd-d8bc13c986ed - turn 1 start
+
+commit 31474290f17d36afc50d8834f73fb958d1f5bbcb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Agent host session 54c17b86-f605-4440-98cd-d8bc13c986ed - baseline checkpoint
+
+ .gitignore                                         |  143 ++
+ .vscode/settings.json                              |    9 +
+ README.md                                          |   61 +
+ docs/IT-Notes/Bookings.md                          |  107 +
+ docs/IT-Notes/Confirmed-Bookings.md                |   73 +
+ docs/IT-Notes/Dashboard.md                         |  105 +
+ docs/IT-Notes/Login-Access.md                      |  146 ++
+ docs/IT-Notes/Pending-Bookings.md                  |   73 +
+ docs/IT-Notes/README.md                            |   60 +
+ docs/IT-Notes/Reporting.md                         |   76 +
+ docs/IT-Notes/SMS-Email.md                         |   36 +
+ docs/IT-Notes/Self-Booking-Portal.md               |  137 ++
+ docs/IT-Notes/Settings.md                          |   89 +
+ docs/IT-Notes/Welfare.md                           |   76 +
+ .../Architecture-and-Microsoft-365.md              |   59 +
+ docs/IT-Software-Strategy/README.md                |   39 +
+ docs/IT-Software-Strategy/Roadmap-and-Decisions.md |   63 +
+ .../IT-Software-Strategy/Workflows-and-Adoption.md |   38 +
+ docs/architecture.md                               |   79 +
+ index.html                                         |   13 +
+ package-lock.json                                  | 1899 +++++++++++++++
+ package.json                                       |   23 +
+ public/images/login-background.png                 |  Bin 0 -> 1460823 bytes
+ src/App.tsx                                        |  202 ++
+ src/SidebarOrganiser.css                           |   23 +
+ src/components/BookingOutcomeDialog.tsx            |   15 +
+ src/components/FeedbackRequestModal.css            |  125 +
+ src/components/FeedbackRequestModal.tsx            |  197 ++
+ src/components/ui/ITNotes.css                      |  175 ++
+ src/components/ui/ITNotes.tsx                      |  102 +
+ src/components/ui/OptionsMenu.css                  |    8 +
+ src/components/ui/PageHeader.tsx                   |   17 +
+ src/components/ui/StatCard.tsx                     |   18 +
+ src/components/ui/StatusBadge.tsx                  |    4 +
+ src/data/dummyData.ts                              |  114 +
+ src/data/itNotes.ts                                |   92 +
+ src/hooks/useBookings.ts                           |    6 +
+ src/hooks/useCommunicationRecords.ts               |    6 +
+ src/main.tsx                                       |   13 +
+ src/pages/About/About.css                          |   93 +
+ src/pages/About/About.tsx                          |  222 ++
+ src/pages/Bookings/Bookings.tsx                    |  626 +++++
+ src/pages/Bookings/BookingsUpgrade.css             |  137 ++
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx  |  314 +++
+ .../ConfirmedBookings/ConfirmedBookingsUpgrade.css |   12 +
+ src/pages/Dashboard/Dashboard.tsx                  |  604 +++++
+ src/pages/LoginAccess/LoginAccess.css              |  497 ++++
+ src/pages/LoginAccess/LoginAccess.tsx              |  335 +++
+ src/pages/PendingBookings/PendingBookings.tsx      |  421 ++++
+ src/pages/Reporting/Reporting.tsx                  | 1104 +++++++++
+ src/pages/Reporting/reporting.css                  |  633 +++++
+ src/pages/Reporting/reportingData.ts               |  141 ++
+ src/pages/SelfBookingPortal/SelfBookingPortal.css  |  649 +++++
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx  |  292 +++
+ src/pages/Settings/AnimalDashboardArt.tsx          |  119 +
+ src/pages/Settings/BrandingProfile.tsx             |  300 +++
+ src/pages/Settings/CommunicationSettings.tsx       |  593 +++++
+ src/pages/Settings/DashboardPreferences.tsx        |  441 ++++
+ src/pages/Settings/FeedbackSettings.css            |  213 ++
+ src/pages/Settings/ITSoftwareStrategy.tsx          |  138 ++
+ src/pages/Settings/PeopleAccess.css                | 1109 +++++++++
+ src/pages/Settings/ReportingControls.css           |  325 +++
+ src/pages/Settings/ReportingControls.tsx           |  371 +++
+ src/pages/Settings/SelfBookingSettings.css         |   12 +
+ src/pages/Settings/SelfBookingSettings.tsx         |   74 +
+ src/pages/Settings/Settings.tsx                    |  956 ++++++++
+ src/pages/Settings/SidebarPreferences.css          |    1 +
+ src/pages/Settings/SidebarPreferences.tsx          |   47 +
+ src/pages/Settings/WelfareSettings.tsx             |  400 ++++
+ src/pages/Settings/dashboardBranding.ts            |   78 +
+ src/pages/Settings/reportingControlSettings.ts     |  131 ++
+ src/pages/SmsEmail/SmsEmail.css                    |  171 ++
+ src/pages/SmsEmail/SmsEmail.tsx                    |  729 ++++++
+ src/pages/Welfare/Welfare.tsx                      |  300 +++
+ .../bookings/bookingQuickActionPreferences.ts      |   32 +
+ src/services/bookings/bookingStore.ts              |  161 ++
+ src/services/bookings/cdsLinkStore.ts              |   18 +
+ .../bookings/confirmedActionPreferences.ts         |   31 +
+ src/services/bookings/confirmedViewPreferences.ts  |    7 +
+ src/services/bookings/pendingLayoutPreferences.ts  |   17 +
+ src/services/bookings/selfBookingStore.ts          |  131 ++
+ src/services/bookings/welfareAutomationStore.ts    |   86 +
+ .../dashboard/appointmentActionPreferences.ts      |   23 +
+ .../dashboard/dashboardPreferencesStore.ts         |  235 ++
+ src/services/dashboard/sidebarOrderStore.ts        |   49 +
+ src/services/demo/demoEnvironment.ts               |   71 +
+ src/services/feedback/feedbackSettingsStore.ts     |  185 ++
+ src/services/feedback/formsService.ts              |   23 +
+ src/services/outlook/outlookService.ts             |   15 +
+ src/services/sms/communicationStore.ts             |   62 +
+ src/services/sms/smsService.ts                     |   17 +
+ src/services/sms/smsTemplateStore.ts               |   52 +
+ src/styles.css                                     | 2483 ++++++++++++++++++++
+ src/types/index.ts                                 |  104 +
+ src/utils/bookingFormat.ts                         |   30 +
+ tsconfig.json                                      |   18 +
+ vite.config.ts                                     |   11 +
+ 97 files changed, 20970 insertions(+)
+
+commit d599fc207e232d8e2039d4f8d5bab76bb1bdc0ef
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Document 1–14 day configurable window and minimum notice eligibility across both screens
+
+ docs/IT-Notes/Self-Booking-Portal.md | 12 ++++++++++--
+ 1 file changed, 10 insertions(+), 2 deletions(-)
+
+commit e62d5e9f01edcc8297341caa4e9dda023d04386e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Style compact flexible day-ahead booking window inputs
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit b2bbf891a897905ba318576b0bf904690abd505a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Style compact flexible day-ahead booking window inputs
+
+ src/pages/Settings/SelfBookingSettings.css | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit 8f3d1e0b6c317e90108fb1dedb03c17f97cbf43a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Add flexible day-ahead booking window controls in staff portal
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 12 ++++++++++--
+ 1 file changed, 10 insertions(+), 2 deletions(-)
+
+commit ddf96a1d6d16d8a934588a20fe22450cfed5fe79
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Add exact day booking window input and 1/2-week shortcuts to self-booking settings
+
+ src/pages/Settings/SelfBookingSettings.tsx | 12 +++++++++---
+ 1 file changed, 9 insertions(+), 3 deletions(-)
+
+commit fe7376dc836fdcb59ce6640f15534ceb3370a38e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Allow configurable 1–14 day client booking windows and exact notice days
+
+ src/services/bookings/selfBookingStore.ts | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 9cdf2e848a6b38e1a216509bfd1b4b82bb836d4e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Specify per-FC capacity, pending reservation, booking-window reopening and Outlook hold/sync rules
+
+ docs/IT-Notes/Self-Booking-Portal.md | 20 ++++++++++++++++++--
+ 1 file changed, 18 insertions(+), 2 deletions(-)
+
+commit 6c8982ff6964409277f26253e71ab97c3d08950d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Document shared staff/self booking calendar, limits and FC Session Slots Available label
+
+ docs/IT-Notes/Self-Booking-Portal.md | 13 ++++++++++++-
+ 1 file changed, 12 insertions(+), 1 deletion(-)
+
+commit 591b7da1b74a4a1fb4cadc8f05021e6ac3c8feed
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Rename available summary to FC Session Slots Available
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit d5773e91dac3a6c7fd9b53c10af723e06a6b0aac
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Clarify daily capacity is shared by staff and self-booking appointments
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 3a8682d4b545014067b2879d6c76dbb3c8feb808
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Clarify daily capacity is shared by staff and self-booking appointments
+
+ src/pages/Settings/SelfBookingSettings.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 9accbb9d788af87ac7bb416600c446fe947ff4a1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Style clickable booked appointments and details dialogs
+
+ src/pages/Bookings/BookingsUpgrade.css | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+
+commit 9b343b652a841d1d940393fa210e2c35b118ebf6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Style clickable booked appointments and details dialogs
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+commit bd2f67b476b65ddb7d72fb5711551237beb5fbff
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Enforce shared overlap and daily appointment cap in booking persistence
+
+ src/services/bookings/bookingStore.ts | 26 ++++++++++++++++++++++++++
+ 1 file changed, 26 insertions(+)
+
+commit 0a7d8572987ae2e0f3d61754673a0cdae3a2f570
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Lock normal booking calendar at shared daily cap and make booked slots show appointment details
+
+ src/pages/Bookings/Bookings.tsx | 26 ++++++++++++++++++++------
+ 1 file changed, 20 insertions(+), 6 deletions(-)
+
+commit ffebfbc158e508611b3304b33e657503c8bf93b1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Show staff and self bookings as clickable booked slots and enforce shared daily capacity
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 27 ++++++++++++++++-------
+ 1 file changed, 19 insertions(+), 8 deletions(-)
+
+commit 69c82e2b9f9a2a7403422cbd6a3b0b0870ed7e27
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Count all active staff and self-booked appointments in shared daily cap
+
+ src/services/bookings/selfBookingStore.ts | 21 +++++++++++++--------
+ 1 file changed, 13 insertions(+), 8 deletions(-)
+
+commit d6a4b8140f99186cfa50435bef259fe9ae6edb86
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Document configurable daily self-booking cap, hidden overlaps, cancellation behaviour and IT tests
+
+ docs/IT-Notes/Self-Booking-Portal.md | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+commit d7acd3e80c64e0fd53df5f1dbb517fd84fa5b3eb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Hide overlapping starts and lock daily calendar at configurable confirmed self-booking cap
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 15 +++++++++++++--
+ 1 file changed, 13 insertions(+), 2 deletions(-)
+
+commit 4ac5171890ff40379dcc396de95a5bab493a82f3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Expose 2/3/4 daily confirmed self-booking limit with workload advisory
+
+ src/pages/Settings/SelfBookingSettings.tsx | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+commit 63782e86c7212b4b3991596e18fbff1d203a3950
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Add configurable default two-per-day self-booking cap with booking-time enforcement
+
+ src/services/bookings/selfBookingStore.ts | 17 ++++++++++++++---
+ 1 file changed, 14 insertions(+), 3 deletions(-)
+
+commit 84a4df9f826a9bf61d3d93a12537037a30ee5d10
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Document clear portal labels, natural menu dismissal, confirmed booking lock and weekday-only rules
+
+ docs/IT-Notes/Self-Booking-Portal.md | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+commit 202093bc1043fc83e7121c1b81cbc6b55fc1b66f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Style compact confirmed-booking management link in portal summary
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 7bc7ccbf5738cad2442ac81e110986ba9bea4ce0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Link confirmed self-bookings directly to their management screen
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit f14b08d7b4b4fdb3eff0439ffcd478fa5d302aa9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Remove unnecessary weekend messaging from portal settings
+
+ src/pages/Settings/SelfBookingSettings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 9522dc2dbc955817231be3b9b9e8d1bfcc1053f7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Prevent removal of confirmed booking slots during self-booking settings updates
+
+ src/services/bookings/selfBookingStore.ts | 12 +++++++++++-
+ 1 file changed, 11 insertions(+), 1 deletion(-)
+
+commit 746669bc48f7c676a45e6cd283fb2edba866ec1b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Clarify booking availability and close portal menu naturally; protect booked slots
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 32 +++++++++++++++++------
+ 1 file changed, 24 insertions(+), 8 deletions(-)
+
+commit f633fb450bfd8660c3c0d1c519cdcdb0a0fd72d9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Style tactile adjacent title dropdown for Self-Booking Portal
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit 94f80402d96ef33cf70254dc4f290d1f1d28ab08
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-11-04
+
+    Place pressable Self-Booking Portal dropdown beside title
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 13 ++++++++++++-
+ 1 file changed, 12 insertions(+), 1 deletion(-)
+
+commit c812cc59f47976c2f8d6e51f5c3bb44259f230f7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Blend original login background with subtle blue petal accent and soft translucent sign-in card
+
+ src/pages/LoginAccess/LoginAccess.css | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 668796ff1a920defc9e4b2d1a6ba93bf101ebbba
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Add subtle blue floral leaf ornament to existing login tree artwork
+
+ src/pages/LoginAccess/LoginAccess.tsx | 28 ++++++++++++++++++++++++++++
+ 1 file changed, 28 insertions(+)
+
+commit 442692b37f61148f3c9db9de28511c28ce19f456
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Unify booking field label and input alignment across both columns
+
+ src/pages/Bookings/BookingsUpgrade.css | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+
+commit 46f1f7ca7059f5f56ba9a15d18e5564e36964a24
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Match mobile field structure to DOB and address for exact vertical alignment
+
+ src/pages/Bookings/Bookings.tsx | 10 ++++++----
+ 1 file changed, 6 insertions(+), 4 deletions(-)
+
+commit f87f45edf574459d7993230285b2865c416e1978
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Keep required markers inline with Client Name and Mobile labels
+
+ src/pages/Bookings/BookingsUpgrade.css | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit b0c5ffca9c5c24367c28c7d11b9c14c861209dc9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Compact visible booking fields into aligned responsive two-column grid
+
+ src/pages/Bookings/BookingsUpgrade.css | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit c1587217fc14cf800871f473e22f8edca7ed3a28
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Style selectable address autocomplete results and manual fallback
+
+ src/pages/Bookings/BookingsUpgrade.css | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit 4e72a3db15f85d2b90e7f1e0fe5f8cc97ba5c1c2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Support Australia-wide address autocomplete via optional Geoapify lookup with manual fallback
+
+ src/pages/Bookings/Bookings.tsx | 32 +++++++++++++++++++++++++++++++-
+ 1 file changed, 31 insertions(+), 1 deletion(-)
+
+commit 920b0cd566c400a16afd6f2bdc235bcb5ac9cdf1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Ensure Australian locality regular expression handles whitespace and postcode
+
+ src/pages/Bookings/Bookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 23b9061a3f6a177a1d5c8022bf1f65da91523455
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Correct multiline address matching regex and state/postcode parsing
+
+ src/pages/Bookings/Bookings.tsx | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit 911b08748ed5fd044b3c9640780055ee3a4ea0bc
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Recognise NSW and Australian multiline CRM addresses and offer non-destructive spelling suggestion
+
+ src/pages/Bookings/Bookings.tsx | 23 +++++++++++++++++++----
+ 1 file changed, 19 insertions(+), 4 deletions(-)
+
+commit 2666fa1b5cdfddf8fe5c3ae4906a0e79c07ece8c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Ignore blank CRM phone entries and prevent false mobile autofill
+
+ src/pages/Bookings/Bookings.tsx | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 7e55cbd90a8c0772d0e10fe12ccef162743a1735
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Align CRM paste beside Client Name with responsive booking form
+
+ src/pages/Bookings/BookingsUpgrade.css | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit c9e80fc797ac2e36fd0ed4119aca6b47bd41399f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Fix CRM parsing of plain text, tabs and date of birth
+
+ src/pages/Bookings/Bookings.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit fa292a7be08c2d7c957f6603844c7b7c089697e4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Parse tab-delimited CRM fields and suggest matching clients as typing
+
+ src/pages/Bookings/Bookings.tsx | 42 ++++++++++++++++++++++-------------------
+ 1 file changed, 23 insertions(+), 19 deletions(-)
+
+commit 050a4c4d6f5a30117843c79bae8baf821c96fce8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Style independent CRM paste helper on booking form
+
+ src/pages/Bookings/BookingsUpgrade.css | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+
+commit b5a9e26de5876f57d6fd1320765beab310b62e80
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-27
+
+    Add CRM paste-to-booking mapping and keep new-client name entry unobstructed
+
+ src/pages/Bookings/Bookings.tsx | 34 ++++++++++++++++++++++++++++++++--
+ 1 file changed, 32 insertions(+), 2 deletions(-)
+
+commit 701cc5a83cb3bb2f3d4e7d3075631b67ee16c49d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Decouple Confirmed Booking quick actions from Dashboard action preferences
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 10 +---------
+ 1 file changed, 1 insertion(+), 9 deletions(-)
+
+commit f766a911efb6abebfbfc164a1c45d154d88f17e5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Match New Client Booking header white text to dark blue background
+
+ src/pages/Bookings/BookingsUpgrade.css | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit fea2afd22f8932466a5509e2003fb4a3da9f057c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Style embedded existing-client picker for ergonomic booking entry
+
+ src/pages/Bookings/BookingsUpgrade.css | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit ad21929608d752659ee3c263eae51db396a5c338
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Place existing-client selector inside Client Name field
+
+ src/pages/Bookings/Bookings.tsx | 28 ++++++++++++++--------------
+ 1 file changed, 14 insertions(+), 14 deletions(-)
+
+commit f0ae9e693728ffd649020698f51cf2d85e58b621
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Style individual booking field visibility toggles
+
+ src/pages/Bookings/BookingsUpgrade.css | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit f54aaea96c7356cd9fd560e24c25a72a244ec1be
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Persist independently selected optional booking fields without hiding them on dropdown close
+
+ src/pages/Bookings/Bookings.tsx | 39 ++++++++++++++++++++-------------------
+ 1 file changed, 20 insertions(+), 19 deletions(-)
+
+commit a8b70fc017f9d50f33ba6167b6996d6af1093d6e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Improve readability and contrast of New Client Booking heading
+
+ src/pages/Bookings/BookingsUpgrade.css | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit 0d5e231b476ede1b0f6d8c28a3da880e79115ebb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Place manual session display preference under Settings > Workflow & Display > Bookings
+
+ src/pages/Settings/Settings.tsx | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 02b3b70fad3928447694552bf69cb7d1669061ef
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Remove manual session setting from Quick Actions menu
+
+ src/pages/Bookings/Bookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 5f55ade87f8d54c13bb4ec60e7c818bcf8da9c56
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Give bookings heading and actions tactile card interactions
+
+ src/pages/Bookings/BookingsUpgrade.css | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 974103096025f7dbc2d94f4f1da7aac779775668
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Simplify client booking form with collapsible details, client history and manual session preference
+
+ src/pages/Bookings/Bookings.tsx | 22 +++++++++++++++-------
+ 1 file changed, 15 insertions(+), 7 deletions(-)
+
+commit 3a74dcb417fb12437c0ebfaec506e242a7553273
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Polish SMS A4 PDF print design with branded header, metadata and readable table
+
+ src/pages/SmsEmail/SmsEmail.css | 28 ++++++++++++++++++++++++++++
+ 1 file changed, 28 insertions(+)
+
+commit d8eb6359d616351a13eabecad07ff456c02b771c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Add print-time timestamp and polished SMS report structure
+
+ src/pages/SmsEmail/SmsEmail.tsx | 15 +++++++++------
+ 1 file changed, 9 insertions(+), 6 deletions(-)
+
+commit 4d118de556a23d7d350553a07040dcd08163ff56
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Remove duplicate Create SMS toolbar button and support right-click SMS heading
+
+ src/pages/SmsEmail/SmsEmail.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 228cafd59aac22511b658f95d4eb7732174159b5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Style tactile SMS heading and side-by-side messages preview
+
+ src/pages/SmsEmail/SmsEmail.css | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+
+commit b74dc0cd4622d2f4cc1fca7d89145b68824f41ae
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Split SMS composer and message viewing with blank default side panel
+
+ src/pages/SmsEmail/SmsEmail.tsx | 34 +++++++++++++++++++++++-----------
+ 1 file changed, 23 insertions(+), 11 deletions(-)
+
+commit 98950ed3bd2303ae935300bc074b293fb4935723
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Style pressable Dashboard header and compact right-click display menu
+
+ src/styles.css | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+commit a27761067d96a9d86d5e861ad2c1cb81c32ff05e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Make Dashboard heading tactile with right-click display menu and preferences link
+
+ src/pages/Dashboard/Dashboard.tsx | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+commit 37bbd2323f1cdd1eaf30431d24018197f2a14b62
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Align Dashboard Filter directly beside status shortcuts
+
+ src/styles.css | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 6b8f55a73b0acb1b0007112c0593f733e8108f7e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Fix no-show and welfare Dashboard card destinations
+
+ src/pages/Dashboard/Dashboard.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 9c0a7ca798741e7b2e653bda24db3b5456d75c56
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Navigate Dashboard summary cards to dedicated screens and simplify action filters
+
+ src/pages/Dashboard/Dashboard.tsx | 19 ++++++++++++-------
+ 1 file changed, 12 insertions(+), 7 deletions(-)
+
+commit 741e59fe04af15cdc883043bf4eb8b422d4f122f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Add tactile Dashboard cards, shortcuts and navigation styling
+
+ src/styles.css | 28 ++++++++++++++++++++++++++++
+ 1 file changed, 28 insertions(+)
+
+commit 92f2d77b1b3f7256d046b7933e406d9eda1e28f6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Streamline Dashboard and persist right-click quick action customisation
+
+ src/pages/Dashboard/Dashboard.tsx | 36 ++++++++++++++++--------------------
+ 1 file changed, 16 insertions(+), 20 deletions(-)
+
+commit 9b05a28986fce86e74d06a988eebf3f98cd4d7f1
+Merge: 45a7bf7 1148b55
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Merge branch 'main' of https://github.com/ronstarrrrr/Client-Engagement-System-
+
+commit 45a7bf74cbb127ad8fbbb85a2c3deeabec471604
+Merge: 7180714 0f3c66a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Merge branch 'main' of https://github.com/ronstarrrrr/Client-Engagement-System-
+    # Please enter a commit message to explain why this merge is necessary,
+    # especially if it merges an updated upstream into a topic branch.
+    #
+    # Lines starting with '#' will be ignored, and an empty message aborts
+    # the commit.
+
+commit 1148b552ce5ba388a3e06eff8c06526eb9b864a7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Use single transparent blue blossom frame for login page
+
+ src/pages/LoginAccess/LoginAccess.css | 14 +++++---------
+ 1 file changed, 5 insertions(+), 9 deletions(-)
+
+commit 740cfbc3184c7e7ba1816cf90ef839029b20ae3e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Soften login tree image integration without obscuring blossoms
+
+ src/pages/LoginAccess/LoginAccess.css | 8 ++++++--
+ 1 file changed, 6 insertions(+), 2 deletions(-)
+
+commit 7180714b034ba8da8cfab1a6aaa488346b261b94
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add new login tree background
+
+ public/images/login-background1.png | Bin 0 -> 2710744 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 0f3c66a02f7bc889d6778614cc6036f8c1fddf68
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Use uploaded login-background1.png and remove duplicate tree overlays
+
+ src/pages/LoginAccess/LoginAccess.css | 36 +----------------------------------
+ 1 file changed, 1 insertion(+), 35 deletions(-)
+
+commit 19dfa370a954c7503a7b0c39f8c0307a985821cd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Restore visible full-strength tree artwork behind login
+
+ src/pages/LoginAccess/LoginAccess.css | 55 ++++++++++++++++++-----------------
+ 1 file changed, 29 insertions(+), 26 deletions(-)
+
+commit e3e62fe3754ea3ba8a441eeb8776311d07675f6f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Frame login with inward-leaning mirrored blossom trees
+
+ src/pages/LoginAccess/LoginAccess.css | 62 +++++++++++++++--------------------
+ 1 file changed, 27 insertions(+), 35 deletions(-)
+
+commit e847e91e70939faf87ff0255aba83b90ed6d183b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Add soft angled mirrored blossom trees around login screen
+
+ src/pages/LoginAccess/LoginAccess.css | 38 +++++++++++++++++++++++++++++++++++
+ 1 file changed, 38 insertions(+)
+
+commit e215953413b085a3559f5a2d150767b34daec77c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-26
+
+    Blend login tree artwork softly into login page background
+
+ src/pages/LoginAccess/LoginAccess.css | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit c247126f0bf12a6fd4b5af20269a05737790cf8c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Restore login tree background
+
+ public/images/login-background.png | Bin 0 -> 1844744 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78c5a5b8ed19784e26c275102fe5d5d074473358
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Correct Dashboard control JSX nesting and place Filter last
+
+ src/pages/Dashboard/Dashboard.tsx | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit 3a4d8d7d53a6f81a8248fcf8842f38447bd1c0c8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Offer both Dashboard workflows and arrange Table Cards Filter in one row
+
+ src/pages/Dashboard/Dashboard.tsx | 24 ++++++++++++------------
+ 1 file changed, 12 insertions(+), 12 deletions(-)
+
+commit 894da3c80e8a0bcb7bc060fdaa49da29a065664f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add saved Dashboard quick action visibility choice
+
+ src/pages/Settings/DashboardPreferences.tsx | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 3260e52ea8c1a198136b98073da246e0cca8bdf4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add saved Dashboard quick action visibility choice
+
+ src/services/dashboard/dashboardPreferencesStore.ts | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 43df5beab7b3268cf7ffd0957c5b2202634180b0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Keep pending date navigation and Today controls close together
+
+ src/pages/PendingBookings/PendingBookings.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 9c46903a21e1d6efe386b15cd79dc8d96b706b16
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Clean up pending settings types and avoid duplicate default Rebook shortcut
+
+ src/services/bookings/pendingLayoutPreferences.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit d666ea9f033c35728460f7ecb722011e5b6786a3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Clean up pending settings types and avoid duplicate default Rebook shortcut
+
+ src/pages/Settings/Settings.tsx | 6 +-----
+ 1 file changed, 1 insertion(+), 5 deletions(-)
+
+commit 3d0a2e6d7b9f1c205707950f9885286969b6d87b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Persist configurable pending columns and primary versus overflow actions in Settings
+
+ src/pages/Settings/Settings.tsx | 32 ++++++++++++++++++++++++++++++--
+ 1 file changed, 30 insertions(+), 2 deletions(-)
+
+commit 84334efc34f86daa4ef07dabfa16be311e1ac3fa
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Redesign Pending table columns, follow-ups and overflow actions for ergonomics
+
+ src/pages/PendingBookings/PendingBookings.tsx | 171 +++++++++-----------------
+ 1 file changed, 57 insertions(+), 114 deletions(-)
+
+commit b29787a7eb24ccba335c09e92722612a30d1d6d9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add persistent pending table column and action layout preferences
+
+ src/services/bookings/pendingLayoutPreferences.ts | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit f1f5b719f2ab6fadd2ce7daee45e447aa3f2fd2b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Fix unterminated JSX map expression in confirmed bookings
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit d733ccab8d84f13c0fd308d4f1d0b0c089428890
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Apply shared shortcut order and visibility in Confirmed Bookings
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 10 +++++++++-
+ 1 file changed, 9 insertions(+), 1 deletion(-)
+
+commit 4b615da4984104ba5043eb195672669f58f20b39
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Use compact FC application heading
+
+ src/App.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 037bf8b9d0e8ab5e2a2b745cab8da905b431f180
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Connect Pending Bookings shortcuts to shared Dashboard Settings
+
+ src/pages/PendingBookings/PendingBookings.tsx | 24 ++++++++++++++++++------
+ 1 file changed, 18 insertions(+), 6 deletions(-)
+
+commit 720d29e5eb4ed96696015f449514335d2cc98e71
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add Dashboard favourite action and visibility controls to settings
+
+ src/pages/Settings/DashboardPreferences.tsx | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit f556b8ef508c01eacff99d60c3efd8523d76d0d7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add shared configurable action shortcuts and compact dashboard filters
+
+ src/pages/Dashboard/Dashboard.tsx | 54 +++++++++++++++++++++++++++++++--------
+ 1 file changed, 43 insertions(+), 11 deletions(-)
+
+commit 2a09d290889d9cdc56429baec536ba264e0dec0d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add shared dashboard appointment action preferences
+
+ .../dashboard/appointmentActionPreferences.ts      | 23 ++++++++++++++++++++++
+ 1 file changed, 23 insertions(+)
+
+commit f66dd1668e9c223cf1261f395b9fbd829672c9be
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Simplify confirmed booking action labels and remove redundant next-session shortcut
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 114ff60559e2597a4372b6be5240c2807b284786
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Refine dashboard booking shortcuts, filters and compact quick-action labels
+
+ src/pages/Bookings/Bookings.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 3ef566348300c283443ae993ec930bca990bc8e5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Refine dashboard booking shortcuts, filters and compact quick-action labels
+
+ src/pages/Dashboard/Dashboard.tsx | 14 ++++++--------
+ 1 file changed, 6 insertions(+), 8 deletions(-)
+
+commit b507db9e4119429f279efdf6071322844985a40f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Present released available dates in two compact side-by-side appointment summary cards
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 38 +++++++++++++++++++++++
+ 1 file changed, 38 insertions(+)
+
+commit cb2a7b131f9799c11c2cf05a8d25c7577d697b30
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Show two available appointment dates per Day spread and page between pairs
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 11 +++++++----
+ 1 file changed, 7 insertions(+), 4 deletions(-)
+
+commit 7a371dfb214340737d05d242560f1a019eb1e33d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Correct JSX for adjacent calendar summary controls and original slot picker
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 3 +--
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+
+commit 72cf4d80dd94680a9b72ddde6cc772368c5cf5bd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Keep summary controls adjacent to calendar title and navigation close for RSI
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+commit f1675cb64f4493617704d3044e95d201aea7e598
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Place Available Day Week View All controls beside Calendar availability heading, keep slot view separate
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 22 ++++++++++++----------
+ 1 file changed, 12 insertions(+), 10 deletions(-)
+
+commit 88d2e25cf71d64f097c72817b0a0286e113b2286
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Restore original slot picker and move Available summary view controls alongside calendar stats
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 80 ++++++++---------------
+ 1 file changed, 29 insertions(+), 51 deletions(-)
+
+commit 69d30a95dc0164d5f0f97e11f1bf035aaae358ac
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Style side-by-side booking days and grouped Prev Next Day Week All controls
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 86 +++++++++++++++++++++++
+ 1 file changed, 86 insertions(+)
+
+commit 2910ebf723d97c69e91ecd6ab36ee7573cd87745
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Rebuild self-booking calendar with nearby navigation and side-by-side Day Week All slot cards
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 64 +++++++++++++++++------
+ 1 file changed, 49 insertions(+), 15 deletions(-)
+
+commit 7f92f28ec124a0b64dbf416192b1d32aa9764d75
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Limit height of View All for a comfortable scrolling appointment summary
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+
+commit b9ee9cba6ca42270aa95637300ea1fda76470ead
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Keep View All appointment summary scrollable for high-volume schedules
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 797ef912bf39ca92c6fb6aed11414548057e83b4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Style compact Day Week View All summary navigation with pressed arrows
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 52 +++++++++++++++++++++++
+ 1 file changed, 52 insertions(+)
+
+commit 0c25f1755f7cd3a3eec8bc209133222df2e1bb20
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add Day Week View All controls and bounded arrows for released appointment summary
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 29 ++++++++++++++++++++++-
+ 1 file changed, 28 insertions(+), 1 deletion(-)
+
+commit aa6c02c55895bf2d3b884a1de02094594c5faa18
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Place appointment count immediately beside summary date
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 8fd0793e77f0c21d87a9f60bea7fd8c99a3f146a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Style grouped availability summary with nearby oval Withdraw controls and clickable card headings
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 110 ++++++++++++++++++++++
+ 1 file changed, 110 insertions(+)
+
+commit e18c2f5d607c1f3daf7275ed691f34fe404cd281
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Group available appointments by date and make portal card headings toggle sections
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 34 ++++++++++++++++-------
+ 1 file changed, 24 insertions(+), 10 deletions(-)
+
+commit 5cc6450a019040d00d8f33e802706e79e09e1443
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Keep Self-Booking Available count and summary live, future-only and updated at midnight
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 39 ++++++++++++++++-------
+ 1 file changed, 27 insertions(+), 12 deletions(-)
+
+commit 2ac97ea1cd818433492d9a9b78f604076a37b392
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Count each eligible released appointment immediately while clearly flagging paused portal
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 11 ++++++-----
+ 1 file changed, 6 insertions(+), 5 deletions(-)
+
+commit d9f3a19cf2a54581eac23772e4193260b67723b5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Match portal settings and shareable link to tactile 2.5D metrics; enlarge summaries
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 72 +++++++++++++++++++++++
+ 1 file changed, 72 insertions(+)
+
+commit 749f25c254a62a6a72fa5f198c96a2c1213c06f3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Clarify live available-slot totals and concise date-time summaries in Self Booking
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 20 +++++++++++++++++---
+ 1 file changed, 17 insertions(+), 3 deletions(-)
+
+commit 568fe7645c770f212aee6fbcf696baaeec83d84e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Give calendar full width when portal settings and link are both minimised
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+commit 42f99958b125c980bdc0b667f716c1820a47147a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Apply accessible 2.5D Self-Booking cards pressed interactions and larger text
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 175 ++++++++++++++++++++++
+ 1 file changed, 175 insertions(+)
+
+commit 7aa2d71a633d4620ee69d35e2965f53d57766231
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Separate portal settings and link into raised panels and expand calendar when both are minimised
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 10 +++++++---
+ 1 file changed, 7 insertions(+), 3 deletions(-)
+
+commit fc78da55ebf057190f933d8bd6f6b5b4e32bdd57
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Give About slideshow clean professional navigation copy
+
+ src/pages/LoginAccess/LoginAccess.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 9ceef76666ac176c34ed9c3594ca7a21f8291aff
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Clarify understated About Ozzy Mate toolbar label
+
+ src/components/ui/ITNotes.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit a33765541fc848801e68d5869980d502bbfc9bf8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Simplify About toolbar button to match quiet premium login design
+
+ src/components/ui/ITNotes.css | 70 ++++++++++++++++++++-----------------------
+ 1 file changed, 33 insertions(+), 37 deletions(-)
+
+commit f33c03a2c62635fabad47062a0133307118f36bf
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Replace cartoon About clouds with crisp elegant welcome panel and no blur
+
+ src/pages/LoginAccess/LoginAccess.css | 242 +++++++++++++++++++++-------------
+ 1 file changed, 150 insertions(+), 92 deletions(-)
+
+commit 0b4d237d2f45ac0b1a9df028e93fdc6129dfee95
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Keep Login About clearly visible beside IT Notes on desktop and mobile
+
+ src/components/ui/ITNotes.css | 27 +++++++++++++++++++++++++++
+ 1 file changed, 27 insertions(+)
+
+commit 0576d24f158f9c9b81a9e93f24e910654ca08311
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Style visible About cloud button alongside IT Notes
+
+ src/components/ui/ITNotes.css | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit 067abf07e27deb8267e679eae5803b310768c9da
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Connect toolbar About button to three-cloud slideshow
+
+ src/pages/LoginAccess/LoginAccess.tsx | 17 +++++++----------
+ 1 file changed, 7 insertions(+), 10 deletions(-)
+
+commit 221b609fe029efc1c0a9346f99cbb96e51ad3b47
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Place Login About cloud trigger directly beside IT Notes
+
+ src/components/ui/ITNotes.tsx | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit 4fc6ee688b5602bd97b45b0a1e8d99f038e09f3b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Make About Ozzy Mate cloud large and visible above login card
+
+ src/pages/LoginAccess/LoginAccess.css | 44 +++++++++++++++++++++++++++++++++++
+ 1 file changed, 44 insertions(+)
+
+commit 2886923bbacfbd7221656ff2a0caab76b39ec89f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Move About cloud outside sign-in box to prominent login page position
+
+ src/pages/LoginAccess/LoginAccess.tsx | 16 +++++++++-------
+ 1 file changed, 9 insertions(+), 7 deletions(-)
+
+commit 67b5a6e336ac3a42dcbf61f901d8fd07ae090ed6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Style three-step About modal as soft raised cloud bubbles
+
+ src/pages/LoginAccess/LoginAccess.css | 52 +++++++++++++++++++++++++++++++++++
+ 1 file changed, 52 insertions(+)
+
+commit 5e19f9ed81862881652ecce8461b3dc92da854f5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Add three-step cloud About experience with concise staff welcome messaging
+
+ src/pages/LoginAccess/LoginAccess.tsx | 55 +++++++++++++++++++++++++----------
+ 1 file changed, 40 insertions(+), 15 deletions(-)
+
+commit 7ef5206acc3a148d8cbb72fdc46d5e83928745b1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Keep Microsoft sign-in polish and give outer login card gentle 3D depth
+
+ src/pages/LoginAccess/LoginAccess.css | 84 ++++++++---------------------------
+ 1 file changed, 19 insertions(+), 65 deletions(-)
+
+commit 3cc0100485f4622e55fe3e9dcb771b70a8fd2729
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-25
+
+    Refine login with subtle 2.5D surfaces and tactile controls; preserve tree and logic
+
+ src/pages/LoginAccess/LoginAccess.css | 81 +++++++++++++++++++++++++++++++++++
+ 1 file changed, 81 insertions(+)
+
+commit b0c11d42aaf5f97cb934a051766179e5a06111be
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Polish unified Dashboard period arrows and status visibility dropdown
+
+ src/styles.css | 22 ++++++++++++++++++++++
+ 1 file changed, 22 insertions(+)
+
+commit 7fd0294d7fcf5092c5bbeadba3492ccd8fb0f37e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Clean up obsolete dashboard panel helpers and align reminders with active period
+
+ src/pages/Dashboard/Dashboard.tsx | 39 ++-------------------------------------
+ 1 file changed, 2 insertions(+), 37 deletions(-)
+
+commit eaf9b865c159a2fcb361dea1c06d7a06ad1b0b51
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Remove redundant No Show and Welfare Dashboard panels from preferences
+
+ src/services/dashboard/dashboardPreferencesStore.ts | 4 +---
+ 1 file changed, 1 insertion(+), 3 deletions(-)
+
+commit b8fc83a90ff789fe27ae01d241c780e3b0be0322
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Unify Dashboard appointment statuses with shared period navigation and filtering
+
+ src/pages/Dashboard/Dashboard.tsx | 152 +++++++++++++++++++++-----------------
+ 1 file changed, 86 insertions(+), 66 deletions(-)
+
+commit 2378f7d08a3d7506cfaee2bbc63cba112e2479cb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Restore original login tree image background
+
+ src/pages/LoginAccess/LoginAccess.css | 28 ++++++++++++++++++++++++++++
+ 1 file changed, 28 insertions(+)
+
+commit 740c6d10a95388fc92bc47c2c4524aaa6cf8b253
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Apply shared 2026 raised page headers and tactile Settings and appointment controls
+
+ src/styles.css | 90 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 90 insertions(+)
+
+commit c24f0dc0debc6a797397a68e2c36dc61142f8074
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Fix Dashboard date labels in new appointment workspace
+
+ src/pages/Dashboard/Dashboard.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 6f3a74ba4586c305db0ddac3b1993f4c69c6ce48
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Add personalised dashboard appointment filters layouts and inline attendance booking actions
+
+ src/pages/Dashboard/Dashboard.tsx | 141 ++++++++++++++++++++++++++------------
+ 1 file changed, 99 insertions(+), 42 deletions(-)
+
+commit 6bf0170589021471669013b527e661f028715ef4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-23
+
+    Add re-orderable hideable 2.5D Settings shortcut cards with saved layout
+
+ src/pages/Settings/Settings.tsx | 70 +++++++++++++++++++++++++++++++++--------
+ 1 file changed, 57 insertions(+), 13 deletions(-)
+
+commit c47a52b2121348314c0f93d3ce7b99625b744b5e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Revert login tree background trial to original login design
+
+ src/pages/LoginAccess/LoginAccess.css | 30 ------------------------------
+ 1 file changed, 30 deletions(-)
+
+commit c1cc0e3cc384af77d420fab5ca3f6e9154fe2383
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Point login tree background to existing public/images/login-background.png
+
+ src/pages/LoginAccess/LoginAccess.css | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 376042d320f07343922ef6eac7a57c071a186e3a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Restore original generated tree artwork as Login background when asset is present
+
+ src/pages/LoginAccess/LoginAccess.css | 30 ++++++++++++++++++++++++++++++
+ 1 file changed, 30 insertions(+)
+
+commit 36d40aedc8a35ba2aef3e26d495d5a12b4e98dbb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Stop 2026 design trial from overriding custom login tree backgrounds
+
+ src/styles.css | 8 ++------
+ 1 file changed, 2 insertions(+), 6 deletions(-)
+
+commit eea4fbba8f91e30ffa81f00b63b55d2b802a5a77
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Trial Ozzy Mate 2026 shared design surfaces typography tables and accessible controls
+
+ src/styles.css | 124 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 124 insertions(+)
+
+commit b97bb67dc0908792e24288e7800762cb7325c718
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Remove SMS card hover colour changes; keep tactile motion and click-only darkening
+
+ src/pages/SmsEmail/SmsEmail.css | 15 +++++++--------
+ 1 file changed, 7 insertions(+), 8 deletions(-)
+
+commit f7bf56634c5773675f00fb028296a182f16f0558
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Darken SMS cards in their own blue green red colours on hover and press
+
+ src/pages/SmsEmail/SmsEmail.css | 26 ++++++++++++++++++++++++++
+ 1 file changed, 26 insertions(+)
+
+commit ebbe4cdadabbd045ff7051b0bda51c9d720a50f3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Default subsequent client sessions to Confirmed and correct confirmed rule type
+
+ src/services/bookings/confirmedActionPreferences.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 165a4ee9ed75cc15fe5daf649552d1c31d2d5534
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Keep Pending native date picker visible and accessible in unified toolbar
+
+ src/styles.css | 23 +++++++++++++++++++++++
+ 1 file changed, 23 insertions(+)
+
+commit 2c7ca6cd76a755bb450fe80c7258b93784cff0fb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Keep Welfare active queues consistent and allow correcting No Show to Attended
+
+ src/pages/Welfare/Welfare.tsx | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+commit cff0eda6581ad4a3cb6f19403cdd7ba3f8dc2eeb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Count active No Show and Welfare queues separately on Dashboard, preserving records
+
+ src/pages/Dashboard/Dashboard.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 5322a0d86f17a8e618224fce62f71662656486e3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Expose configurable No Show to Welfare and closure options in Settings
+
+ src/pages/Settings/WelfareSettings.tsx | 10 ++++++----
+ 1 file changed, 6 insertions(+), 4 deletions(-)
+
+commit adcdf7d122f57c40cb9123bb4a7cac615d9a2140
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Add configurable day-end No Show, welfare follow-up and active queue closure with audit history
+
+ src/services/bookings/welfareAutomationStore.ts | 90 ++++++++++++++++++++-----
+ 1 file changed, 72 insertions(+), 18 deletions(-)
+
+commit 11c28f6520f0b14495d0a7965b759385eb0b4f5f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Keep Confirmed Today highlight reliable across locales
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit c537ca8622f459afc91c2af98d165e9472b82c9b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Remove unused old Pending initial date selection
+
+ src/pages/PendingBookings/PendingBookings.tsx | 9 ---------
+ 1 file changed, 9 deletions(-)
+
+commit 8a30d939816a1ef55e6d3bfc0337bef80a7b99b2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Bring SMS summary cards in line with Dashboard elevated 2.5D styling
+
+ src/pages/SmsEmail/SmsEmail.css | 47 +++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 47 insertions(+)
+
+commit c7209143dfd5dc6d9920fbee52ee9f41b2bf268a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Style shared accessible calendar toolbar for Pending and Confirmed
+
+ src/styles.css | 62 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 62 insertions(+)
+
+commit 5d87506cada4b845114403f2e8938e9bed9972b8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Unify Confirmed appointment navigation with Pending day/week arrows and View All
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 40 +++++++++++++++--------
+ 1 file changed, 27 insertions(+), 13 deletions(-)
+
+commit c570b3704937e89508cbab3d214bda9b72162bfe
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Unify Pending calendar navigation with next/previous day and week and View All
+
+ src/pages/PendingBookings/PendingBookings.tsx | 53 +++++++++++++++------------
+ 1 file changed, 30 insertions(+), 23 deletions(-)
+
+commit 56cc4d59863550a7d33849845cabf56dc16195a1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Align upcoming Dashboard booking counts and group appointment date navigation
+
+ src/pages/Dashboard/Dashboard.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 8418da7537479917799f6d24628d843764e27941
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-22
+
+    Polish Dashboard stats into larger raised 2.5D interactive cards
+
+ src/styles.css | 86 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 86 insertions(+)
+
+commit 497e010c93dce11bf3d472d21e6f466ca7c9fa97
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-21
+
+    Auto-forward Ozzy Mate's fixed Vite preview port in Codespaces
+
+ .vscode/settings.json | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+
+commit 91075bca65d40e667a6f1bd1b413414cbeaaf231
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-21
+
+    Fix Codespaces preview to a stable Vite port
+
+ vite.config.ts | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit a6b9b877439bb4a49c587717f49a089c04f156e1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Label Day Week Month views correctly and show booking dates on multi-day dashboard
+
+ src/pages/Dashboard/Dashboard.tsx | 13 ++++++++-----
+ 1 file changed, 8 insertions(+), 5 deletions(-)
+
+commit c985ad8e44b2a90afe22c7105718a2f167f7d98b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Add Day/Week/Month dashboard views showing only dates from today forward and chronological order
+
+ src/pages/Dashboard/Dashboard.tsx | 16 ++++++++--------
+ 1 file changed, 8 insertions(+), 8 deletions(-)
+
+commit 65b133444b434d2c42b7d23b8f836f24c55e4737
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Restore Hide Section actions on all Dashboard panels
+
+ src/pages/Dashboard/Dashboard.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 43952dfaa1144c651cc8f585e65482f86179bcd8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Style expandable Ozzy Mate benefits, origin story and project promise
+
+ src/pages/About/About.css | 33 +++++++++++++++++++++++++++++++++
+ 1 file changed, 33 insertions(+)
+
+commit 61ce64c91b03edf6b20dfc78434d3ee1f0697ae7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Tell Ozzy Mate origin over a cuppa and add interactive three-part benefits chapter
+
+ src/pages/About/About.tsx | 101 ++++++++++++++++++++++++++++++++++------------
+ 1 file changed, 76 insertions(+), 25 deletions(-)
+
+commit 7fb4a6fb6f96326d07773915dfef4dab9f1d56cb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Fix missing JSX expression brace in Dashboard header actions
+
+ src/pages/Dashboard/Dashboard.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 18793e809364db6c92d8f6f71671f175ef1f399e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Insert About beneath Login for existing saved sidebar layouts while preserving drag order
+
+ src/services/dashboard/sidebarOrderStore.ts | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+commit 4ff74ec7ca8c6198fe5ed991861e5d23dab45d5a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Uniform light-blue Reporting sections plus coloured hoverable draggable home KPI cards
+
+ src/pages/Reporting/reporting.css | 20 ++++++++++++++++----
+ 1 file changed, 16 insertions(+), 4 deletions(-)
+
+commit 7580a14f6f4d30b7927a54e6c65c85ca46631d64
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Use one soft blue for Settings and keep dashboard testing buttons compact
+
+ src/styles.css | 8 ++++++--
+ 1 file changed, 6 insertions(+), 2 deletions(-)
+
+commit f790daa136e58fccb41dcd91f954a8de14866187
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Make main Reporting KPIs drag-reorderable with saved positions and per-metric classes
+
+ src/pages/Reporting/Reporting.tsx | 46 ++++++++++++++++++++++++++++++++++-----
+ 1 file changed, 41 insertions(+), 5 deletions(-)
+
+commit c99bd27fe496b309c5f2c16a2baa557c03cbd1b1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Move reset and practice controls to Dashboard header
+
+ src/pages/Dashboard/Dashboard.tsx | 16 +++++-----------
+ 1 file changed, 5 insertions(+), 11 deletions(-)
+
+commit 2d764100d54db7b82bb6d33abf0c1041495f65b4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Show About Ozzy Mate in ordinary draggable sidebar navigation
+
+ src/App.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 38d0f7706a21a94476af142189c7f87cfe0e2517
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Make About Ozzy Mate a default movable sidebar tab
+
+ src/services/dashboard/sidebarOrderStore.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 4d981ef7151654736da0120e18073ceb46ba0f5a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Style About Ozzy Mate link in sidebar footer
+
+ src/SidebarOrganiser.css | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit a83f6b09e18eb7bebbf3aa00f0d0d714e9b2e175
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Add About Ozzy Mate route and low-profile sidebar access
+
+ src/App.tsx | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit 0f98058d3932e2b20de1a1b7141b0be1d7808831
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Style Ozzy Mate About as warm illustrated interactive project story
+
+ src/pages/About/About.css | 60 +++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 60 insertions(+)
+
+commit ae70a7d030744ba9f26e1431e547364e7d41c70c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Create interactive Ozzy Mate about story with four clickable chapters
+
+ src/pages/About/About.tsx | 171 ++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 171 insertions(+)
+
+commit 165914f966560ff7664aae6696782037d179a61c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Use gentle pastel colours for Reporting categories and summary cards
+
+ src/pages/Reporting/reporting.css | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit d1524610b98a5b7656de3188ed9334ff4ba7689e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Apply restrained pastel Settings card backgrounds and accessible hover styles
+
+ src/styles.css | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit c74baef3d0e5df5e5e422cd675d557c0b2e9cd7d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Expand Feedback reporting with completed/unanswered metrics and unbiased averages
+
+ src/pages/Reporting/Reporting.tsx | 34 ++++++++++++++++++++++------------
+ 1 file changed, 22 insertions(+), 12 deletions(-)
+
+commit 79ba21430ef60f9ecc4d03f8f6ca9ce55d7eaf21
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Let users hide the Dashboard appointments section and restore hidden dashboard panels
+
+ src/pages/Dashboard/Dashboard.tsx | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+commit 6a08c00da6ea7b0d93774e79a2f4dc0130519aba
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Place Practice Mode below Reset Demo Data in Dashboard controls
+
+ src/pages/Dashboard/Dashboard.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 7d06c70e6e3fbc3f528ec2c4a55afe06cfd91fd9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Enable Return to Reporting after opening Reporting Settings
+
+ src/pages/Settings/Settings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 347c545629ddf5ace0d4fd24c5c16b8816e57953
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Fix duplicated client journey rebooking events and refresh reporting when communications change
+
+ src/pages/Reporting/Reporting.tsx | 36 +++++++++++++++++++-----------------
+ 1 file changed, 19 insertions(+), 17 deletions(-)
+
+commit 29b91a6dc455620d47810b0290271a1c10d5b459
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Add matching Reporting dropdown with report shortcuts and Reporting Settings link
+
+ src/pages/Reporting/Reporting.tsx | 23 +++++++++++++++++------
+ 1 file changed, 17 insertions(+), 6 deletions(-)
+
+commit 2dc63243ccf4e8490bc6646da76448238f7a8afc
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Add matching title dropdown to Settings for direct access to its sections
+
+ src/pages/Settings/Settings.tsx | 16 ++++++++++++----
+ 1 file changed, 12 insertions(+), 4 deletions(-)
+
+commit 0009a659a1877bff106b87938295409e09557005
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Remove obsolete Client Engagement recommendation from reporting controls
+
+ src/pages/Settings/ReportingControls.tsx | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit 138c51393a3f1927297dec434a14d6b893c2b6d1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Remove obsolete Client Engagement option from reporting settings
+
+ src/pages/Settings/reportingControlSettings.ts | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit 99ab0f617ba74854c89e4f947c4fb91eec029a1f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Show practice exit even on public self-booking preview
+
+ src/App.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 7c89a0a1e4c958cee219e947816ee5be87a1c892
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Link welfare, safety and feedback report rows to active test bookings and communication history
+
+ src/pages/Reporting/Reporting.tsx | 29 +++++++++++++++++++++++------
+ 1 file changed, 23 insertions(+), 6 deletions(-)
+
+commit c61a2c700c230abdec047ee693d89327424bbb9a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Keep practice mode label and Exit control visible across all app pages
+
+ src/App.tsx | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit c7a4a89829779e7a2ce22249872e544af6b3aeb5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Add dashboard Reset Demo Data and separate Practice Mode controls
+
+ src/pages/Dashboard/Dashboard.tsx | 18 ++++++++++++++++--
+ 1 file changed, 16 insertions(+), 2 deletions(-)
+
+commit 029b1bcd5b93a1d7573fdff58b32e5136e730c4f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Sync newly created test clients across modules and enforce 20-client test cap
+
+ src/services/bookings/bookingStore.ts | 13 ++++++++++++-
+ 1 file changed, 12 insertions(+), 1 deletion(-)
+
+commit f0f3109c43577d8c7a66ef1ce1e3350351c2045f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Suppress hard-coded reporting samples and failed SMS in clean/practice environments
+
+ src/pages/Reporting/reportingData.ts | 11 ++++++-----
+ 1 file changed, 6 insertions(+), 5 deletions(-)
+
+commit ca263abd0bcbb0f53a18357e75bc200e73601b3d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Make reset/practice environments start with empty fictional client, booking and SMS data
+
+ src/data/dummyData.ts | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+commit 99da2ce17f38c44a0d4aa83a77997d04a23c941e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Add isolated resettable demo and practice data environments with 20-client cap
+
+ src/services/demo/demoEnvironment.ts | 71 ++++++++++++++++++++++++++++++++++++
+ 1 file changed, 71 insertions(+)
+
+commit e58ec59e54eb9819a454d7084de0ac5f8c71ee5a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Add five filterable appointment and attendance report views with booking source and session breakdown
+
+ src/pages/Reporting/Reporting.tsx | 140 +++++++++++++++++++++++++++++---------
+ 1 file changed, 108 insertions(+), 32 deletions(-)
+
+commit ad22408a0fb70959428a7302f249a7752d09ea17
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Add booking source to reporting appointment model
+
+ src/pages/Reporting/reportingData.ts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 7ffb6e7fdb7495df456790df8a8fa18b17a2c432
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Remove redundant Client Engagement report; retain Client Journey
+
+ src/pages/Reporting/Reporting.tsx | 69 ---------------------------------------
+ 1 file changed, 69 deletions(-)
+
+commit b1f8f3c326655c0759294c4e61c84552e0958371
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-20
+
+    Fix missing commas in Welfare and Reporting IT Notes causing Vite parsing error
+
+ src/data/itNotes.ts | 12 ++++++------
+ 1 file changed, 6 insertions(+), 6 deletions(-)
+
+commit 9702dd3d9d3e09275eefdfcb9ee0ef628994ebba
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Avoid automatic welfare escalation when a No Show has already been rebooked or resolved
+
+ src/services/bookings/welfareAutomationStore.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit de585f08f645b5fb177e219d1a8d57b15d02abf8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Use coherent No Show/Welfare/Safety columns when filtering across all three welfare areas
+
+ src/pages/Welfare/Welfare.tsx | 14 +++++++++++---
+ 1 file changed, 11 insertions(+), 3 deletions(-)
+
+commit 58e7f1d2b15f108b9fa12a29b7e9bddecb15b1cb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Support rebooking client-cancelled appointments and interpret legacy demo date formats
+
+ src/services/bookings/bookingStore.ts | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+commit da904f6a9fa9ae0505021e7c75d8fd9b51c5e6de
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Include newly recorded No Show reason categories in report filters and reason chart
+
+ src/pages/Reporting/Reporting.tsx | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit 68280edac3ce0e0d872f20a7bbec6c5a7be0ecaa
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document Welfare dropdown, client search, reason trail, opt-in timing rules and reporting requirements
+
+ src/data/itNotes.ts | 12 ++++++------
+ 1 file changed, 6 insertions(+), 6 deletions(-)
+
+commit 6b21efd1a404adbf882a8e5ec6a6b5c00ac37c4c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Show saved live No Show reasons and comments in reports and CSV export
+
+ src/pages/Reporting/Reporting.tsx | 8 +++++---
+ 1 file changed, 5 insertions(+), 3 deletions(-)
+
+commit 86e8872dc6c083fe369416624bab05b1e0581aa2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Include optional no-show comments in reporting appointment model
+
+ src/pages/Reporting/reportingData.ts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit d316ebf05b31c5b1ff418c20289462dfccdcdea7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add per-control hide/show checkboxes to Confirmed Booking settings
+
+ src/pages/Settings/Settings.tsx | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+commit 250f3f143bc74adb6ec956fea23fff75bca66cc9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Respect individual hide/show preferences for Confirmed date and view controls
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 16 +++++++++-------
+ 1 file changed, 9 insertions(+), 7 deletions(-)
+
+commit 8693d6bba39e5b898bddd43ed6e4cd7f677359bb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add persisted per-control display preferences for Confirmed date toolbar
+
+ src/services/bookings/confirmedViewPreferences.ts | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit fb9df0b292166ed59d682ed0bf2af21c1d6543e9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Separate queued welfare follow-ups from No Show list and display linked communication history
+
+ src/pages/Welfare/Welfare.tsx | 10 ++++++++--
+ 1 file changed, 8 insertions(+), 2 deletions(-)
+
+commit 4069279b092b5c1a8cac92bc4969b249e529b42a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add Back to Welfare on Welfare Settings opened from Welfare tab
+
+ src/pages/Settings/Settings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit ad1906a6abf192cdd7790d91f2eff7bbbee0cd36
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Record Confirmed welfare and safety actions in shared engagement history
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 9cb07f255528b3503cee4cb1af2ba84e7d0c82a2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Preserve No Show history on rebooking and optionally count missed rebooks according to rules
+
+ src/services/bookings/bookingStore.ts | 17 ++++++++++++++---
+ 1 file changed, 14 insertions(+), 3 deletions(-)
+
+commit 8f90a81e22b38aeb5f03a4032f6817c042093682
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Evaluate opt-in ageing rules once when opening the local demo
+
+ src/App.tsx | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 35df3f9d687baaebfe4714bb55787ae8f7cf6dfc
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Expose opt-in Pending-to-No Show and Welfare ageing rules in Welfare Settings
+
+ src/pages/Settings/WelfareSettings.tsx | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+commit fef18d99896476500aa1fece62898031677fcef0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add opt-in locally evaluated ageing rules for Pending No Show and welfare follow-ups
+
+ src/services/bookings/welfareAutomationStore.ts | 32 +++++++++++++++++++++++++
+ 1 file changed, 32 insertions(+)
+
+commit e21ebd15891c936c734126081abed23ecb72bf66
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add Welfare title dropdown, client search, cross-view filter, recorded reasons and engagement timeline
+
+ src/pages/Welfare/Welfare.tsx | 49 ++++++++++++++++++++++++++++++-------------
+ 1 file changed, 34 insertions(+), 15 deletions(-)
+
+commit a2f536a4f4f5fadbf601988b072089fd32cbdc7d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add Confirmed No Show/Rebook reason recording and consistent blue day-week filters with hide option
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 29 +++++++++++++++++------
+ 1 file changed, 22 insertions(+), 7 deletions(-)
+
+commit 7b92c757bddeac39232b191d9aeb147023766fed
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Record Pending No Show and Rebook reasons with optional comments and welfare history
+
+ src/pages/PendingBookings/PendingBookings.tsx | 25 ++++++++++++++++++++-----
+ 1 file changed, 20 insertions(+), 5 deletions(-)
+
+commit 5502cd73c5c33480c2738cc30f3d5c7f32707a2d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add reusable reason/comment dialog for No Show and Rebook actions
+
+ src/components/BookingOutcomeDialog.tsx | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+commit bee969af8c105736275dbe4e327251999d7a6e63
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Validate optional case outcomes and welfare-history metadata in persisted demo bookings
+
+ src/services/bookings/bookingStore.ts | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+commit 8d2b7ad5ae8a01d984743ca048b0d0bd7bd5d871
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add no-show, rebooking reasons and welfare activity history to demo booking records
+
+ src/types/index.ts | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit 548dd3c68f03e81c7297d6d5d4bf2ee4478254aa
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Prevent rebooking attended history; guide staff to next-session booking
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 39467d00ef47f63235ac8df48588300a4a838849
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Keep original session number when rebooking; increment only for new FC sessions
+
+ src/pages/Bookings/Bookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 1ea75b9c156897d9d331d22312c1a5fcd3be58f1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Allow rebooking confirmed appointments while preserving original cancellation history
+
+ src/services/bookings/bookingStore.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 4c8b948a2b15982cddd7938bd09369f956ab2553
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Align Confirmed Settings action labels exactly with client Quick Action checkboxes
+
+ src/pages/Settings/Settings.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit d4a353972e12ad02e1b5c3edce2e0f2248c73c33
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Clarify next-session default and prevent duplicate feedback or conflicting bulk actions
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 16841721c7251cb5338ad89c6de5d11b8318e4b0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Clarify next-session default and prevent duplicate feedback or conflicting bulk actions
+
+ src/data/itNotes.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 80c7f1b6048de959aabd1070613c01607562d87f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Clarify next-session default and prevent duplicate feedback or conflicting bulk actions
+
+ src/pages/Settings/Settings.tsx | 10 ++--------
+ 1 file changed, 2 insertions(+), 8 deletions(-)
+
+commit 763fbccc13435e975ca63bba09cd2967b3bebcbd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Clarify next-session default and prevent duplicate feedback or conflicting bulk actions
+
+ src/services/bookings/confirmedActionPreferences.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 03dd20bfe9a9aa2fccb5e0a18bb5f8cf9465635a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document Confirmed booking controls, repeat sessions, CDS and safe automation design
+
+ src/data/itNotes.ts | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 787d704d3e0aebee2f02f8f71d51a804f549f794
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Fix Confirmed state initialization order and locale-safe calendar date
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 26 +++++++++++------------
+ 1 file changed, 13 insertions(+), 13 deletions(-)
+
+commit da1bcfbcc4b0a0f4076ccda365192aeb46a20505
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Use shared CDS hyperlinks for Dashboard client names
+
+ src/pages/Dashboard/Dashboard.tsx | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 818c69d832ec9aff38d2f432f63368f479f38264
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Share CDS links between Pending and Confirmed and hyperlink client names
+
+ src/pages/PendingBookings/PendingBookings.tsx | 11 ++++++-----
+ 1 file changed, 6 insertions(+), 5 deletions(-)
+
+commit de77ec8b5de297a59261068ffa52cfea8fefe9e8
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Include fictional self-booking in older demo browser datasets
+
+ src/services/bookings/bookingStore.ts | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+commit 4906d12a9d65cff0ec44bcb138e9c2bf904bf2f5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add fictional confirmed self-booking example for demonstration
+
+ src/data/dummyData.ts | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+commit 5593a4a88e7fff17d4a454fae1c729ce64b19a4e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Keep Confirmed Auto Fill to safe nonconflicting attendance and feedback actions
+
+ src/pages/Settings/Settings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit c8cbdce7b01a48d26c23889cc343fb15e27b002d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Make Confirmed client names link to CDS, preserve details selection and safe Quick Action Auto Fill
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 16 ++++++++--------
+ 1 file changed, 8 insertions(+), 8 deletions(-)
+
+commit 936b543f9accdbaea06df7145d38ccb5259d4be4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Prefill next FC session number and booking status in mock Outlook calendar
+
+ src/pages/Bookings/Bookings.tsx | 14 +++++++++++---
+ 1 file changed, 11 insertions(+), 3 deletions(-)
+
+commit 89abf60b8938c3e23ef60a53e1fe0cf4a37ef045
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Provide back-to-origin navigation from tab-specific Settings
+
+ src/pages/PendingBookings/PendingBookings.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 20a0655216898b281e4f48b1e21e9c6026156259
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Provide back-to-origin navigation from tab-specific Settings
+
+ src/pages/Bookings/Bookings.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit c766eb4a79c441fe252ce6d6bd2b7d19ce50b8b3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Provide back-to-origin navigation from tab-specific Settings
+
+ src/pages/Dashboard/Dashboard.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit c72c63a0b7bf51dcdf6c4389e605cd2e8992f932
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Provide back-to-origin navigation from tab-specific Settings
+
+ src/pages/SmsEmail/SmsEmail.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit affd3af25d107dcad0adc05e777b167f1e40f712
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add Confirmed rules, saved action defaults and return-to-source Settings navigation
+
+ src/pages/Settings/Settings.tsx | 51 +++++++++++++++++++++++++++++++++++++++--
+ 1 file changed, 49 insertions(+), 2 deletions(-)
+
+commit a207b3ee1fb74b2a8e605c62f08385bc6be0b141
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Style Confirmed day/week filters, self-booking labels and consistent action checkboxes
+
+ src/pages/ConfirmedBookings/ConfirmedBookingsUpgrade.css | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+
+commit 249fb3ac0ca4eeac0d6f577e806908701a5e491c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Build Confirmed workflow: title dropdown, day/week, action checkboxes, saved defaults and booking calendar navigation
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 117 ++++++++++++++++++----
+ 1 file changed, 95 insertions(+), 22 deletions(-)
+
+commit fe4d4bfc3eedccda6d4db6f56e14a8ec7b61c1ca
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Create shared preferences and CDS link storage for Confirmed workflow
+
+ src/services/bookings/cdsLinkStore.ts | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+commit eb8bdd0b77dfd0222ac6c89a1b2d52901337debc
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Create shared preferences and CDS link storage for Confirmed workflow
+
+ .../bookings/confirmedActionPreferences.ts         | 31 ++++++++++++++++++++++
+ 1 file changed, 31 insertions(+)
+
+commit ab7dbd1e4760b240ef0cf96b20b935a3f6296631
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Label Pending settings clearly and open its own settings tab directly
+
+ src/pages/PendingBookings/PendingBookings.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 354292fdd005df5c80ca077e55f521c6356c6734
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Support direct navigation to Pending Bookings tab within Workflow Settings
+
+ src/pages/Settings/Settings.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 56982fa76469cb13d5067318df458b94ce9b9816
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Move Pending Bookings options to SMS-style title dropdown
+
+ src/pages/PendingBookings/PendingBookings.tsx | 22 ++++++++++++----------
+ 1 file changed, 12 insertions(+), 10 deletions(-)
+
+commit 7b761b90735b406e7f5752e52fd7e90985b71a29
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Make Bookings title dropdown match SMS page and remove three dots beside About
+
+ src/pages/Bookings/Bookings.tsx | 24 ++++++++++++++++++------
+ 1 file changed, 18 insertions(+), 6 deletions(-)
+
+commit edd3d7b714b8d55c74e92b8fefd9396a29e7e2cf
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Use shared SMS-style dropdown for Pending Bookings three-dot menu
+
+ src/pages/PendingBookings/PendingBookings.tsx | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+commit d0c9a4fafd855bc269205d7f35ca0d3ed7f3fd1e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Match both Bookings three-dot menus to SMS dropdown styling
+
+ src/pages/Bookings/Bookings.tsx | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit 9ebde74c2d2f332208338d9e2080f24d71b888dd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add shared SMS-style three-dot dropdown styling for booking pages
+
+ src/components/ui/OptionsMenu.css | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit 4f7caae0495bd00714ce62cd4720a8b28708b5a9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document one-click calendar opening for Pending rebooking
+
+ src/data/itNotes.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit e8b8a49d9aea3856f1a1f084349efe4c3c2945f7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Open existing Outlook-style calendar immediately when rebooking from Pending
+
+ src/pages/Bookings/Bookings.tsx | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+commit ff6cb053e93373ca585ed51c52f7046fa5098239
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document Pending Bookings settings shortcuts and guarded future no-show welfare automations
+
+ src/data/itNotes.ts | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit 6f025f7c5175f788970acae16fa43033e4cfd9d2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add design-only cancellation, No Show review and welfare automation rules in Settings
+
+ src/pages/Settings/WelfareSettings.tsx | 33 +++++++++++++++++++++++++++++++--
+ 1 file changed, 31 insertions(+), 2 deletions(-)
+
+commit 21cb7ed687f21f6f7ccb64d92d80871921e3b5bf
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add Pending Bookings three-dot shortcuts to workflow and welfare settings
+
+ src/pages/PendingBookings/PendingBookings.tsx | 11 ++++++++++-
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+
+commit 5829353aaae4b298bc71c868a8f7b21d12974e93
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Show Remember Quick Actions immediately after Auto Fill or manual selection
+
+ src/pages/Bookings/Bookings.tsx | 12 ++----------
+ 1 file changed, 2 insertions(+), 10 deletions(-)
+
+commit b0746ad6e3b14b993c359124f05df568b29dc12c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document quick withdrawal from Available appointment list
+
+ docs/IT-Notes/Self-Booking-Portal.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 3a20458d4f0c74bda7bef9a0f8b9e246bd8194c2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Style withdraw action on available appointment rows
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 58746e0bf4ac2b99e733594514b225b361001bb1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Let staff withdraw unbooked slots directly from Available appointments summary
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 3ce9122ce5a1117b471f6765135edb6826194538
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document FC-controlled 90-minute slot locking and hidden sidebar behaviour
+
+ docs/IT-Notes/Self-Booking-Portal.md | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit 77a2b7e8675fc3f9e3358617f02cb4dde29126f5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Hide Hidden Tabs expander when there are no hidden navigation items
+
+ src/App.tsx | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit b0356e0012ae83f10af03581b2a112bced6c61cd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Show 30-minute start choices and lock overlapping starts when FC selects a 90-minute slot
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 8 +++++---
+ 1 file changed, 5 insertions(+), 3 deletions(-)
+
+commit 9270534d1c932062b4cfb04e5cf3903a91756187
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Enforce one published 90-minute block per FC-selected start time
+
+ src/services/bookings/selfBookingStore.ts | 23 ++++++++++++++++++-----
+ 1 file changed, 18 insertions(+), 5 deletions(-)
+
+commit f515a8394c02034ae2911bc55ee5662e676ba352
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Clarify that overlapping choices remain selectable until a client confirms a booking
+
+ docs/IT-Notes/Self-Booking-Portal.md | 10 +++++++++-
+ 1 file changed, 9 insertions(+), 1 deletion(-)
+
+commit 185887a7d94ec7c4a90802332af50b52fae22c72
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Offer all alternative 90-minute start times and lock conflicts only after booking
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 8 +++-----
+ 1 file changed, 3 insertions(+), 5 deletions(-)
+
+commit 8c3f3695c46d5fc656ab3948fb50464f13ef044c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Keep overlapping released start times available until a booking is confirmed
+
+ src/services/bookings/selfBookingStore.ts | 21 ++++++---------------
+ 1 file changed, 6 insertions(+), 15 deletions(-)
+
+commit be1ab32d0e47de597389a9d423ff73861b139dbb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Restore hidden Self-Booking tab directly from sidebar menu
+
+ src/App.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit d319085d89d2a6528c771d8a0833952740e4bb07
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Unify Self-Booking sidebar visibility with general Sidebar Preferences
+
+ src/pages/Settings/SidebarPreferences.tsx | 14 +++++++++++---
+ 1 file changed, 11 insertions(+), 3 deletions(-)
+
+commit 100d34e2cf42abbda108eb429ca8116669692520
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document compact controls, full appointment ranges and sidebar visibility tools
+
+ docs/IT-Notes/Self-Booking-Portal.md | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+
+commit 82c0157409d378618d5a02c2ca424fa00b61d51d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Use Available wording for self-booking reporting metric
+
+ src/pages/Reporting/Reporting.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 04042556dc773f7319ef6f66d8934cf7978c5779
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Support right-click restore in Hidden Tabs and correct hidden tab count
+
+ src/App.tsx | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 43158ea4c40da74a4a574b0bace3c86356cc8296
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Open sidebar preferences reliably from route shortcuts in Settings
+
+ src/pages/Settings/Settings.tsx | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+commit 9f80dc94e6dd5a7ee65fe65186224377dd043017
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Style right-click sidebar context menu and hidden tab restore list
+
+ src/SidebarOrganiser.css | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit 48b0d1f30382299b4d38fb589b01a4b9640c5b87
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add right-click Hide and Hidden Tabs restore menu to sidebar
+
+ src/App.tsx | 30 +++++++++++++++++++++++++-----
+ 1 file changed, 25 insertions(+), 5 deletions(-)
+
+commit 8d841f4b37bd8d4f9e2ecd97c255176051fd3810
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Expose Sidebar Preferences in main Settings menu
+
+ src/pages/Settings/Settings.tsx | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+commit 2a7cfd34f4f1a461452310a4182381c11698d386
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Style sidebar visibility settings in existing theme
+
+ src/pages/Settings/SidebarPreferences.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 8547ecc1766aa3fa392cb20b9c8a54a79e4ec304
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add dedicated Settings screen to show and hide sidebar tabs
+
+ src/pages/Settings/SidebarPreferences.tsx | 39 +++++++++++++++++++++++++++++++
+ 1 file changed, 39 insertions(+)
+
+commit 93ef23828eb27072f06dafc5405769b244021fbd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Compact weekday and toggle checkbox alignment in Settings
+
+ src/pages/Settings/SelfBookingSettings.css | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+commit d7d9c03423e0b4cc20b13435971988320092e479
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Use compact label-then-checkbox order in Self-Booking Settings
+
+ src/pages/Settings/SelfBookingSettings.tsx | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 37bb480fd7071494a6ce8583ca6fe5de77df7afe
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Align weekday checkboxes after labels in compact portal settings rows
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit a253b044830534e9aa27ba6489efbc9e63528f02
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Tighten self-booking checkboxes and show full 90-minute appointment ranges
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 20 +++++++++++---------
+ 1 file changed, 11 insertions(+), 9 deletions(-)
+
+commit 997ddd67fbff659a56bd224df3c13d45c61587ce
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Store hidden sidebar tabs with guaranteed Settings access
+
+ src/services/dashboard/sidebarOrderStore.ts | 25 +++++++++++++++++++++++++
+ 1 file changed, 25 insertions(+)
+
+commit 6bd5f6af65d870eb917722c0858d96223a029983
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document weekday selection, collapsible sections, overlapping slots and sidebar navigation
+
+ docs/IT-Notes/Self-Booking-Portal.md | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+commit 7dce4a1762d38f358a4e70f1bd7441cf010a89ac
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Exclude any legacy overlapping released slots from bookable counts
+
+ src/services/bookings/selfBookingStore.ts | 11 ++++++++++-
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+
+commit 357980d7aa0232083444c4028d312fbe73de7c2f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Style portal minimise buttons and weekday controls consistently
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit cc94adb10fdcdd9c0a999baf15053df4f0697e2a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add collapsible Portal Settings and Shareable Link headings with weekday choices
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 36 +++++++++++++++--------
+ 1 file changed, 23 insertions(+), 13 deletions(-)
+
+commit f664be7ad15ca9670be51798547cbba3300f8904
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Simplify day calendar to selected weekday and block overlapping released 90-minute slots
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 42 +++++++++++++++--------
+ 1 file changed, 28 insertions(+), 14 deletions(-)
+
+commit 77d81e67361e3e9f306d4921f674284f529b6f8c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Open dedicated Self-Booking Settings from main settings catalogue
+
+ src/pages/Settings/Settings.tsx | 11 +++++++----
+ 1 file changed, 7 insertions(+), 4 deletions(-)
+
+commit 14765279d01778678c32f1a301dedb4ce8172247
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Style self-booking settings consistently with other system settings
+
+ src/pages/Settings/SelfBookingSettings.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 306dc0e79197354b012b2587ae6a3f6003c6fe9c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add Self-Booking settings with weekdays, portal visibility and sidebar reset
+
+ src/pages/Settings/SelfBookingSettings.tsx | 58 ++++++++++++++++++++++++++++++
+ 1 file changed, 58 insertions(+)
+
+commit 3dfe3ac2c9917755c7465e367c0ec132d73fd0a3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add small drag handles without changing sidebar colours or structure
+
+ src/SidebarOrganiser.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit e5d6e02243567093e39253aa910146c72eba4d34
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Enable drag-and-drop persistent sidebar ordering and hideable Self-Booking tab
+
+ src/App.tsx | 49 +++++++++++++++++++++++++++++++++++--------------
+ 1 file changed, 35 insertions(+), 14 deletions(-)
+
+commit e64f400de7884d61df4845752cedb3f19f348f73
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add persistent drag-to-reorder sidebar preferences
+
+ src/services/dashboard/sidebarOrderStore.ts | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit 672a062fa6862d97455f9c8384cabb9a5ab964c3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add weekday availability and sidebar visibility preferences with overlap helper
+
+ src/services/bookings/selfBookingStore.ts | 14 +++++++++++---
+ 1 file changed, 11 insertions(+), 3 deletions(-)
+
+commit 8242e9d7e8bb9862eae2ad3e5dfe00aafc018145
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document day/week booking summaries and reporting separation
+
+ docs/IT-Notes/Self-Booking-Portal.md | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit 000a7d9d32ee132238436da20313fecbb1f42ecc
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Move self-booking published-slot statistics into Reporting
+
+ src/pages/Reporting/Reporting.tsx | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit 9b35dce361dc6eed16150ed6ae2fd90730581ec7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Enforce weekday 9 AM to 3 PM starts in self-booking rules
+
+ src/services/bookings/selfBookingStore.ts | 11 ++++++++---
+ 1 file changed, 8 insertions(+), 3 deletions(-)
+
+commit 217cc827252000bf278bc53ee81d3ecb45a84ec4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Style self-booking day/week controls and two calendar summary cards
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 22 +++++++++++++++++++++-
+ 1 file changed, 21 insertions(+), 1 deletion(-)
+
+commit 2bc70c6726aa483c051b5bee4a35c1a82240bcf2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add day/week calendar summaries and clickable booking counts
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 31 +++++++++++++++--------
+ 1 file changed, 21 insertions(+), 10 deletions(-)
+
+commit 5d5e01fd24355a39e2126186db216d138e58b5d5
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Correct self-booking summary and lock any confirmed reserved slot
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 2fd7d5fbe3cb825172727b6e025d50f602ad400f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document Self-Booking Portal behaviour and production prerequisites
+
+ docs/IT-Notes/Self-Booking-Portal.md | 48 ++++++++++++++++++++++++++++++++++++
+ 1 file changed, 48 insertions(+)
+
+commit 3220525916a245d5a3c78267f6eea0b87fb44cac
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add Self-Booking Portal access from Settings cards
+
+ src/pages/Settings/Settings.tsx | 9 ++++++---
+ 1 file changed, 6 insertions(+), 3 deletions(-)
+
+commit a3b6f68cefe7d0365ca1c089487377e76b2747be
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Render demo client booking link without the staff navigation shell
+
+ src/App.tsx | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 63c05a6f23378e00077772e052aa0e754e6fe950
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Enable cancellation of confirmed self-bookings through Confirmed Bookings
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 15 ++++++++++++++-
+ 1 file changed, 14 insertions(+), 1 deletion(-)
+
+commit 9140f9587898eabd530eb05f43a1264ac6e5987d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Document Self-Booking Portal workflow and clear demo limitations
+
+ src/data/itNotes.ts | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit 354997c4630d5cbf6d6a2041149f9d57f2a92fbb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add Self-Booking Portal and demonstration client booking routes
+
+ src/App.tsx | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit a983e89d96ac432c14a45f2b768d957617530f0a
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Style self-booking calendar in existing application palette
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit b590f82049e86748414ad60ae430347d710077b9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add FC availability calendar and demo client self-booking portal
+
+ src/pages/SelfBookingPortal/SelfBookingPortal.tsx | 104 ++++++++++++++++++++++
+ 1 file changed, 104 insertions(+)
+
+commit 404c27fe2fd96a90e572984758f231c72ab6a8e0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Identify self-booked appointments and reminder intent in shared booking records
+
+ src/types/index.ts | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit c02205603e5b7095de97e2f4bdfff52f16919c7e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-14
+
+    Add controlled 90-minute self-booking demo availability and booking rules
+
+ src/services/bookings/selfBookingStore.ts | 79 +++++++++++++++++++++++++++++++
+ 1 file changed, 79 insertions(+)
+
+commit 45ad44295f134e3c6ce4a7482067e590be1c1dda
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Document recent SMS printable record and settings navigation
+
+ docs/IT-Notes/SMS-Email.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 65725c0ddba32148904596fa4f38b999a2dcb1ba
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Document recent Bookings Quick Actions preferences
+
+ docs/IT-Notes/Bookings.md | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+
+commit f16e7971d42983f5081ad2ac8821e1450b959ea4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Tailor Bookings IT Notes headings and remove generic status block
+
+ src/components/ui/ITNotes.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit df1fa55bb516689c1dbb9e1169e1bd15c2d6ac6b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Replace generic Bookings IT Notes with practical staff workflow explanation
+
+ src/data/itNotes.ts | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 49bd04c3e3deb6e9b6cbb4246d3fbbbdc8e81a77
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Add A4 print stylesheet for filtered SMS communication records
+
+ src/pages/SmsEmail/SmsEmail.css | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit 653f48273117668be4623c3df774aa898dc19192
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Add printable filtered SMS communication records and SMS settings card menu
+
+ src/pages/SmsEmail/SmsEmail.tsx | 15 ++++++++++++++-
+ 1 file changed, 14 insertions(+), 1 deletion(-)
+
+commit 1d36599a77cf659311954e8f34d3172374266f78
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Provide Booking Quick Action remembered defaults in Workflow Settings
+
+ src/pages/Settings/Settings.tsx | 29 +++++++++++++++++++++++++++++
+ 1 file changed, 29 insertions(+)
+
+commit bc94bd5d16f6bea7f95178921b4882d41e21e1f4
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Style Bookings settings shortcuts and Quick Action controls without redesign
+
+ src/pages/Bookings/BookingsUpgrade.css | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit 1a24d22af5368f76616ad7d07ce8a7dc2e91c129
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Add booking menus and five-second remembered Quick Action defaults
+
+ src/pages/Bookings/Bookings.tsx | 60 ++++++++++++++++++++++++++++++++---------
+ 1 file changed, 47 insertions(+), 13 deletions(-)
+
+commit ab9a5916e97043366dd83da0d0f2a43f98d4f8f3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Add shared booking Quick Actions default preferences
+
+ .../bookings/bookingQuickActionPreferences.ts      | 32 ++++++++++++++++++++++
+ 1 file changed, 32 insertions(+)
+
+commit 3741181dcf8c94e3a4406087e60775eea4321522
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Correct staff login portal label
+
+ src/pages/LoginAccess/LoginAccess.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 060b724accc0e1a3a31ebb5bdda154f86db4c937
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Keep selected client when navigating SMS records and reports
+
+ src/pages/SmsEmail/SmsEmail.tsx | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit 31d39e45ca8e5a3949c812d227b63afc4bf45c05
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Document centred Login Access styling and preserved login options
+
+ docs/IT-Notes/Login-Access.md | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 6064b844cae56736f4ffc0dea47731ef11bd1b98
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Update SMS IT handover documentation for new client messaging workspace
+
+ docs/IT-Notes/SMS-Email.md | 133 ++++++++++++---------------------------------
+ 1 file changed, 36 insertions(+), 97 deletions(-)
+
+commit 776b5e5294f22c886d4c2c21ebe33958cb0dfd69
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Show SMS IT Notes as plain-language purpose and future API bullets
+
+ src/components/ui/ITNotes.tsx | 7 +++----
+ 1 file changed, 3 insertions(+), 4 deletions(-)
+
+commit 9135de94214a530abe43e58f1e3c7660d3323007
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Explain SMS workflow clearly and specify concise future API requirements
+
+ src/data/itNotes.ts | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit f46d0c37ab3d3fc302052bde9091d2af1c54cac6
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Rename SMS navigation without changing its existing route
+
+ src/App.tsx | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit aa48b75d9baa281e38bcd5511ac8cf9cffe60bfb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Align client-specific SMS history dropdown with search
+
+ src/pages/SmsEmail/SmsEmail.css | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 07b20bd5459a507498d6d7d8425336f09305850b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Place SMS history selector beside client search and persist custom edits
+
+ src/pages/SmsEmail/SmsEmail.tsx | 15 ++++++++++-----
+ 1 file changed, 10 insertions(+), 5 deletions(-)
+
+commit 1e508d3f8bf673e19c8092429c0ce766214ff2b7
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Centre and polish existing staff sign-in without changing functionality
+
+ src/pages/LoginAccess/LoginAccess.css | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+
+commit 9644245a17f52c86fd8021c9c5d9af36879992f1
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Style refined SMS workspace without changing global layout
+
+ src/pages/SmsEmail/SmsEmail.css | 32 ++++++++++++++++++++++++++++++++
+ 1 file changed, 32 insertions(+)
+
+commit c9506664d298a01722d92a118bfc4a92c9b489a3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-13
+
+    Upgrade SMS workspace with client conversation, cards, filtering and templates
+
+ src/pages/SmsEmail/SmsEmail.tsx | 217 +++++++++++++++++++++++++++-------------
+ 1 file changed, 150 insertions(+), 67 deletions(-)
+
+commit 94f93eda7cce467883755e71d437225e67ba9ebd
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Document simplified Dashboard Preferences navigation
+
+ docs/IT-Notes/Dashboard.md | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+commit bde487b0ba10ed4bb8ffa8f04881f3c6b630a1c3
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Remove deprecated Dashboard Preferences tabs from saved tab order
+
+ src/services/dashboard/dashboardPreferencesStore.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 03537b371fd4a333f6daebc8445a451e815da43b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Simplify Dashboard Preferences tabs and remove duplicate preview
+
+ src/pages/Settings/DashboardPreferences.tsx | 47 -----------------------------
+ 1 file changed, 47 deletions(-)
+
+commit 4021dfe6d3f819efcc8577cfd447565220d40432
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Move Microsoft readiness into separate IT Software Strategy settings section
+
+ src/pages/Settings/Settings.tsx | 21 +++++++++------------
+ 1 file changed, 9 insertions(+), 12 deletions(-)
+
+commit 66405ab8943127ca4248b9f14f5d5557277cc3fb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Add IT Software Strategy view to Settings
+
+ src/pages/Settings/ITSoftwareStrategy.tsx | 138 ++++++++++++++++++++++++++++++
+ 1 file changed, 138 insertions(+)
+
+commit 5b8c09259597fe7a7b0683ce502eefb419dce49c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Add IT Software Strategy documentation: Roadmap-and-Decisions.md
+
+ docs/IT-Software-Strategy/Roadmap-and-Decisions.md | 63 ++++++++++++++++++++++
+ 1 file changed, 63 insertions(+)
+
+commit 4e83f9b41e9268c5e65c818fc19a711b757591eb
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Add IT Software Strategy documentation: Workflows-and-Adoption.md
+
+ .../IT-Software-Strategy/Workflows-and-Adoption.md | 38 ++++++++++++++++++++++
+ 1 file changed, 38 insertions(+)
+
+commit 3daa601421e387b088c6e7caf64f064bc0f8904f
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Add IT Software Strategy documentation: Architecture-and-Microsoft-365.md
+
+ .../Architecture-and-Microsoft-365.md              | 59 ++++++++++++++++++++++
+ 1 file changed, 59 insertions(+)
+
+commit 809ae4e9d3c0a9eeba10e6544fb653269d1637a9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Add IT Software Strategy documentation: README.md
+
+ docs/IT-Software-Strategy/README.md | 39 +++++++++++++++++++++++++++++++++++++
+ 1 file changed, 39 insertions(+)
+
+commit 120055931b2063426ff1f093e0bbed8a105a792d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Use plain-language headings for Dashboard IT Notes
+
+ src/components/ui/ITNotes.tsx | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit d6eced1a4e6ac16e27f05a4d9f320f85b07d10ad
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Refine Dashboard IT Notes to explain staff workflow
+
+ src/data/itNotes.ts | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit e43716828a4420f38498c7807e0a4c296426067b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-12
+
+    Enhance Dashboard preferences and demo login
+
+ docs/IT-Notes/Bookings.md                          |  95 ++++++
+ docs/IT-Notes/Confirmed-Bookings.md                |  73 +++++
+ docs/IT-Notes/Dashboard.md                         | 103 ++++++
+ docs/IT-Notes/Login-Access.md                      | 144 +++++++++
+ docs/IT-Notes/Pending-Bookings.md                  |  73 +++++
+ docs/IT-Notes/README.md                            |  60 ++++
+ docs/IT-Notes/Reporting.md                         |  76 +++++
+ docs/IT-Notes/SMS-Email.md                         |  97 ++++++
+ docs/IT-Notes/Settings.md                          |  89 +++++
+ docs/IT-Notes/Welfare.md                           |  76 +++++
+ src/App.tsx                                        |  66 +++-
+ src/components/ui/ITNotes.css                      | 138 ++++++++
+ src/components/ui/ITNotes.tsx                      |  98 ++++++
+ src/components/ui/StatCard.tsx                     |   4 +-
+ src/data/dummyData.ts                              |   2 +-
+ src/data/itNotes.ts                                |  84 +++++
+ src/pages/Dashboard/Dashboard.tsx                  | 320 +++++++++++++++---
+ src/pages/LoginAccess/LoginAccess.css              | 211 +++++++++++-
+ src/pages/LoginAccess/LoginAccess.tsx              | 262 ++++++++++++---
+ src/pages/Settings/BrandingProfile.tsx             |   1 -
+ src/pages/Settings/DashboardPreferences.tsx        | 357 ++++++++++-----------
+ src/pages/Settings/PeopleAccess.css                |   9 +
+ src/pages/Settings/Settings.tsx                    |   2 +-
+ src/pages/Welfare/Welfare.tsx                      |   3 +-
+ .../dashboard/dashboardPreferencesStore.ts         | 235 ++++++++++++++
+ src/styles.css                                     |  90 +++++-
+ src/types/index.ts                                 |   1 +
+ 27 files changed, 2482 insertions(+), 287 deletions(-)
+
+commit dcd9fb283b91e2ecd3ffbe04d37ef2036a437330
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-08
+
+    Refine Client Engagement System prototype
+    
+    Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+ README.md                                         |    2 +-
+ package-lock.json                                 | 1941 +++++++++++++++++++++
+ src/App.tsx                                       |   15 +-
+ src/components/FeedbackRequestModal.css           |  125 ++
+ src/components/FeedbackRequestModal.tsx           |  197 +++
+ src/components/ui/StatCard.tsx                    |    5 +-
+ src/data/dummyData.ts                             |   79 +-
+ src/hooks/useBookings.ts                          |    6 +
+ src/hooks/useCommunicationRecords.ts              |    6 +
+ src/pages/Bookings/Bookings.tsx                   |  507 +++++-
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx |  185 +-
+ src/pages/Dashboard/Dashboard.tsx                 |  217 ++-
+ src/pages/LoginAccess/LoginAccess.css             |   40 +
+ src/pages/LoginAccess/LoginAccess.tsx             |  103 ++
+ src/pages/PendingBookings/PendingBookings.tsx     |  452 ++++-
+ src/pages/Reporting/Reporting.tsx                 | 1015 ++++++++++-
+ src/pages/Reporting/reporting.css                 |  607 +++++++
+ src/pages/Reporting/reportingData.ts              |  138 ++
+ src/pages/Settings/AnimalDashboardArt.tsx         |  119 ++
+ src/pages/Settings/BrandingProfile.tsx            |  301 ++++
+ src/pages/Settings/CommunicationSettings.tsx      |  593 +++++++
+ src/pages/Settings/DashboardPreferences.tsx       |  479 +++++
+ src/pages/Settings/FeedbackSettings.css           |  213 +++
+ src/pages/Settings/PeopleAccess.css               | 1100 ++++++++++++
+ src/pages/Settings/ReportingControls.css          |  325 ++++
+ src/pages/Settings/ReportingControls.tsx          |  372 ++++
+ src/pages/Settings/Settings.tsx                   |  777 ++++++++-
+ src/pages/Settings/WelfareSettings.tsx            |  354 ++++
+ src/pages/Settings/dashboardBranding.ts           |   78 +
+ src/pages/Settings/reportingControlSettings.ts    |  132 ++
+ src/pages/SmsEmail/SmsEmail.tsx                   |  650 ++++++-
+ src/pages/Welfare/Welfare.tsx                     |  274 ++-
+ src/services/bookings/bookingStore.ts             |  103 ++
+ src/services/feedback/feedbackSettingsStore.ts    |  185 ++
+ src/services/feedback/formsService.ts             |   13 +-
+ src/services/sms/communicationStore.ts            |   62 +
+ src/services/sms/smsTemplateStore.ts              |   52 +
+ src/styles.css                                    | 1435 ++++++++++++++-
+ src/types/index.ts                                |   60 +-
+ src/utils/bookingFormat.ts                        |   30 +
+ 40 files changed, 13072 insertions(+), 275 deletions(-)
+
+commit 2e52b50833a75eee4765872ed19f41bfe7f39497
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Tighten prototype build command
+
+ package.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 5074cd7289a7d7ad5a9fcbd7f7bba0661629cd91
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Document prototype scope and Microsoft 365 direction
+
+ README.md | 63 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++--
+ 1 file changed, 61 insertions(+), 2 deletions(-)
+
+commit e88a9cdbe478056ff36d66bb56dd0096bd7176ba
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Document Microsoft 365 compatible prototype architecture
+
+ docs/architecture.md | 79 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 79 insertions(+)
+
+commit 9e93c8612e789647e502dd7cbdbf76dc478b800c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add polished responsive prototype styling
+
+ src/styles.css | 482 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 482 insertions(+)
+
+commit a8410e4bf902fcb82f8bcaaed2d762ea78e245ef
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build reporting placeholder screen
+
+ src/pages/Reporting/Reporting.tsx | 28 ++++++++++++++++++++++++++++
+ 1 file changed, 28 insertions(+)
+
+commit ee0a9f9980f62c8fde88ada6f778bfafb93b0da0
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build settings and SMS template concept
+
+ src/pages/Settings/Settings.tsx | 69 +++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 69 insertions(+)
+
+commit a280da46e3e9ba9d7ef3d21d9466351338830a4b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build welfare concept screen
+
+ src/pages/Welfare/Welfare.tsx | 64 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 64 insertions(+)
+
+commit 8acc8a99b81fd8f2234f212e1fef8ec88f0a6784
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build confirmed bookings concept screen
+
+ src/pages/ConfirmedBookings/ConfirmedBookings.tsx | 56 +++++++++++++++++++++++
+ 1 file changed, 56 insertions(+)
+
+commit 5548704f9fabcb30551e7777d4fd4b93e3a005f9
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build pending bookings concept screen
+
+ src/pages/PendingBookings/PendingBookings.tsx | 40 +++++++++++++++++++++++++++
+ 1 file changed, 40 insertions(+)
+
+commit 52716fa03f8f7dcd5ddafbfb9062a118d143880c
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build bookings concept screen
+
+ src/pages/Bookings/Bookings.tsx | 76 +++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 76 insertions(+)
+
+commit 674dc3b30f49df68f1d575bfae389b83b9b3a366
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build SMS and email concept screen
+
+ src/pages/SmsEmail/SmsEmail.tsx | 68 +++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 68 insertions(+)
+
+commit 16009f0adf880b030ef98aeb1ba291a5ccf93f5b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build dashboard concept screen
+
+ src/pages/Dashboard/Dashboard.tsx | 70 +++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 70 insertions(+)
+
+commit ba5b1437e7bfb5e033951787fb4d494492176a93
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add reusable status badge
+
+ src/components/ui/StatusBadge.tsx | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 4650d3a52a2628960b1af392a442b3717739f23e
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add reusable dashboard stat card
+
+ src/components/ui/StatCard.tsx | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+commit 7877fff0dfb94feeb48a43c57f2741b16d5b6144
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add reusable page header
+
+ src/components/ui/PageHeader.tsx | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit a5af0cf3748943da93e7023b31001c68841c7b68
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Build application shell and navigation
+
+ src/App.tsx | 76 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 76 insertions(+)
+
+commit 954dbb868ca290281e362654be52e9e2651ea5ec
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add Microsoft Forms feedback boundary
+
+ src/services/feedback/formsService.ts | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+
+commit b8cb43edcdf2366af8b1e8332d54cc9cda4d2741
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add SMS integration boundary
+
+ src/services/sms/smsService.ts | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit 4c39300accc4d01763a4cabd9981f9103b0aaa0d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add Outlook integration boundary
+
+ src/services/outlook/outlookService.ts | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+commit dfe5668f71f1a324276ccd0dc1c7e5ce3b1179dc
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add safe dummy prototype data
+
+ src/data/dummyData.ts | 46 ++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 46 insertions(+)
+
+commit 6ca8e47b21fdcc77e2ad68dca279f97645b80728
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add core prototype types
+
+ src/types/index.ts | 40 ++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 40 insertions(+)
+
+commit a8f69801bec1d419802f66085ca096a2c8627baa
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add React application entry point
+
+ src/main.tsx | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit b7685d1b2b99286dbc944f34cbaf9a951ba67958
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add Vite configuration
+
+ vite.config.ts | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 4067899d7219ae8c17614b4f3a975e944d9ba8c2
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add TypeScript configuration
+
+ tsconfig.json | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+commit 4d31c4c3bf7933c87e48367f9011286c3fdd901b
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Add Vite entry page
+
+ index.html | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit b3d50f203b94ed326f69835e6566db297c5c7478
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-10-01
+
+    Set up React TypeScript prototype
+
+ package.json | 23 +++++++++++++++++++++++
+ 1 file changed, 23 insertions(+)
+
+commit 916769a6513f0620750ec0d473ba71121a6d630d
+Author: ronstarrrrr <ron.kant.sharma@gmail.com>
+Date:   2026-09-15
+
+    Initial commit
+
+ .gitignore | 143 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ README.md  |   2 +
+ 2 files changed, 145 insertions(+)

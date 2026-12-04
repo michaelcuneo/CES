@@ -1,0 +1,4 @@
+export default function StatusBadge({ status }: { status: string }) {
+  const className = status.toLowerCase().replaceAll(" ", "-");
+  return <span className={`status-badge ${className}`}>{status}</span>;
+}

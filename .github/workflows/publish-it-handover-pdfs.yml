@@ -1,0 +1,31 @@
+name: Publish Dashboard and SMS IT Handover PDFs
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/publish_sms_dashboard_it_pdfs.py'
+      - '.github/workflows/publish-it-handover-pdfs.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install reportlab
+      - run: python scripts/publish_sms_dashboard_it_pdfs.py
+      - name: Commit generated handover PDFs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/docs/SMS-IT-Functional-Notes.pdf public/docs/Dashboard-IT-Functional-Handover.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish SMS and Dashboard handover PDFs"
+            git push
+          fi

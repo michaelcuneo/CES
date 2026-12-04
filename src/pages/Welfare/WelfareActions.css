@@ -1,0 +1,37 @@
+/* Welfare Next Actions: same soft coloured, press-down style as Confirmed Bookings. */
+.welfare-tabs~.content-grid .action-cell {display:flex;flex-wrap:wrap;gap:7px;align-items:center;}
+.welfare-tabs~.content-grid .action-cell button,
+.welfare-client-panel .welfare-panel-actions button {
+  border:1px solid #cbdff0;border-radius:10px;padding:9px 12px;
+  background:#eaf4ff;color:#194a6d;font:inherit;font-weight:650;cursor:pointer;
+  box-shadow:0 2px 0 #c5d8e7;
+  transition:transform .14s ease,box-shadow .14s ease,filter .14s ease,background .14s ease;
+}
+.welfare-tabs~.content-grid .action-cell button:nth-child(1),
+.welfare-client-panel .welfare-panel-actions button:nth-child(1){background:#edf9f3;border-color:#c6e7d4;}
+.welfare-tabs~.content-grid .action-cell button:nth-child(2),
+.welfare-client-panel .welfare-panel-actions button:nth-child(2){background:#edf5ff;border-color:#cbdff9;}
+.welfare-tabs~.content-grid .action-cell button:nth-child(3),
+.welfare-client-panel .welfare-panel-actions button:nth-child(3){background:#fff5ef;border-color:#f4d6bf;}
+.welfare-tabs~.content-grid .action-cell button:hover,
+.welfare-client-panel .welfare-panel-actions button:hover {
+  transform:translateY(2px);filter:saturate(1.16);
+  box-shadow:inset 0 3px 8px #1b405f23;
+}
+.welfare-tabs~.content-grid .action-cell button:active,
+.welfare-client-panel .welfare-panel-actions button:active {
+  transform:translateY(3px) scale(.99);box-shadow:inset 0 4px 9px #173f5a33;
+}
+.welfare-tabs~.content-grid .action-cell button[aria-pressed="true"],
+.welfare-client-panel .welfare-panel-actions button[aria-pressed="true"] {
+  outline:2px solid #377aa9;outline-offset:-2px;background:#dceefa;
+  box-shadow:inset 0 3px 8px #14517a22;
+}
+.welfare-sms-backdrop {position:fixed;inset:0;background:#102d46a6;z-index:1150;display:flex;justify-content:center;align-items:center;padding:16px;}
+.welfare-sms-dialog {width:min(560px,100%);max-height:90vh;overflow:auto;display:grid;gap:12px;padding:22px;}
+.welfare-sms-dialog h3,.welfare-sms-dialog p{margin:0;}
+.welfare-sms-dialog label:not(.welfare-safe-contact){display:grid;gap:6px;}
+.welfare-sms-dialog textarea{width:100%;box-sizing:border-box;min-height:110px;border:1px solid #c4d8e9;border-radius:8px;padding:10px;font:inherit;}
+.welfare-safe-contact{display:flex;gap:9px;align-items:flex-start;line-height:1.5;}
+.welfare-safe-contact input{margin-top:5px;}
+@media(prefers-reduced-motion:reduce){.welfare-tabs~.content-grid .action-cell button,.welfare-client-panel .welfare-panel-actions button{transition:none;transform:none!important;}}

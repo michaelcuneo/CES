@@ -1,0 +1,239 @@
+.it-notes-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin: -10px 0 18px;
+  position: relative;
+  z-index: 3;
+}
+
+.it-notes-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid #d8e3ee;
+  background: #ffffff;
+  color: #173d5b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 18px rgba(14, 41, 62, 0.08);
+}
+
+.it-notes-panel {
+  width: min(340px, calc(100vw - 48px));
+  background: #ffffff;
+  border: 1px solid #dce7f0;
+  border-radius: 12px;
+  box-shadow: 0 14px 28px rgba(18, 42, 63, 0.14);
+  padding: 14px 14px 12px;
+  margin-top: 8px;
+  position: relative;
+}
+
+.it-notes-panel.is-minimized {
+  width: min(280px, calc(100vw - 48px));
+}
+
+.it-notes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.it-notes-header strong {
+  color: #173d5b;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.it-notes-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.it-notes-icon-button,
+.it-notes-expand-button {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1px solid #dfeaf3;
+  background: #f4f8fb;
+  color: #214a68;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.it-notes-panel p {
+  margin: 0 0 10px;
+  color: #4b5f75;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.it-notes-section-label {
+  margin-top: 8px;
+  color: #193f5a !important;
+  font-size: 11px !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.it-notes-status {
+  color: #124d3b !important;
+  font-weight: 600;
+}
+
+.it-notes-minimized {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.it-notes-minimized span {
+  color: #44607a;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.it-notes-expand-button {
+  width: auto;
+  min-width: 56px;
+  height: 30px;
+  padding: 0 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+.it-notes-toggle:focus-visible,
+.it-notes-icon-button:focus-visible,
+.it-notes-expand-button:focus-visible {
+  outline: 2px solid #2b7eb8;
+  outline-offset: 2px;
+}
+
+@media (max-width: 720px) {
+  .it-notes-wrap {
+    justify-content: stretch;
+    margin-top: 0;
+  }
+
+  .it-notes-toggle {
+    width: 100%;
+  }
+
+  .it-notes-panel {
+    width: 100%;
+  }
+}
+
+
+/* Understated About shortcut beside IT Notes. */
+.it-notes-wrap:has(.it-notes-about-trigger) {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.it-notes-wrap:has(.it-notes-about-trigger) .it-notes-toggle {
+  width: auto;
+  flex: 0 0 auto;
+}
+.it-notes-about-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 15px;
+  border: 1px solid #d7e4e8;
+  border-radius: 999px;
+  background: #fff;
+  color: #285569;
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: .015em;
+  box-shadow: 0 5px 13px rgba(20,63,87,.075);
+  cursor: pointer;
+}
+.it-notes-about-trigger:hover { background: #eff8f8; border-color: #b7d6d9; }
+.it-notes-about-trigger:active { transform: translateY(1px); }
+.it-notes-about-trigger:focus-visible { outline: 2px solid #438b98; outline-offset: 3px; }
+.it-notes-wrap .it-notes-panel { flex-basis: 100%; margin-left: auto; }
+@media (max-width: 720px) {
+  .it-notes-wrap:has(.it-notes-about-trigger) { justify-content: center; }
+}
+
+/* Settings: Development History tab alongside IT Notes. */
+.it-notes-wrap:has(.it-history-toggle) {gap:8px;flex-wrap:wrap;align-items:flex-start;}
+.it-history-toggle {background:#edf5fb;border-color:#bcd5e8;color:#174d75;text-transform:none;letter-spacing:0;}
+.it-history-toggle:hover,.it-history-toggle[aria-expanded="true"] {background:#deedf8;}
+.it-history-overlay {
+  position:fixed;inset:0;z-index:120;
+  display:flex;align-items:center;justify-content:center;
+  padding:20px;background:rgba(13,35,56,.65);
+}
+.it-history-dialog {
+  width:min(950px,100%);height:min(85vh,900px);max-height:100%;
+  display:flex;flex-direction:column;gap:12px;
+  padding:18px;border-radius:16px;background:#fff;
+  box-shadow:0 24px 75px rgba(11,35,52,.3);
+}
+.it-history-dialog-header {display:flex;align-items:flex-start;justify-content:space-between;gap:16px;}
+.it-history-dialog-header strong {font-size:17px;color:#143e59;}
+.it-history-dialog-header p {font-size:12px;margin:4px 0;color:#596f80;}
+.it-history-dialog-header button {border:1px solid #cfdeea;background:#f3f7fa;padding:8px 11px;border-radius:8px;cursor:pointer;white-space:nowrap;}
+.it-history-dialog-actions {display:flex;gap:9px;flex-wrap:wrap;}
+.it-history-dialog-actions a,.it-history-missing a {display:inline-flex;padding:9px 13px;border:1px solid #adcce1;border-radius:8px;background:#e9f4fb;color:#174e75;font-size:13px;font-weight:700;text-decoration:none;}
+.it-history-pdf-preview {flex:1;min-height:200px;width:100%;border:1px solid #d9e5ed;border-radius:9px;background:#f8fafc;}
+.it-history-missing {padding:16px;max-width:650px;}
+.it-history-missing p {font-size:14px;color:#354f63;line-height:1.5;}
+@media(max-width:580px) {.it-history-overlay{padding:8px;}.it-history-dialog{height:93vh;padding:12px;}.it-history-dialog-header strong{font-size:14px;}}
+
+/* Keep the handover PDF actions visible beside IT Notes, even while closed. */
+.it-notes-wrap:has(.it-notes-direct-pdf-links) {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.it-notes-direct-pdf-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.it-notes-direct-pdf-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 10px;
+  border: 1px solid #d1e1eb;
+  border-radius: 8px;
+  background: #f7fbff;
+  color: #174d75;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+}
+.it-notes-direct-pdf-links a:hover,
+.it-notes-direct-pdf-links a:focus-visible { background: #e6f3fb; text-decoration: underline; }
+.it-notes-panel.has-pdf:not(.is-minimized) {
+  width: min(760px, calc(100vw - 48px));
+}
+.it-notes-wrap:has(.it-notes-direct-pdf-links) .it-notes-panel {
+  flex-basis: 100%;
+  margin-left: auto;
+}
+@media (max-width: 720px) {
+  .it-notes-wrap:has(.it-notes-direct-pdf-links) { justify-content: flex-end; }
+  .it-notes-wrap:has(.it-notes-direct-pdf-links) .it-notes-toggle { width: auto; }
+}

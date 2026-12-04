@@ -1,0 +1,181 @@
+.sidebar-draggable-item{min-width:0;border-radius:9px;cursor:grab}.sidebar-draggable-item:active{cursor:grabbing}.sidebar-draggable-item .nav-link{display:flex;align-items:center;gap:8px;min-width:0}.sidebar-drag-handle{opacity:.65;font-size:12px;letter-spacing:-4px;padding-right:5px;flex:none;user-select:none}.sidebar-draggable-item:hover .sidebar-drag-handle{opacity:1}.sidebar-draggable-item[draggable="true"]:focus-within{outline-offset:1px}.sidebar-draggable-item .nav-link:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+.sidebar-draggable-item{position:relative}
+.sidebar-context-menu{position:absolute;left:14px;top:calc(100% - 1px);z-index:25;min-width:190px;padding:5px;display:grid;gap:3px;border-radius:9px;background:#fff;border:1px solid var(--border,#dce6ef);box-shadow:0 8px 24px #10253636}
+.sidebar-context-menu button,.sidebar-hidden-menu button{border:0;border-radius:6px;background:transparent;color:#213950;font-size:12px;padding:8px;text-align:left}
+.sidebar-context-menu button:hover,.sidebar-hidden-menu button:hover{background:#eef5f9}
+.sidebar-menu-muted{padding:8px;color:#62758a;font-size:11px}
+.sidebar-hidden-menu-wrap{position:relative;margin:4px 0 0}
+.sidebar-hidden-trigger{width:100%;padding:7px 10px;border:1px solid #ffffff44;background:#ffffff10;color:#fff;border-radius:8px;text-align:left;font-size:11px;line-height:1.4}
+.sidebar-hidden-trigger:hover{background:#ffffff22}
+.sidebar-hidden-menu{position:relative;z-index:10;margin-top:5px;padding:6px;border-radius:9px;background:#fff;border:1px solid var(--border,#dce6ef);box-shadow:0 8px 24px #10253630;display:grid;gap:3px}
+.sidebar-hidden-row{display:flex;align-items:center;justify-content:space-between;gap:6px;color:#213950;font-size:12px;padding:4px}
+.sidebar-hidden-row span{min-width:0;overflow-wrap:anywhere}
+.sidebar-hidden-row button{white-space:nowrap;color:#205b87;font-weight:700}
+.sidebar-hidden-menu .sidebar-manage{border-top:1px solid #dce6ef;border-radius:0;margin-top:3px;font-weight:700}
+
+/* About lives by the sidebar footer, away from everyday operational navigation. */
+.sidebar-about-link { width:100%; display:flex; align-items:center; gap:10px; text-align:left; padding:12px 11px; color:#fff; background:#ffffff13; border:1px solid #ffffff30; border-radius:12px; font-size:13px; font-weight:750; }
+.sidebar-about-link:hover,.sidebar-about-link[aria-current="page"] { background:#ffffff24; border-color:#ffffff73; }
+.sidebar-about-link>span:first-child { color:#ffdc80; font-size:22px; flex:none; }
+.sidebar-about-link>span:nth-child(2) { flex:1; min-width:0; }
+.sidebar-about-link small { display:block; font-size:10px; font-weight:450; color:#d0dee5; margin-top:4px; }
+.sidebar-about-link>span:last-child { font-size:14px; opacity:.8; }
+
+/* Sidebar appearance selector: retain the original menu until SaaS is selected. */
+.sidebar-view-picker {
+  display: grid;
+  gap: 5px;
+  margin-top: -12px;
+}
+.sidebar-view-picker label {
+  color: #c9deee;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.sidebar-view-picker select {
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 28px 6px 10px;
+  border: 1px solid rgba(206,233,248,.38);
+  border-radius: 10px;
+  color: #fff;
+  background: #224d6c;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.sidebar-view-picker select option { color: #193750; background: #fff; }
+.sidebar-view-picker select:focus-visible { outline: 2px solid #8bd1ff; outline-offset: 2px; }
+
+/* Optional SaaS navigation: colourful, rounded pills inspired by the
+   emerald Book Now and gold Create SMS Dashboard buttons. */
+.app-shell .sidebar.sidebar--saas nav {
+  gap: 8px;
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item {
+  --pill-start: #4e84b5;
+  --pill-end: #265d93;
+  --pill-ink: #fff;
+  border-radius: 999px;
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/login-access"] { --pill-start: #8274c5; --pill-end: #5b4ba6; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/"] { --pill-start: #188d77; --pill-end: #087253; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/sms-email"] { --pill-start: #ffe49c; --pill-end: #dba638; --pill-ink: #503605; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/bookings"] { --pill-start: #16a67d; --pill-end: #087453; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/self-booking"] { --pill-start: #59a8d6; --pill-end: #2973af; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/pending"] { --pill-start: #ebac58; --pill-end: #c47a32; --pill-ink: #3f290f; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/confirmed"] { --pill-start: #39a67d; --pill-end: #158160; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/welfare"] { --pill-start: #bf7cb1; --pill-end: #955c99; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/settings"] { --pill-start: #7c96b1; --pill-end: #526f8f; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/reporting"] { --pill-start: #5b89cf; --pill-end: #395d9d; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/about"] { --pill-start: #8b8fb9; --pill-end: #586088; }
+
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link,
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link:hover,
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link.active {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 8px 13px;
+  border: 1px solid rgba(255,255,255,.29);
+  border-radius: 999px;
+  color: var(--pill-ink);
+  background: linear-gradient(127deg, var(--pill-start), var(--pill-end));
+  font-weight: 720;
+  font-size: 12.5px;
+  text-shadow: none;
+  box-shadow: 0 4px 11px rgba(1,20,36,.15);
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-icon {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.19);
+  font-size: 16px;
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link.active {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+  box-shadow: 0 5px 17px rgba(0,0,0,.3);
+}
+@media (hover: hover) and (pointer: fine) {
+  .app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link:hover {
+    transform: translateX(3px) translateY(-2px);
+    filter: brightness(1.09);
+    box-shadow: 0 8px 19px rgba(0,0,0,.25);
+  }
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link:active {
+  transform: translateY(1px) scale(.985);
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .sidebar-drag-handle { opacity: .85; }
+@media (prefers-reduced-motion: reduce) {
+  .app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link { transition: none; }
+  .app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link:hover,
+  .app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link:active { transform: none; }
+}
+
+/* Sass View: consistent dark navy tiles and small jewel-colour accents,
+   replacing the saturated full-background rainbow pills. */
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item,
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path] {
+  --nav-accent: #79acd2;
+  border-radius: 12px;
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/"] { --nav-accent: #44d1ac; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/sms-email"] { --nav-accent: #f1ca69; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/bookings"] { --nav-accent: #82b8e7; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/self-booking"] { --nav-accent: #8ed6ec; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/pending"] { --nav-accent: #efb67c; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/confirmed"] { --nav-accent: #76d4a6; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/welfare"] { --nav-accent: #daa0d1; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/settings"] { --nav-accent: #b2c7de; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/reporting"] { --nav-accent: #b0b7f1; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item[data-sidebar-path="/login-access"] { --nav-accent: #c2aaef; }
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link,
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link:hover,
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link.active {
+  min-height: 43px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(180,218,239,.21);
+  border-left: 3px solid var(--nav-accent);
+  background: linear-gradient(115deg, #24516f 0%, #1b425f 100%);
+  color: #f2f8ff;
+  box-shadow: 0 3px 8px rgba(0,17,37,.10);
+  font-weight: 690;
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-icon {
+  width: 26px;
+  height: 26px;
+  flex-basis: 26px;
+  color: var(--nav-accent);
+  background: rgba(255,255,255,.07);
+}
+.app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link.active {
+  outline: none;
+  border-color: rgba(206,232,244,.5);
+  border-left-color: var(--nav-accent);
+  background: linear-gradient(115deg, #326884, #25516f);
+  box-shadow: 0 7px 18px rgba(0,13,28,.28), inset 0 0 0 1px rgba(255,255,255,.13);
+  font-weight: 790;
+}
+@media (hover:hover) and (pointer:fine) {
+  .app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link:hover {
+    transform: translateX(3px) translateY(-2px);
+    filter: none;
+    background: linear-gradient(115deg, #306582, #23506f);
+    box-shadow: 0 8px 18px rgba(0,17,35,.23);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link { transition: none; }
+  .app-shell .sidebar.sidebar--saas .sidebar-draggable-item .nav-link:hover { transform: none; }
+}

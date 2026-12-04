@@ -1,0 +1,76 @@
+name: Publish Development History PDF
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate_development_history.py
+      - .github/workflows/publish-development-history.yml
+
+permissions:
+  contents: write
+
+jobs:
+  publish-history:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout complete history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PDF generator
+        run: python -m pip install "reportlab==4.2.5" "pypdf>=5,<7"
+
+      - name: Create complete history PDF
+        run: python scripts/generate_development_history.py
+
+      - name: Validate the entire PDF and the in-app history figures
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pypdf import PdfReader
+          from pathlib import Path
+          import re
+          pdf = PdfReader("public/docs/Client-Engagement-Development-History.pdf")
+          pages = [(page.extract_text() or "") for page in pdf.pages]
+          full = "\n".join(pages)
+          cover = pages[0] if pages else ""
+          snapshot = Path("src/data/developmentHistorySnapshot.ts").read_text(encoding="utf-8")
+          total_match = re.search(r"developmentHistoryCommits:DevelopmentCommit\[\] = (\[.*\]);", snapshot)
+          assert total_match, "No in-app Git snapshot written"
+          import json
+          commits = json.loads(total_match.group(1))
+          assert len(commits) > 611, "Git snapshot unexpectedly omitted recent work"
+          assert str(len(commits)) in cover, "Cover commit count does not match Git snapshot"
+          from datetime import datetime, timezone
+          expected_date = datetime.now(timezone.utc).strftime("%d %B %Y").upper()
+          assert expected_date in cover.upper(), "Cover missing current published date"
+          assert "13 November" in full and "16 November" in full and "18 November" in full, "Monthly milestones missing dated November work"
+          assert "Consolidated GitHub changes" in full, "PDF must contain deduplicated workstream summaries"
+          assert "distinct change descriptions" in full, "PDF must report grouped, deduplicated changes"
+          assert "MAIN CHANGE / COMMIT DESCRIPTION" not in full, "Old exhaustive per-commit table must be removed"
+          assert any(commit["date"] >= "2026-11-18" for commit in commits), "Latest November development is missing"
+          assert len(pages) > 5, "Development History appears incomplete"
+          print(f"Validated {len(pages)} complete PDF pages and {len(commits)} in-app Git commits")
+          PY
+
+      - name: Commit and publish the PDF and app history
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/docs/Client-Engagement-Development-History.pdf src/data/developmentHistorySnapshot.ts
+          if git diff --cached --quiet; then
+            echo "No changes to Development History PDF or in-app snapshot"
+          else
+            git commit -m "Publish validated PDF and in-app Development History snapshot"
+            git push origin HEAD:main
+          fi

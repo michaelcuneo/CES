@@ -1,0 +1,1468 @@
+.reporting-page {
+  color: #243447;
+}
+
+.reporting-page .status-badge.service-cancelled { background: #eef1f4; color: #526273; }
+.reporting-page .status-badge.client-cancelled { background: #f1f3f5; color: #667789; }
+.reporting-page .status-badge.rebooked,
+.reporting-page .status-badge.client-responded { background: #e6f4ed; color: #236847; }
+.reporting-page .status-badge.active,
+.reporting-page .status-badge.approval-required { background: #fff3d8; color: #795b17; }
+.reporting-page .status-badge.restricted,
+.reporting-page .status-badge.failed { background: #fde9e7; color: #8b3d35; }
+
+.reporting-page .page-header {
+  align-items: center;
+}
+
+.report-back-button {
+  color: #235976;
+  font-weight: 700;
+}
+
+.report-home-summary {
+  margin-bottom: 12px;
+}
+
+.report-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.report-stat {
+  min-width: 0;
+  min-height: 100px;
+  padding: 15px 16px;
+  background: #fff;
+  border: 1px solid #e0e6ed;
+  border-radius: 12px;
+}
+
+.report-stat span,
+.report-stat small {
+  display: block;
+  color: #718092;
+}
+
+.report-stat span {
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.report-stat strong {
+  display: block;
+  margin: 8px 0 3px;
+  color: #183d5a;
+  font-size: 25px;
+  line-height: 1.15;
+}
+
+.report-stat small {
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.report-home-filter {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+  color: #718092;
+  font-size: 13px;
+}
+
+.report-home-filter label,
+.report-filters label,
+.journey-controls label {
+  display: grid;
+  gap: 5px;
+  color: #526273;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.reporting-page select,
+.reporting-page input {
+  min-height: 38px;
+  padding: 8px 10px;
+  border: 1px solid #d7dee7;
+  border-radius: 8px;
+  background: #fff;
+  color: #243447;
+  font-size: 13px;
+}
+
+.report-area-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.report-area-card {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 20px;
+  gap: 13px;
+  align-items: center;
+  min-height: 94px;
+  padding: 16px;
+  text-align: left;
+  border-color: #e0e6ed;
+  border-radius: 12px;
+}
+
+.report-area-card:hover {
+  background: #f9fbfc;
+  border-color: #aec3d1;
+}
+
+.report-area-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 11px;
+  background: #eef5f9;
+  color: #216892;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.report-area-copy strong,
+.report-area-copy small {
+  display: block;
+}
+
+.report-area-copy strong {
+  margin-bottom: 4px;
+  color: #183d5a;
+  font-size: 14px;
+}
+
+.report-area-copy small {
+  color: #718092;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.report-area-arrow {
+  color: #8a9aaa;
+}
+
+.reporting-disclaimer {
+  margin: 16px 0 0;
+  color: #718092;
+  font-size: 11px;
+}
+
+.report-selector {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 2px 0 12px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #e0e6ed;
+}
+
+.report-selector button {
+  flex: 0 0 auto;
+  border-color: transparent;
+  background: transparent;
+  color: #526273;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.report-selector button:hover {
+  background: #eef5f9;
+}
+
+.report-selector button.active {
+  background: #163d5c;
+  border-color: #163d5c;
+  color: #fff;
+}
+
+.report-content {
+  padding-top: 8px;
+}
+
+.report-period-note {
+  margin: 2px 0 12px;
+  color: #718092;
+  font-size: 12px;
+}
+
+.report-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
+  padding: 12px;
+  margin-bottom: 14px;
+  background: #f8fafc;
+  border: 1px solid #e1e7ee;
+  border-radius: 11px;
+}
+
+.report-filters label {
+  min-width: 142px;
+}
+
+.report-panel {
+  padding: 18px;
+}
+
+.report-panel .panel-heading {
+  align-items: center;
+}
+
+.report-panel .panel-heading h3 {
+  margin-bottom: 4px;
+}
+
+.report-panel .panel-heading p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.report-actions,
+.journey-export {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.report-actions button,
+.journey-export > button {
+  padding: 7px 10px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.report-actions button:disabled {
+  cursor: not-allowed;
+  opacity: .55;
+}
+
+.report-bars {
+  display: grid;
+  gap: 13px;
+  max-width: 760px;
+  padding-top: 4px;
+}
+
+.report-bar-row {
+  display: grid;
+  grid-template-columns: minmax(130px, 190px) minmax(80px, 1fr) 28px;
+  gap: 12px;
+  align-items: center;
+  color: #526273;
+  font-size: 12px;
+}
+
+.report-bar-row > strong {
+  text-align: right;
+  color: #243447;
+}
+
+.report-bar-track {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #edf1f5;
+}
+
+.report-bar-fill {
+  height: 100%;
+  min-width: 2px;
+  border-radius: inherit;
+  background: #6b91aa;
+}
+
+.report-bar-fill.success { background: #4f9a73; }
+.report-bar-fill.warning { background: #c48c42; }
+.report-bar-fill.accent { background: #7e73a8; }
+
+.report-table {
+  min-width: 760px;
+}
+
+.report-table th {
+  white-space: nowrap;
+}
+
+.report-table td {
+  vertical-align: top;
+}
+
+.report-empty {
+  padding: 22px;
+  color: #718092;
+  text-align: center;
+}
+
+.report-tabs {
+  margin: 4px 0 12px;
+}
+
+.report-tabs .tab[aria-selected="true"] {
+  background: #163d5c;
+  border-color: #163d5c;
+  color: white;
+}
+
+.average-stars {
+  color: #9a7126;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.report-comment {
+  max-width: 230px;
+}
+
+.client-search-panel {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  max-width: 560px;
+  padding: 16px;
+  margin-bottom: 14px;
+  background: white;
+  border: 1px solid #e0e6ed;
+  border-radius: 12px;
+}
+
+.client-search-panel > label {
+  color: #526273;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.client-search-results {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% - 8px);
+  right: 16px;
+  left: 16px;
+  display: grid;
+  overflow: hidden;
+  border: 1px solid #d7dee7;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(31, 50, 69, .12);
+}
+
+.client-search-results button {
+  display: grid;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 0;
+  text-align: left;
+}
+
+.client-search-results button + button {
+  border-top: 1px solid #edf1f5;
+}
+
+.client-search-results button span {
+  color: #718092;
+  font-size: 12px;
+}
+
+.journey-search-empty {
+  display: grid;
+  gap: 5px;
+  color: #526273;
+}
+
+.journey-search-empty span,
+.report-empty-inline {
+  color: #718092;
+  font-size: 13px;
+}
+
+.journey-client-summary dl {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 22px;
+  margin: 18px 0 0;
+}
+
+.journey-client-summary dl div {
+  min-width: 0;
+}
+
+.journey-client-summary dt {
+  margin-bottom: 4px;
+  color: #718092;
+  font-size: 11px;
+}
+
+.journey-client-summary dd {
+  margin: 0;
+  color: #243447;
+  font-size: 13px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.journey-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
+  margin: 14px 0;
+}
+
+.journey-controls label {
+  min-width: 150px;
+}
+
+.journey-category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.journey-category-tabs button {
+  padding: 7px 10px;
+  font-size: 12px;
+}
+
+.journey-category-tabs button.active {
+  background: #163d5c;
+  border-color: #163d5c;
+  color: #fff;
+}
+
+.journey-timeline {
+  display: grid;
+  gap: 0;
+}
+
+.journey-event {
+  position: relative;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 12px;
+  min-height: 78px;
+}
+
+.journey-event:not(:last-child)::before {
+  position: absolute;
+  top: 29px;
+  bottom: -2px;
+  left: 14px;
+  width: 1px;
+  background: #dce4ea;
+  content: "";
+}
+
+.journey-event-marker {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 29px;
+  height: 29px;
+  place-items: center;
+  border: 1px solid #d8e5ee;
+  border-radius: 50%;
+  background: #eef5f9;
+  color: #216892;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.journey-event.no-show .journey-event-marker { background: #fff3e4; border-color: #f0dfc2; color: #a66a1f; }
+.journey-event.safety .journey-event-marker { background: #fff0ee; border-color: #f0d2cd; color: #9a4b42; }
+.journey-event.welfare .journey-event-marker { background: #edf7f3; border-color: #cde6d6; color: #347253; }
+.journey-event.feedback .journey-event-marker { background: #fff8e8; border-color: #f0e1bb; color: #967323; }
+
+.journey-event-content {
+  padding: 2px 0 17px;
+}
+
+.journey-event-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+
+.journey-event-heading strong {
+  color: #183d5a;
+  font-size: 13px;
+}
+
+.journey-event-heading time,
+.journey-event-content small {
+  color: #718092;
+  font-size: 11px;
+}
+
+.journey-event-content p {
+  margin: 4px 0;
+  color: #526273;
+  font-size: 12px;
+}
+
+.journey-export {
+  justify-content: flex-end;
+}
+
+.journey-export .report-actions {
+  flex-wrap: nowrap;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 900px) {
+  .journey-client-summary dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .report-area-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reporting-page .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .report-home-filter {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .report-filters,
+  .journey-controls {
+    align-items: stretch;
+  }
+
+  .report-filters label,
+  .journey-controls label {
+    flex: 1 1 145px;
+  }
+
+  .report-panel .panel-heading,
+  .journey-client-summary .panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .report-bar-row {
+    grid-template-columns: minmax(100px, 145px) minmax(50px, 1fr) 24px;
+    gap: 8px;
+  }
+
+  .journey-export {
+    justify-content: flex-start;
+  }
+}
+
+@media print {
+  .sidebar,
+  .topbar,
+  .page-header > div:last-child,
+  .report-selector,
+  .report-filters,
+  .report-home-filter,
+  .report-actions,
+  .journey-controls,
+  .journey-category-tabs,
+  .client-search-panel {
+    display: none !important;
+  }
+
+  .app-shell {
+    display: block;
+  }
+
+  .main-content {
+    padding: 0;
+  }
+
+  .reporting-page .panel,
+  .report-stat {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+}
+
+/* Light colours improve scanability without using colour as the only signal. */
+.report-area-card { background: #edf5fc; border: 1px solid #cfdfea; }
+.report-area-card:nth-child(3n + 2) { background: #edf5fc; border-color: #cfdfea; }
+.report-area-card:nth-child(3n + 3) { background: #edf5fc; border-color: #cfdfea; }
+.report-area-card:hover,
+.report-area-card:focus-visible { background: #e5f1f9; border-color: #8fb4cf; box-shadow: 0 4px 14px rgba(31,65,92,.07); }
+.report-stat { background: #f0f6fc; border-color: #d6e3f0; }
+.report-summary-grid .report-stat:nth-child(3n + 2) { background: #f0f6fc; border-color: #d6e3f0; }
+.report-summary-grid .report-stat:nth-child(3n + 3) { background: #f0f6fc; border-color: #d6e3f0; }
+.report-stat span, .report-stat small { color: #526579; }
+@media print {
+ .report-area-card, .report-stat { background: #fff !important; border-color: #d5dbe3 !important; }
+}
+
+/* Only the five Reporting home KPIs use distinct, meaning-based soft colours. */
+.report-home-movable .report-stat { cursor:grab; user-select:none; transition:background-color .16s ease, border-color .16s ease, box-shadow .16s ease; }
+.report-home-movable .report-stat:active { cursor:grabbing; }
+.report-home-movable .report-stat:hover { filter:brightness(.96); box-shadow:0 5px 15px rgba(23,61,83,.11); }
+.report-home-movable .report-stat.is-dragging { opacity:.55; border-style:dashed; }
+.report-home-movable .report-metric-appointments { background:#eaf3fd; border-color:#bed6ed; }
+.report-home-movable .report-metric-attendance-rate { background:#e7f5ec; border-color:#b8dcc8; }
+.report-home-movable .report-metric-no-show-rate { background:#fdebea; border-color:#ecc3c2; }
+.report-home-movable .report-metric-welfare-re-engagement { background:#fff1e3; border-color:#edceb0; }
+.report-home-movable .report-metric-feedback-rating { background:#fff9de; border-color:#e9dfa3; }
+@media print { .report-home-movable .report-stat { cursor:default; filter:none; } }
+
+
+/* Client journey editorial report — chronology followed by purpose-based pages. */
+.journey-report-cover{overflow:hidden;border-radius:15px;background:#fff;border:1px solid #cadce9;box-shadow:0 5px 22px rgba(22,57,86,.065);margin:18px 0 16px}
+.journey-report-cover-head{padding:24px 27px;color:#fff;background:linear-gradient(115deg,#153a58 0%,#24688d 75%,#347e99 100%)}
+.journey-report-cover-head>span,.journey-page-heading>span{display:block;font-size:10px;font-weight:800;letter-spacing:1.65px;text-transform:uppercase}
+.journey-report-cover-head>span{color:#c6e4f0}
+.journey-report-cover-head h3{font-size:26px;letter-spacing:-.65px;line-height:1.16;margin:9px 0;color:#fff}
+.journey-report-cover-head p{font-size:12px;color:#d9eaf5;line-height:1.55;margin:0}
+.journey-report-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#dce7ef;border-bottom:1px solid #dce7ef}
+.journey-report-kpis>div{display:grid;gap:7px;background:#f5f9fc;padding:17px 16px}
+.journey-report-kpis>div:nth-child(2){background:#edf8f2}
+.journey-report-kpis>div:nth-child(3){background:#fff5e9}
+.journey-report-kpis>div:nth-child(4){background:#edf4ff}
+.journey-report-kpis span{font-size:11px;font-weight:650;color:#536c80}
+.journey-report-kpis strong{font-size:25px;line-height:1;color:#183d59}
+.journey-report-overview{margin:0;padding:18px 25px 9px;font-size:13px;line-height:1.65;color:#304f68}
+.journey-report-disclaimer{margin:0;padding:0 25px 18px;font-size:11px;color:#71869a}
+.journey-report-page{margin:14px 0 18px;padding:0!important;overflow:hidden;border:1px solid #d6e3ed!important;border-radius:13px;box-shadow:0 4px 14px #163d5410}
+.journey-page-heading{padding:19px 22px 16px;background:linear-gradient(110deg,#edf4fb,#f6fafd);border-bottom:1px solid #dae8f1;border-left:4px solid #3b8cae}
+.journey-page-heading>span{color:#457998}
+.journey-page-heading h3{margin:7px 0 5px;font-size:19px;color:#173c5a}
+.journey-page-heading p{margin:0;color:#60798c;font-size:12px;line-height:1.5}
+.journey-section-rebook .journey-page-heading{border-left-color:#6f74b4;background:#f3f2fc}
+.journey-section-communication .journey-page-heading{border-left-color:#4386a7}
+.journey-section-no-show .journey-page-heading{border-left-color:#d39344;background:#fff8ee}
+.journey-section-welfare .journey-page-heading{border-left-color:#5d9f7f;background:#f0faf4}
+.journey-section-safety .journey-page-heading{border-left-color:#be7868;background:#fff3f1}
+.journey-section-feedback .journey-page-heading{border-left-color:#b3954f;background:#fffbec}
+.journey-section-divider{text-align:center;margin:22px auto 12px;max-width:650px}
+.journey-section-divider span{font-size:10px;font-weight:800;letter-spacing:1.8px;color:#4d7896}
+.journey-section-divider p{font-size:12px;color:#698093;line-height:1.5;margin:7px 0 0}
+.journey-date-group{padding:17px 21px 4px;break-inside:avoid-page}
+.journey-date-group+.journey-date-group{border-top:1px solid #edf1f5}
+.journey-date-label{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.journey-date-label time{font-size:13px;color:#284b65;font-weight:800}
+.journey-date-label span{font-size:10px;font-weight:700;background:#f0f5fa;color:#667d90;border-radius:20px;padding:4px 9px}
+.journey-date-events{display:grid;gap:9px;padding-left:13px;border-left:2px solid #d5e4f1;margin-left:13px;margin-bottom:14px}
+.journey-modern-event{position:relative;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding:12px 15px 13px 0;break-inside:avoid;background:#fbfdff;border:1px solid #e4ecf3;border-radius:11px;margin-left:8px}
+.journey-modern-icon{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#e9f3fb;color:#256a90;font-weight:800;font-size:15px;margin-left:10px}
+.journey-modern-event.rebook .journey-modern-icon{color:#675dab;background:#eeecfa}
+.journey-modern-event.no-show .journey-modern-icon{color:#a9712c;background:#fff0db}
+.journey-modern-event.welfare .journey-modern-icon{color:#3f805d;background:#e7f6eb}
+.journey-modern-event.safety .journey-modern-icon{color:#a35e50;background:#ffedeb}
+.journey-modern-event.feedback .journey-modern-icon{color:#91722c;background:#fff5d8}
+.journey-modern-content{min-width:0;display:grid;gap:5px}
+.journey-modern-title{display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px}
+.journey-modern-title strong{font-size:13px;color:#234864}
+.journey-category-chip{display:inline-flex;padding:3px 8px;border-radius:18px;border:1px solid #d8e6ee;color:#5b7588;background:#f1f6fb;font-size:10px;font-weight:750}
+.journey-modern-content p{font-size:12px;line-height:1.55;margin:0;color:#556c80;overflow-wrap:anywhere}
+.journey-modern-meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:10px;color:#7a8999}
+.journey-modern-meta span+span:before{content:"·";margin-right:10px;color:#a1b3c0}
+.journey-section-empty{padding:20px 22px;color:#728698;font-size:12px;font-style:italic}
+.journey-methodology{padding:12px 16px;background:#f3f6fa;color:#60768a;border-radius:9px;font-size:11px;line-height:1.65}
+.journey-category-tabs button{border-radius:20px!important;border:1px solid #cedfec;background:#f5faff;color:#2b5876;font-weight:650;padding:8px 14px}
+.journey-category-tabs button.active{background:#174866;border-color:#174866;color:white;box-shadow:inset 0 2px 6px #082c3e55}
+.journey-category-tabs button:hover:not(.active){background:#e9f2f9}
+@media(max-width:800px){.journey-report-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.journey-report-cover-head{padding:18px}.journey-report-kpis>div{padding:14px}.journey-date-group{padding:13px 11px 4px}.journey-date-events{margin-left:6px;padding-left:8px}.journey-modern-event{gap:5px;padding-right:9px}}
+@media print{
+  @page{size:A4;margin:15mm 13mm}
+  .journey-report-cover,.journey-report-page{box-shadow:none!important;break-inside:auto;overflow:visible}
+  .journey-chronology{break-before:page}
+  .journey-section-divider{break-before:page}
+  .journey-report-page:not(.journey-chronology){break-before:page}
+  .journey-date-group{break-inside:avoid}
+  .journey-modern-event{background:#fff;break-inside:avoid}
+  .journey-report-cover-head{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .journey-page-heading{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+
+/* Independent A4 register: the app remains card-based; paper uses Excel-like rows. */
+.journey-print-only{display:none}
+@media print{
+  @page{size:A4 portrait;margin:11mm 11mm 13mm}
+  .reporting-page:has(.journey-print-only) .page-header,
+  .reporting-page:has(.journey-print-only) .report-selector,
+  .reporting-page:has(.journey-print-only) .report-period-note,
+  .reporting-page:has(.journey-print-only) .client-search-panel,
+  .reporting-page:has(.journey-print-only) .journey-client-summary,
+  .reporting-page:has(.journey-print-only) .journey-controls,
+  .reporting-page:has(.journey-print-only) .journey-category-tabs,
+  .reporting-page:has(.journey-print-only) .journey-report-cover,
+  .reporting-page:has(.journey-print-only) .journey-report-page,
+  .reporting-page:has(.journey-print-only) .journey-section-divider,
+  .reporting-page:has(.journey-print-only) .journey-methodology,
+  .reporting-page:has(.journey-print-only) .reporting-disclaimer{display:none!important}
+  .reporting-page:has(.journey-print-only) .report-content{margin:0!important;padding:0!important;display:block!important}
+  .reporting-page:has(.journey-print-only){margin:0!important;padding:0!important;width:100%!important;color:#172a39!important;font-family:Arial,Helvetica,sans-serif!important;font-size:9pt!important}
+  .journey-print-only{display:block!important;width:100%!important;color:#172a39!important;line-height:1.28!important}
+  .journey-print-report-heading{padding:0 0 8px;border-bottom:2px solid #173f5e;margin:0 0 10px;break-after:avoid}
+  .journey-print-report-heading>p{font-size:8pt;font-weight:800;letter-spacing:1.1px;color:#356583;margin:0 0 5px}
+  .journey-print-report-heading h1{font-size:21pt!important;line-height:1.14!important;color:#123954!important;margin:0 0 9px!important;font-weight:800!important}
+  .journey-print-meta{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:8.5pt}
+  .journey-print-only h2{font-size:14pt!important;font-weight:800!important;color:#173e58!important;margin:14px 0 7px!important;line-height:1.2!important}
+  .journey-print-only h3{font-size:11.5pt!important;font-weight:800!important;color:#173e58!important;margin:12px 0 5px!important;line-height:1.2!important;break-after:avoid}
+  .journey-print-only h3 span{font-weight:500;color:#617589}
+  .journey-print-only table{width:100%!important;border-collapse:collapse!important;border-spacing:0!important;table-layout:fixed!important;margin:0 0 5px!important;font-size:8pt!important}
+  .journey-print-only th,.journey-print-only td{border:1px solid #b6c4ce!important;padding:4px 5px!important;text-align:left!important;vertical-align:top!important;overflow-wrap:anywhere!important;word-break:normal!important;line-height:1.22!important}
+  .journey-print-only thead th{background:#eaf0f4!important;color:#163e59!important;font-size:8pt!important;font-weight:800!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .journey-print-only tbody tr:nth-child(even){background:#f7f9fb!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .journey-print-only tbody tr{break-inside:avoid;page-break-inside:avoid}
+  .journey-print-only thead{display:table-header-group}
+  .journey-print-summary th{width:30%;background:#f1f5f7!important;font-weight:700!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .journey-print-summary td{width:20%;font-weight:700}
+  .journey-print-register>p{font-size:8.5pt!important;color:#5f6e79;margin:0 0 8px!important}
+  .journey-print-category{display:block!important;break-inside:auto!important;page-break-inside:auto!important;margin:0 0 9px!important}
+  .journey-print-category h3{padding:0 0 3px;border-bottom:1px solid #a5bacb}
+  .journey-print-category .jp-col-date{width:14%}
+  .journey-print-category .jp-col-time{width:10%}
+  .journey-print-category .jp-col-event{width:20%}
+  .journey-print-category .jp-col-details{width:35%}
+  .journey-print-category .jp-col-staff{width:21%}
+  .journey-print-footer{border-top:1px solid #bdcbd4;color:#667985;font-size:7.5pt!important;margin-top:13px;padding-top:6px;line-height:1.35}
+}
+
+
+/* High-visibility markers apply to paper summary only; never to the app dashboard. */
+@media print{
+  .journey-print-summary-scope{font-size:8pt!important;margin:0 0 5px!important;color:#617487}
+  .journey-print-summary .journey-summary-safety{
+    background:#f8d9d7!important;color:#8b1e1e!important;
+    border-color:#d98c88!important;font-weight:800!important;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact
+  }
+  .journey-print-summary .journey-summary-feedback-low{
+    background:#ffe7c2!important;color:#894800!important;
+    border-color:#e8bb73!important;font-weight:800!important;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact
+  }
+  .journey-print-summary .journey-summary-spacer{background:#fff!important;border:0!important}
+}
+
+
+/* Linked executive-summary index for browser-generated PDF readers. */
+@media print{
+  .journey-print-summary-link,
+  .journey-print-summary-link:visited{
+    display:inline;
+    color:inherit!important;
+    text-decoration:underline!important;
+    text-decoration-color:#678da7!important;
+    text-underline-offset:2px;
+    font-weight:800!important;
+  }
+  .journey-print-summary-link span{font-size:7pt;margin-left:2px}
+  .journey-print-category[id]{scroll-margin-top:12px}
+}
+
+
+/* Journey visual report: separate printable report, no changes to the app timeline. */
+.journey-print-choice{display:flex;flex-direction:column;gap:4px;font-size:11px!important;font-weight:750;color:#42617a;min-width:210px}
+.journey-print-choice select{padding:8px 10px;border:1px solid #b8cfde;border-radius:7px;font-size:12px;background:#fff;color:#183c55}
+.journey-export{display:flex;gap:9px;flex-wrap:wrap;align-items:end}
+.journey-visual-print-only{display:none}
+@media print{
+  .journey-print-choice{display:none!important}
+  .journey-print-only.journey-print-inactive{display:none!important}
+  .journey-visual-print-only.journey-print-inactive{display:none!important}
+  .journey-visual-print-only:not(.journey-print-inactive){display:block!important}
+  .reporting-page:has(.journey-visual-print-only:not(.journey-print-inactive)) .journey-print-only{display:none!important}
+  .cjv-report{width:100%!important;max-width:none!important;color:#24394c!important;font-family:Arial,Helvetica,sans-serif!important;line-height:1.35}
+  .cjv-header{padding:0 0 8mm;border-bottom:2px solid #174563;margin:0 0 5mm}
+  .cjv-kicker{font-size:8pt;letter-spacing:1px;color:#396b87;font-weight:800}
+  .cjv-header h1{font-size:23pt!important;line-height:1.15!important;color:#123b5a!important;margin:3mm 0!important}
+  .cjv-header p{font-size:9pt!important;color:#52677a;margin:3mm 0 0!important}
+  .cjv-meta{display:flex;gap:4mm 9mm;flex-wrap:wrap;font-size:9pt}
+  .cjv-report h2{font-size:14pt!important;line-height:1.2!important;color:#123d5b!important;margin:0 0 2mm!important}
+  .cjv-summary{margin:0 0 5mm}
+  .cjv-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5mm}
+  .cjv-kpi{border:1px solid #d4dfe7;border-top:3px solid #357d9c;padding:3mm;min-width:0;break-inside:avoid;background:#f8fbfd!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cjv-kpi>span{display:block;font-size:8pt;font-weight:750;color:#49677b}
+  .cjv-kpi>strong{display:block;font-size:18pt;line-height:1.2;color:#173e58;margin-top:1mm}
+  .cjv-kpi>small{font-size:7.5pt;color:#60778a}
+  .cjv-kpi-safety{border-top-color:#bb4c52}
+  .cjv-kpi-feedback{border-top-color:#b3954f}
+  .cjv-alert{background:#ffe4e4!important;border-color:#bb4c52!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cjv-warning{background:#ffebca!important;border-color:#d39136!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cjv-alert strong,.cjv-warning strong{font-size:12pt!important}
+  .cjv-main-chart{margin-bottom:4mm}
+  .cjv-section-head p,.cjv-chart-small>p{font-size:8pt;color:#597083;margin:1mm 0 2mm!important}
+  .cjv-legend{display:flex;flex-wrap:wrap;gap:4mm;margin:2mm 0 3mm;font-size:8pt;color:#39566c}
+  .cjv-legend>span{display:flex;gap:1.5mm;align-items:center}
+  .cjv-legend i{display:inline-block;width:8px;height:8px;border-radius:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cjv-trend{display:flex;justify-content:space-around;align-items:end;gap:2mm;height:50mm;border-bottom:1px solid #8ea9bb;padding:0 2mm}
+  .cjv-trend-column{min-width:0;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%;font-size:7pt}
+  .cjv-trend-total{font-weight:800;color:#264b66;margin-bottom:1mm}
+  .cjv-trend-track{height:37mm;width:min(100%,21mm);display:flex;flex-direction:column-reverse;justify-content:start}
+  .cjv-trend-track span{display:block;width:100%;flex:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cjv-trend-label{text-align:center;font-size:7pt;margin:1mm 0 0;line-height:1.1}
+  .cjv-chart-note{font-size:7.5pt;color:#66798a;margin:2mm 0!important}
+  .cjv-details{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin:3mm 0;align-items:start}
+  .cjv-chart-small,.cjv-context{break-inside:avoid}
+  .cjv-bars{display:grid;gap:2mm;margin-top:3mm}
+  .cjv-bar-row{display:grid;grid-template-columns:28mm minmax(0,1fr) 7mm;gap:2mm;align-items:center;font-size:8pt}
+  .cjv-bar-row span{min-width:0;overflow-wrap:anywhere}
+  .cjv-bar-rail{height:5mm;background:#edf2f6!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cjv-bar-rail>div{height:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cjv-bar-row strong{text-align:right}
+  .cjv-context-row{display:grid;gap:1mm;border-left:3px solid #c9d7e2;padding:2mm 3mm;margin:2mm 0;font-size:9pt;break-inside:avoid}
+  .cjv-context-row strong{font-size:9pt}
+  .cjv-context-row small{font-size:7.5pt;color:#607587}
+  .cjv-context-row.cjv-alert{border-left-color:#bb4c52}
+  .cjv-context-row.cjv-warning{border-left-color:#d39136}
+  .cjv-latest{margin-top:4mm}
+  .cjv-latest-rows{border-top:1px solid #cddbe5}
+  .cjv-latest-row{display:grid;grid-template-columns:27mm 3mm 1fr 30mm;gap:2.5mm;align-items:center;padding:2mm 1mm;font-size:8pt;border-bottom:1px solid #e2e8ed;break-inside:avoid}
+  .cjv-latest-row time{white-space:nowrap}
+  .cjv-latest-row>span:last-child{text-align:right;color:#687d8d}
+  .cjv-dot{display:inline-block;width:6px;height:6px;border-radius:50%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cjv-footer{font-size:7.3pt!important;line-height:1.4;border-top:1px solid #bed0dc;margin-top:5mm;padding-top:2mm;color:#586f81}
+  .cjv-empty{padding:8mm 0;font-size:10pt}
+}
+
+
+/* Consistent colours between graph and detailed register, while retaining labels. */
+@media print{
+  .journey-print-category[id="journey-print-rebook"] h3{color:#7149a8!important;border-bottom-color:#9f82c7}
+  .journey-print-category[id="journey-print-no-show"] h3{color:#a96319!important;border-bottom-color:#d9a15e}
+  .journey-print-category[id="journey-print-safety"] h3{color:#ae3b42!important;border-bottom-color:#d28b8e}
+  .journey-print-category[id="journey-print-rebook"] thead th{background:#eee8f8!important}
+  .journey-print-category[id="journey-print-no-show"] thead th{background:#fff1df!important}
+  .journey-print-category[id="journey-print-safety"] thead th{background:#fbe8e8!important}
+}
+
+
+/* Executive summary: safety and feedback share the main heading but sit outside the grid. */
+@media print {
+  .journey-print-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0 5px;break-inside:avoid}
+  .journey-print-highlight{display:flex;flex-direction:column;gap:4px;min-width:0;padding:8px 11px;border:1px solid #cddbe4;border-left:3px solid #7194aa;border-radius:4px;background:#f8fafc!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .journey-highlight-heading,.journey-highlight-heading:visited{font-size:10pt!important;line-height:1.2;font-weight:800;color:#244862!important;text-transform:uppercase;letter-spacing:.35px;text-decoration:none!important}
+  .journey-highlight-heading span{font-size:9pt;color:#537d9a}
+  .journey-print-highlight strong{font-size:10pt!important;color:#31495e!important;font-weight:700;line-height:1.25}
+  .journey-print-highlight-safety{border-color:#d59292;border-left-color:#ba444b;background:#ffe9e9!important}
+  .journey-print-highlight-safety .journey-highlight-heading,.journey-print-highlight-safety strong{color:#8f252e!important}
+  .journey-print-highlight-feedback-low{border-color:#e8bb73;border-left-color:#d39136;background:#fff0d7!important}
+  .journey-print-highlight-feedback-low .journey-highlight-heading,.journey-print-highlight-feedback-low strong{color:#895200!important}
+}
+
+
+/* Final board-report executive summary: plain labels, no badges, coloured safety title only. */
+@media print {
+  .journey-print-highlights{
+    display:block!important;
+    margin:7px 0 4px!important;
+    padding:0!important;
+    break-inside:avoid;
+  }
+  .journey-print-highlight{
+    display:block!important;
+    margin:0!important;
+    padding:4px 0!important;
+    border:0!important;
+    border-bottom:1px solid #d9e3e9!important;
+    border-radius:0!important;
+    box-shadow:none!important;
+    background:transparent!important;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  .journey-print-highlight:last-child{border-bottom:0!important}
+  .journey-highlight-line{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .journey-highlight-heading,
+  .journey-highlight-heading:visited{
+    display:inline-block;
+    flex:0 0 28%;
+    font-size:8pt!important;
+    font-weight:750!important;
+    line-height:1.2!important;
+    text-transform:none!important;
+    letter-spacing:0!important;
+    color:#233f53!important;
+    text-decoration:underline!important;
+    text-decoration-color:#91a9ba!important;
+  }
+  .journey-highlight-heading:not(a){text-decoration:none!important}
+  .journey-highlight-value{font-size:8pt!important;font-weight:650!important;color:#24384a!important}
+  .journey-highlight-heading.journey-highlight-green,
+  .journey-highlight-heading.journey-highlight-green:visited{color:#23744f!important}
+  .journey-highlight-heading.journey-highlight-orange,
+  .journey-highlight-heading.journey-highlight-orange:visited{color:#ad6715!important}
+  .journey-highlight-heading.journey-highlight-red,
+  .journey-highlight-heading.journey-highlight-red:visited{color:#ad3038!important}
+  .journey-print-summary th,.journey-print-summary td{background:transparent!important}
+  .journey-print-summary tr:nth-child(even) td,.journey-print-summary tr:nth-child(even) th{background:transparent!important}
+  .journey-print-summary-scope{color:#71808b!important}
+  /* The older highlight backgrounds must not apply to the new plain-text lines. */
+  .journey-print-highlight-safety,.journey-print-highlight-feedback-low{background:transparent!important;border-color:#d9e3e9!important}
+  .journey-print-highlight-safety .journey-highlight-heading,
+  .journey-print-highlight-feedback-low .journey-highlight-heading{color:inherit!important}
+}
+/* Cleaner visual report executive summary — typographic numbers rather than cards. */
+@media print {
+  .cjv-summary{margin:0 0 4mm!important}
+  .cjv-quick-stats{display:flex;align-items:baseline;gap:9mm;flex-wrap:wrap;border-bottom:1px solid #cfdae4;padding:2mm 0 3mm}
+  .cjv-quick-stats>div{display:flex;gap:3mm;align-items:baseline;min-width:0}
+  .cjv-quick-stats span{font-size:9pt!important;color:#4a667c;font-weight:700}
+  .cjv-quick-stats strong{font-size:15pt!important;line-height:1!important;color:#174766}
+  .cjv-details{grid-template-columns:1fr 1fr!important;align-items:start}
+  .cjv-bar-row{grid-template-columns:25mm minmax(0,1fr) 11mm!important;gap:2mm}
+  .cjv-bar-row small{grid-column:1/-1;font-size:7pt;color:#5e7180;margin-top:-2mm}
+  .cjv-context-row{border-left:0!important;border-top:1px solid #cdd9e2!important;background:transparent!important;padding:2mm 0!important}
+  .cjv-context-row>strong{font-size:9pt!important;color:#173e5a}
+  .cjv-context-row>span{font-size:8.5pt}
+  .cjv-context-row small{line-height:1.3}
+}
+
+
+/* Printed Client Journey: normal-case labels and one safety-status-coloured heading. */
+@media print{
+  .journey-print-summary tbody th,
+  .journey-print-summary tbody th a,
+  .journey-print-summary tbody td{
+    text-transform:none!important;
+    letter-spacing:normal!important;
+  }
+  .journey-print-summary tbody th,
+  .journey-print-summary tbody td{
+    background:#fff!important;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  .journey-print-summary tr:nth-child(even) th,
+  .journey-print-summary tr:nth-child(even) td{background:#fff!important}
+  .journey-print-only .journey-print-status-title{
+    font-size:11.5pt!important;
+    font-weight:800!important;
+    line-height:1.25!important;
+    margin:8px 0 3px!important;
+    letter-spacing:normal!important;
+    text-transform:none!important;
+  }
+  .journey-print-only .journey-print-status-title.journey-highlight-green{color:#23744f!important}
+  .journey-print-only .journey-print-status-title.journey-highlight-orange{color:#ad6715!important}
+  .journey-print-only .journey-print-status-title.journey-highlight-red{color:#ad3038!important}
+  .journey-print-highlight .journey-highlight-heading,
+  .journey-print-highlight .journey-highlight-heading:visited,
+  .journey-print-highlight .journey-highlight-value{
+    color:#24384a!important;
+    text-transform:none!important;
+  }
+}
+
+
+/* Print register colour system: restrained headers, neutral rows and numbers. */
+@media print {
+  /* Executive summary: colour the category label only, never its numeric cell. */
+  .journey-print-only .journey-print-summary tbody th.journey-summary-appointments,
+  .journey-print-only .journey-print-summary tbody th.journey-summary-appointments a {color:#287a53!important}
+  .journey-print-only .journey-print-summary tbody th.journey-summary-no-show,
+  .journey-print-only .journey-print-summary tbody th.journey-summary-no-show a {color:#aa651d!important}
+  .journey-print-only .journey-print-summary tbody th.journey-summary-rebook,
+  .journey-print-only .journey-print-summary tbody th.journey-summary-rebook a {color:#744ca7!important}
+  .journey-print-only .journey-print-summary tbody th.journey-summary-welfare,
+  .journey-print-only .journey-print-summary tbody th.journey-summary-welfare a {color:#277982!important}
+  .journey-print-only .journey-print-summary tbody td {color:#24384a!important;font-weight:700!important}
+  .journey-print-only .journey-print-summary tbody th {font-size:8pt!important;font-weight:750!important}
+  /* Category heading and the matching table column headings. */
+  .journey-print-only .journey-print-category[id="journey-print-appointments"] h3 {
+    color:#287a53!important;border-bottom-color:#91bfa7!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-appointments"] thead th {
+    background:#e8f5ec!important;color:#235b40!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-no-show"] h3 {
+    color:#aa651d!important;border-bottom-color:#ddb17c!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-no-show"] thead th {
+    background:#fff1e1!important;color:#88521b!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-rebook"] h3 {
+    color:#744ca7!important;border-bottom-color:#b9a4d9!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-rebook"] thead th {
+    background:#f1eafb!important;color:#613e91!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-welfare"] h3 {
+    color:#277982!important;border-bottom-color:#92c5c8!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-welfare"] thead th {
+    background:#eaf5f5!important;color:#265f67!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-communication"] h3 {
+    color:#235679!important;border-bottom-color:#a2bbcd!important
+  }
+  .journey-print-only .journey-print-category[id="journey-print-communication"] thead th {
+    background:#edf3f8!important;color:#284f6c!important
+  }
+  .journey-print-only .journey-print-category thead th {
+    font-size:8pt!important;font-weight:800!important;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact
+  }
+  .journey-print-only .journey-print-category tbody td {
+    color:#24384a!important;background:#fff!important
+  }
+  .journey-print-only .journey-print-category tbody tr:nth-child(even) td {
+    background:#f8fafb!important
+  }
+}
+
+
+/* Appointments & Attendance: the screen report stays interactive; print uses an independent A4 document. */
+.appointments-print{display:none}
+.appointments-print-controls{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;margin:12px 0 16px}
+.appointments-print-controls>button{border:1px solid #b7cede;border-radius:8px;padding:9px 13px;background:#164a6a;color:#fff;font-weight:700;cursor:pointer}
+@media print {
+  @page{size:A4 portrait;margin:11mm 11mm 13mm}
+  .reporting-page:has(.appointments-print) .page-header,
+  .reporting-page:has(.appointments-print) .report-selector,
+  .reporting-page:has(.appointments-print) .report-content>.report-period-note,
+  .reporting-page:has(.appointments-print) .report-content>.report-filters,
+  .reporting-page:has(.appointments-print) .report-content>.journey-category-tabs,
+  .reporting-page:has(.appointments-print) .report-content>.report-summary-grid,
+  .reporting-page:has(.appointments-print) .report-content>.report-panel,
+  .reporting-page:has(.appointments-print) .report-content>.panel,
+  .reporting-page:has(.appointments-print) .report-content>.appointments-print-controls,
+  .reporting-page:has(.appointments-print) .reporting-disclaimer {display:none!important}
+  .reporting-page:has(.appointments-print) .report-content{display:block!important;padding:0!important;margin:0!important}
+  .reporting-page:has(.appointments-print){margin:0!important;padding:0!important;width:100%!important}
+  .appointments-print{display:block!important;font-family:Arial,Helvetica,sans-serif!important;color:#253b4e!important;font-size:8.5pt!important;line-height:1.32!important}
+  .appointments-print h1{font-size:21pt!important;line-height:1.14!important;color:#153e5b!important;margin:3mm 0!important}
+  .appointments-print h2{font-size:13pt!important;font-weight:800!important;color:#17435e!important;margin:5mm 0 2mm!important;line-height:1.25!important}
+  .appointments-print h3{font-size:11pt!important;font-weight:800!important;color:#17435e!important;margin:4mm 0 1.5mm!important;break-after:avoid}
+  .appointments-print p{font-size:8pt!important;margin:1mm 0 2mm!important;color:#5b6e7d;line-height:1.45}
+  .appointments-print-header{border-bottom:2px solid #174765;padding-bottom:3mm;margin-bottom:3mm}
+  .appointments-print-header>p:first-child{font-size:8pt!important;font-weight:800;letter-spacing:.6px;color:#3b6a85}
+  .appointments-print-meta{display:flex;flex-wrap:wrap;gap:2mm 9mm;font-size:8.5pt}
+  .appointments-print-meta strong{color:#26475d}
+  .appointments-print-scope{font-weight:700;color:#435c70!important}
+  .appointments-print-explain{max-width:165mm}
+  .appointments-print table{width:100%!important;border-collapse:collapse!important;table-layout:fixed!important;font-size:7.5pt!important;margin:1mm 0 3mm!important}
+  .appointments-print th,.appointments-print td{border:1px solid #becbd4!important;padding:3px 4px!important;text-align:left!important;vertical-align:top!important;overflow-wrap:anywhere!important;line-height:1.25!important}
+  .appointments-print thead{display:table-header-group}
+  .appointments-print thead th{font-weight:800!important;background:#eaf0f4!important;color:#20465e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .appointments-print tbody tr{break-inside:avoid;page-break-inside:avoid}
+  .appointments-print tbody tr:nth-child(even) td{background:#f8fafc!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .appointments-print-summary-table th{width:29%;font-weight:750!important}
+  .appointments-print-summary-table td{width:21%;font-weight:750!important;color:#22384a!important}
+  .appointments-print-summary-table th.attended{color:#287a53!important}
+  .appointments-print-summary-table th.no-show{color:#b36c21!important}
+  .appointments-print-note{font-size:7.7pt!important}
+  .appointments-print-group{break-inside:auto;margin:0 0 3mm!important}
+  .appointments-print-group h3 span{font-weight:500;color:#677989}
+  .appointments-print-group-attended h3{color:#287a53!important;border-bottom:1px solid #91bfa7}
+  .appointments-print-group-attended thead th{background:#e8f5ec!important;color:#235b40!important}
+  .appointments-print-group-no-show h3{color:#b36c21!important;border-bottom:1px solid #ddb17c}
+  .appointments-print-group-no-show thead th{background:#fff1e1!important;color:#88521b!important}
+  .appointments-print-group-pending h3,.appointments-print-group-confirmed h3{color:#2e668b!important}
+  .appointments-print-group-pending thead th,.appointments-print-group-confirmed thead th{background:#ecf3f9!important}
+  .appointments-print-group .ap-date{width:12%}
+  .appointments-print-group .ap-time{width:9%}
+  .appointments-print-group .ap-client{width:18%}
+  .appointments-print-group .ap-session{width:12%}
+  .appointments-print-group .ap-source{width:16%}
+  .appointments-print-group .ap-staff{width:20%}
+  .appointments-print-group .ap-status{width:13%}
+  .appointments-print-metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2mm;border-bottom:1px solid #d8e2e9;padding:2mm 0 3mm}
+  .appointments-print-metric{display:grid;gap:1mm;align-content:start}
+  .appointments-print-metric span{font-size:7.6pt;font-weight:750;color:#597287}
+  .appointments-print-metric strong{font-size:17pt;color:#19445f}
+  .appointments-print-metric.attended span{color:#287a53}
+  .appointments-print-metric.no-show span{color:#b36c21}
+  .appointments-print-chart{margin-top:4mm;break-inside:avoid}
+  .appointments-print-legend{display:flex;gap:5mm;margin:2mm 0;align-items:center;font-size:8pt}
+  .appointments-print-legend span{display:flex;gap:1.5mm;align-items:center}
+  .appointments-print-legend i{display:inline-block;width:8px;height:8px;border-radius:1px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .appointments-print-trend{display:flex;align-items:flex-end;justify-content:space-around;gap:2mm;height:48mm;border-bottom:1px solid #a2b7c6;margin-bottom:4mm}
+  .appointments-print-trend-item{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:1mm}
+  .appointments-print-trend-item strong{font-size:7.5pt}
+  .appointments-print-trend-item small{text-align:center;font-size:7pt;line-height:1.1}
+  .appointments-print-trend-stack{height:35mm;max-width:16mm;width:85%;display:flex;flex-direction:column-reverse;justify-content:start}
+  .appointments-print-trend-stack span{display:block;width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .appointments-print-two-columns{display:grid;grid-template-columns:1fr 1fr;gap:6mm;break-inside:avoid}
+  .appointments-print-bar-row{display:grid;grid-template-columns:28mm minmax(0,1fr) 9mm;align-items:center;gap:2mm;margin:2mm 0;font-size:7.7pt}
+  .appointments-print-bar-row strong{text-align:right}
+  .appointments-print-rail{height:5mm;background:#edf1f4!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .appointments-print-rail>div{height:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .appointments-print-mini-register{margin-top:5mm}
+  .appointments-print-mini-register th{background:#edf2f6!important}
+  .appointments-print footer{margin-top:5mm;padding-top:2mm;border-top:1px solid #cad7e1;color:#637a8b;font-size:7.3pt!important}
+}
+
+
+/* Print only the selected Appointments report, never the adjacent on-screen panels. */
+@media print{
+  /* Only the direct Appointments report may hide its screen siblings.
+     Self-Booking nests its printable appointment report under .self-report,
+     so matching every descendant would hide that entire printable parent. */
+  .reporting-page .report-content:has(> .appointments-print) > :not(.appointments-print){display:none!important}
+  .reporting-page:has(.appointments-print) .appointments-print{display:block!important}
+}
+
+
+/* Selectable appointments PDF sections — screen only. */
+.appointments-print-options{border:1px solid #d2e0e9;border-radius:10px;padding:12px 14px;margin:0 0 14px;display:flex;flex-wrap:wrap;align-items:center;gap:7px 16px}
+.appointments-print-options legend{padding:0 6px;font-weight:750;color:#254962}
+.appointments-print-options label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:13px}
+.appointments-print-options input{width:15px;height:15px;accent-color:#225a81}
+.appointments-print-options p{flex-basis:100%;color:#687b8b;font-size:12px;margin:4px 0 0}
+@media print {
+  .reporting-page:has(.appointments-print) .report-content>.appointments-print-options{display:none!important}
+  .appointments-print-summary a{color:inherit!important;text-decoration:underline!important;text-decoration-thickness:.5px!important;text-underline-offset:2px}
+  .appointments-print-summary-table th a{font-weight:700}
+  .appointments-print-summary-table th{width:75%!important}
+  .appointments-print-summary-table td{width:25%!important}
+  .appointments-print-extra{margin-top:3mm}
+  .appointments-print-extra h3{font-size:10pt!important;margin:3mm 0 1mm!important}
+  .appointments-print-summary .appointments-print-summary-table{max-width:140mm}
+  .appointments-print-register-table{font-size:7.2pt!important}
+  .appointments-print-register-table th{font-size:7pt!important}
+  .appointments-print-register-table td{hyphens:auto}
+  .appointments-print-optional>section{margin-top:4mm;break-inside:avoid-page}
+  .appointments-print-optional>section h2{border-top:1px solid #cbdce5;padding-top:2mm}
+  .appointments-print-pictograph{margin-top:6mm;break-inside:avoid-page}
+  .appointments-print-picto-row{display:grid;grid-template-columns:34mm 1fr;gap:3mm;align-items:start;margin:3mm 0}
+  .appointments-print-picto-title{display:flex;justify-content:space-between;gap:2mm;font-size:9pt}
+  .appointments-print-picto-title strong{color:#25465b}
+  .appointments-print-picto-title span{font-weight:750}
+  .appointments-print-picto-icons,.appointments-print-picto-proportion{display:flex;flex-wrap:wrap;gap:1.5mm}
+  .appointments-print-picto-icons i,.appointments-print-picto-proportion i{width:5.2mm;height:5.2mm;box-sizing:border-box;display:block;border:1px solid #bdcbd5;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .appointments-print-picto-icons i.filled{border-color:transparent}
+  .appointments-print-picto-proportion{margin:4mm 0}
+  .appointments-print-picto-proportion i{border-color:transparent}
+  .appointments-print-metric{color:#19445f!important;text-decoration:none!important}
+  .appointments-print-metric span{color:#597287!important}
+  .appointments-print-metric.attended span{color:#287a53!important}
+  .appointments-print-metric.no-show span{color:#b36c21!important}
+}
+
+
+/* Client Journey PDF category selector: screen-only, independently scoped to printing. */
+.journey-print-options{display:flex;flex-wrap:wrap;align-items:center;gap:7px 16px;margin:4px 16px 14px;border:1px solid #d4e1ea;border-radius:9px;padding:12px 14px}
+.journey-print-options legend{padding:0 7px;color:#254962;font-weight:750}
+.journey-print-options label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:13px}
+.journey-print-options input{width:15px;height:15px;accent-color:#225a81}
+.journey-print-options p{flex-basis:100%;color:#697e8d;font-size:12px;margin:4px 0 0}
+@media print{.journey-print-options{display:none!important}}
+
+
+/* Hide/show PDF section choices without clearing selected checkboxes. */
+.pdf-section-toggle{margin:8px 0 14px;border:1px solid #d4e1ea;border-radius:9px;background:#f8fbfd}
+.pdf-section-toggle>summary{cursor:pointer;list-style-position:inside;padding:10px 14px;font-weight:750;font-size:13px;color:#254962}
+.pdf-section-toggle>summary:hover{background:#eef5fa}
+.pdf-section-toggle[open]>summary{border-bottom:1px solid #d4e1ea}
+.pdf-section-toggle .appointments-print-options,.pdf-section-toggle .journey-print-options{margin:0;border:0;border-radius:0;background:transparent}
+@media print{.pdf-section-toggle{display:none!important}}
+
+
+/* Appointments A4 executive-summary: paired measures (label/value × 2 per row), matching Client Journey. */
+@media print{
+  .appointments-print .appointments-print-summary{margin:3mm 0 4mm!important}
+  .appointments-print .appointments-print-summary>h2{font-size:16pt!important;color:#183e5a!important;letter-spacing:-.15px;border-bottom:1.5px solid #b8cfdf;padding-bottom:2mm}
+  .appointments-print .appointments-print-summary>p{font-size:8.4pt!important}
+  .appointments-print .appointments-print-summary .appointments-print-summary-table{max-width:none!important;width:100%!important;table-layout:fixed!important;margin:2mm 0 3mm!important}
+  .appointments-print .appointments-print-summary .appointments-print-summary-table th{width:30%!important;font-size:9pt!important;font-weight:700!important;padding:5px 7px!important;background:#f4f8fa!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .appointments-print .appointments-print-summary .appointments-print-summary-table td{width:20%!important;font-size:12pt!important;font-weight:800!important;line-height:1.25!important;padding:5px 7px!important;color:#223c50!important}
+  .appointments-print .appointments-print-summary .appointments-print-summary-table th.attended{color:#287a53!important}
+  .appointments-print .appointments-print-summary .appointments-print-summary-table th.no-show{color:#b36c21!important}
+  .appointments-print .appointments-print-summary .appointments-print-summary-table .appointments-summary-empty{background:#fff!important;border:none!important}
+  .appointments-print .appointments-print-extra{margin-top:4mm!important}
+  .appointments-print .appointments-print-extra h3{font-size:12pt!important;font-weight:800!important;border-bottom:1px solid #d1dfe7;padding-bottom:1mm}
+  .appointments-print .appointments-print-extras-table td{font-size:10pt!important}
+  .appointments-print .appointments-print-summary a{color:inherit!important;text-decoration:underline!important;text-decoration-thickness:.5px!important;text-underline-offset:2px}
+  .appointments-print .appointments-print-summary-table td a{font-weight:700!important}
+  .appointments-print .appointments-print-summary .appointments-print-note{font-size:8pt!important;line-height:1.4!important}
+}
+
+
+/* Appointments: executive summary always occupies its own first A4 print page. */
+@media print {
+  .appointments-print-first-page{
+    box-sizing:border-box!important;
+    min-height:0!important;
+    max-height:none!important;
+    display:flex!important;
+    flex-direction:column!important;
+    break-after:page!important;
+    page-break-after:always!important;
+    overflow:hidden!important;
+  }
+  .appointments-print-first-page .appointments-print-header{
+    margin-bottom:4mm!important;
+    padding-bottom:4mm!important;
+  }
+  .appointments-print-first-page .appointments-print-explain{
+    max-width:none!important;
+    font-size:9.2pt!important;
+    line-height:1.55!important;
+    margin-top:3mm!important;
+    color:#435a69!important;
+  }
+  .appointments-print-first-page .appointments-print-summary{
+    margin:5mm 0!important;
+  }
+  .appointments-print-first-page .appointments-print-summary>h2{
+    font-size:17pt!important;
+  }
+  .appointments-print-first-page .appointments-print-summary .appointments-print-headline-table{
+    margin:4mm 0 5mm!important;
+  }
+  .appointments-print-first-page .appointments-print-summary .appointments-print-headline-table th,
+  .appointments-print-first-page .appointments-print-summary .appointments-print-headline-table td{
+    padding:8px 9px!important;
+  }
+  .appointments-print-first-page .appointments-print-summary .appointments-print-headline-table td{
+    font-size:15pt!important;
+  }
+  .appointments-print-first-page .appointments-print-summary .appointments-print-extras-table th,
+  .appointments-print-first-page .appointments-print-summary .appointments-print-extras-table td{
+    padding:6px 7px!important;
+  }
+  .appointments-print-first-page .appointments-print-summary .appointments-print-extra h3{
+    font-size:13pt!important;
+    margin-top:5mm!important;
+  }
+  .appointments-print-page-note{
+    margin-top:auto!important;
+    padding-top:3mm!important;
+    border-top:1px solid #c4d6e2!important;
+    font-size:8pt!important;
+    color:#576f7e!important;
+  }
+  .appointments-print-register,
+  .appointments-print-chart,
+  .appointments-print-pictograph{
+    break-before:auto;
+  }
+}
+
+/* Prevent an empty second sheet in Appointments & Attendance PDFs.
+   The executive summary ends with exactly one explicit page break; a large
+   fixed-height first page can otherwise overflow A4 printable content height. */
+@media print {
+  .appointments-print .appointments-print-first-page{
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    break-after:page!important;
+    page-break-after:always!important;
+    overflow:visible!important;
+  }
+  .appointments-print .appointments-print-register,
+  .appointments-print .appointments-print-chart,
+  .appointments-print .appointments-print-pictograph{
+    break-before:auto!important;
+    page-break-before:auto!important;
+  }
+  .appointments-print-first-page > .appointments-print-page-note{
+    margin-top:7mm!important;
+  }
+}
+
+
+/* Keep the actual printable document visible for each report family.
+   Print preview relies on these elements rather than stored static PDF files. */
+@media print {
+  /* Client Journey: show only the selected detailed or visual document. */
+  .reporting-page .report-content > .journey-print-only:not(.journey-print-inactive),
+  .reporting-page .report-content > .journey-visual-print-only:not(.journey-print-inactive) {
+    display:block!important;
+    visibility:visible!important;
+    width:100%!important;
+  }
+
+  /* Appointments & Attendance: its PDF is a direct report-content child. */
+  .reporting-page .report-content > .appointments-print {
+    display:block!important;
+    visibility:visible!important;
+  }
+
+  /* Self-Booking Engagement: its PDF is nested inside the self-report wrapper. */
+  .reporting-page .report-content > .self-report:has(.self-report-appointments-print) {
+    display:block!important;
+    visibility:visible!important;
+  }
+  .reporting-page .report-content > .self-report .self-report-appointments-print,
+  .reporting-page .report-content > .self-report .self-report-appointments-print > .appointments-print {
+    display:block!important;
+    visibility:visible!important;
+  }
+}
+
+/* Self-Booking Client Engagement reuses the *exact* Appointments & Attendance
+   printable component, including first-page summary and three A4 formats. */
+@media print {
+  .reporting-page:has(.self-report-appointments-print) .report-content > .self-report {
+    display:block!important;
+    margin:0!important;
+    padding:0!important;
+    border:none!important;
+    background:transparent!important;
+    break-inside:auto!important;
+    page-break-inside:auto!important;
+  }
+  .reporting-page:has(.self-report-appointments-print) .report-content > .self-report > :not(.self-report-appointments-print) {
+    display:none!important;
+  }
+  .reporting-page:has(.self-report-appointments-print) .self-report-appointments-print,
+  .reporting-page:has(.self-report-appointments-print) .self-report-appointments-print > .appointments-print {
+    display:block!important;
+    break-inside:auto!important;
+    page-break-inside:auto!important;
+    margin:0!important;
+    padding:0!important;
+  }
+}
+
+
+/* Comparison overrides the standard appointment-print visibility rules:
+   both reports use the same A4 component inside a comparison wrapper. */
+@media print {
+  .reporting-page:has(.booking-comparison-print) .report-content > .booking-comparison,
+  .reporting-page:has(.booking-comparison-print) .report-content > .self-report {
+    display:block!important;
+    margin:0!important;
+    padding:0!important;
+    break-inside:auto!important;
+  }
+  .reporting-page:has(.booking-comparison-print) .self-report > .booking-comparison {
+    display:block!important;
+  }
+  .reporting-page:has(.booking-comparison-print) .booking-comparison-print.appointments-print {
+    display:block!important;
+  }
+  .reporting-page:has(.booking-comparison-print) .booking-comparison-screen,
+  .reporting-page:has(.booking-comparison-print) .booking-comparison-choice {
+    display:none!important;
+  }
+}
+
+
+/* Compact, consistent report selection across Appointments & Self-Booking. */
+.report-view-compact{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 18px;padding:3px 0}
+.report-view-compact>button,.report-view-compact .report-view-more{min-height:40px;border:1px solid #bbd0de;border-radius:9px;background:#f7fbfd;color:#275471;font-weight:750;font-size:13px}
+.report-view-compact>button{padding:9px 17px;cursor:pointer}
+.report-view-compact>button.active,.report-view-compact .report-view-more.active{background:#205d82;color:#fff;border-color:#205d82;box-shadow:inset 0 2px 4px #0d335c30}
+.report-view-compact>button:hover:not(.active){background:#e6f2f9}
+.report-view-compact .report-view-more{display:inline-flex;align-items:center;position:relative;min-width:120px;overflow:hidden}
+.report-view-compact .report-view-more>span{pointer-events:none;padding:9px 29px 9px 14px;white-space:nowrap}
+.report-view-compact .report-view-more select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.report-view-compact .report-view-more:focus-within{outline:2px solid #2b85bc;outline-offset:2px}
+@media print{.report-view-compact{display:none!important}}
+
+
+/* Client-searchable Communication and board-style Feedback evidence controls. */
+.report-client-lookup{display:flex;align-items:end;flex-wrap:wrap;gap:10px;padding:12px 14px;margin:12px 0;border:1px solid #d0e0ea;border-radius:10px;background:#f7fafc}
+.report-client-lookup>label{display:grid;gap:5px;flex:1 1 190px;min-width:150px;font-size:12px;font-weight:750;color:#315873}
+.report-client-lookup input,.report-client-lookup select{width:100%;box-sizing:border-box;min-height:38px;padding:8px 10px;border:1px solid #bfd4e2;border-radius:8px;background:white;color:#25445b;font:inherit;font-weight:500}
+.report-client-lookup button{padding:9px 12px;border:1px solid #c7d8e4;background:#fff;border-radius:8px;color:#245577;font-size:12px;font-weight:700;cursor:pointer}
+.feedback-evidence-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,.8fr);gap:11px 18px;padding:16px;margin:8px 0 14px;border-radius:12px;border:1px solid #cbdfe8;background:#f7fbfc}
+.feedback-evidence-panel h3{margin:0 0 5px;color:#174e6c;font-size:15px}
+.feedback-evidence-panel p{margin:0;color:#506c7e;font-size:12px;line-height:1.5}
+.feedback-evidence-upload{align-self:center;display:grid;gap:6px;color:#24516b;font-size:12px;font-weight:750}
+.feedback-evidence-upload input{font-size:12px;width:100%;min-width:0;border:1px dashed #93b1c5;background:#fff;padding:9px;border-radius:8px}
+.feedback-evidence-upload input:disabled{opacity:.55}
+.feedback-evidence-panel .feedback-evidence-note{grid-column:1/-1;color:#40617a}
+.feedback-document-list{grid-column:1/-1;display:grid;gap:6px}
+.feedback-document{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border:1px solid #d7e5ed;background:#fff;border-radius:8px;padding:8px 10px;font-size:12px;color:#32526a}
+.feedback-document span{flex:1 1 200px;overflow-wrap:anywhere}
+.feedback-document button{padding:6px 9px;border:1px solid #b9d0de;border-radius:7px;background:#eef6fa;color:#195775;cursor:pointer;font-size:11px;font-weight:700}
+.feedback-document button:hover{background:#dfeff7}
+@media(max-width:670px){.feedback-evidence-panel{grid-template-columns:1fr}}
+@media print{.report-client-lookup,.feedback-evidence-panel{display:none!important}}
+
+
+.feedback-evidence-panel .feedback-appendix-choice{grid-column:1/-1;display:flex;align-items:center;gap:9px;font-size:12px;color:#315d78;font-weight:750;cursor:pointer}
+.feedback-appendix-choice input{width:16px;height:16px;accent-color:#246d92}
+.feedback-individual-preview{padding:22px!important;border:1px solid #d7e4ec!important;background:#fff!important}
+.feedback-individual-heading{display:flex;justify-content:space-between;gap:20px;align-items:start;padding-bottom:13px;border-bottom:2px solid #c2d6e4}
+.feedback-individual-kicker{margin:0!important;font-weight:800;font-size:10px!important;letter-spacing:1.1px;color:#5682a1}
+.feedback-individual-heading h3{margin:4px 0!important;color:#194765;font-size:22px}
+.feedback-individual-heading p{margin:0;color:#688094;font-size:12px}
+.feedback-individual-rating{flex:0 0 auto;color:#926725;background:#faf4e7;border:1px solid #edd9aa;border-radius:9px;padding:9px 13px;font-size:18px}
+.feedback-individual-comments{display:grid;gap:9px;margin:14px 0}
+.feedback-individual-comments blockquote{margin:0;border-left:3px solid #4290af;padding:11px 15px;background:#f5f9fb;border-radius:0 9px 9px 0}
+.feedback-individual-comments blockquote span{color:#a16d27;font-size:12px;font-weight:800;letter-spacing:.2px}
+.feedback-individual-comments blockquote p{margin:8px 0 0;color:#2f4b60;font-size:13px;line-height:1.55}
+.feedback-individual-comments>p{font-size:12px;color:#647c8d}
+.feedback-individual-documents{border-top:1px solid #e1ebf1;padding-top:10px}
+.feedback-individual-documents h4{margin:0 0 5px;font-size:13px;color:#315d79}
+.feedback-individual-documents p{margin:0;font-size:12px;color:#546f81;overflow-wrap:anywhere}
+@media(max-width:540px){.feedback-individual-heading{flex-wrap:wrap}}
+@media print{.feedback-individual-preview{display:none!important}}
+
+
+/* Reporting home navigation: calm colour-coded cards with Settings-style tactile feedback. */
+.reporting-page .report-area-card {
+  background: #edf5fc;
+  border: 1px solid #cbdfea;
+  box-shadow: 0 2px 6px rgba(23, 61, 83, .045);
+  cursor: pointer;
+  transition: background-color .16s ease, border-color .16s ease,
+    box-shadow .16s ease, transform .12s ease;
+  transform: translateY(0) scale(1);
+  -webkit-tap-highlight-color: transparent;
+}
+.reporting-page .report-area-card:nth-child(9n + 1) { background: #eaf2fc; border-color: #c7d9f0; }
+.reporting-page .report-area-card:nth-child(9n + 2) { background: #eaf6f1; border-color: #c5e2d4; }
+.reporting-page .report-area-card:nth-child(9n + 3) { background: #f0effb; border-color: #d9d4ed; }
+.reporting-page .report-area-card:nth-child(9n + 4) { background: #eaf6fa; border-color: #c5e1e9; }
+.reporting-page .report-area-card:nth-child(9n + 5) { background: #fff4e8; border-color: #eed9bc; }
+.reporting-page .report-area-card:nth-child(9n + 6) { background: #ebf7f1; border-color: #c6e3d3; }
+.reporting-page .report-area-card:nth-child(9n + 7) { background: #fff0ef; border-color: #edd3cf; }
+.reporting-page .report-area-card:nth-child(9n + 8) { background: #f3f0fc; border-color: #ddd5f0; }
+.reporting-page .report-area-card:nth-child(9n + 9) { background: #fff4dc; border-color: #e8ce90; }
+.reporting-page .report-area-card:hover {
+  filter: brightness(.98);
+  border-color: #8eb5cf;
+  box-shadow: 0 5px 13px rgba(23, 61, 83, .12);
+  transform: translateY(-1px);
+}
+.reporting-page .report-area-card:active {
+  filter: brightness(.94);
+  border-color: #638eae;
+  box-shadow: inset 0 3px 7px rgba(19, 61, 87, .17);
+  transform: translateY(2px) scale(.992);
+  transition-duration: .06s;
+}
+.reporting-page .report-area-card:focus-visible {
+  outline: 2px solid #267ba9;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reporting-page .report-area-card { transition: none; }
+}
+@media print {
+  .reporting-page .report-area-card {
+    background: #fff !important;
+    border-color: #d5dbe3 !important;
+    box-shadow: none !important;
+    filter: none !important;
+    transform: none !important;
+  }
+}

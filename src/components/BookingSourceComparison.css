@@ -1,0 +1,128 @@
+
+/* Shared source comparison — blue self-booking, orange other/unrecorded. */
+.booking-comparison{margin:16px 0}
+.booking-comparison-screen{padding:17px;border:1px solid #cbdce8;border-radius:11px;background:#f8fbfd}
+.booking-comparison-screen h3{margin:0 0 8px;color:#1c4967}
+.booking-comparison-screen p{font-size:12px;color:#526d81}
+.booking-comparison-screen-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:13px 0}
+.booking-comparison-screen-metrics>div{display:flex;flex-direction:column;gap:6px;padding:17px;background:white;border:1px solid #c5dae8;border-left:6px solid #176e9b;border-radius:8px;color:#174768}
+.booking-comparison-screen-metrics>div+div{border-left-color:#b66b39;color:#874b28}
+.booking-comparison-screen-metrics b{font-size:24px}
+.booking-comparison-screen-metrics small{font-size:12px}
+.booking-comparison-print{display:none}
+.booking-comparison-headline{table-layout:fixed!important}
+.booking-comparison-headline th:first-child{width:34%!important}
+.booking-comparison-headline th:nth-child(2),.booking-comparison-headline td:nth-child(2){background:#eaf4fa!important;color:#11557b!important;width:33%!important}
+.booking-comparison-headline th:nth-child(3),.booking-comparison-headline td:nth-child(3){background:#fcf1e9!important;color:#874b28!important;width:33%!important}
+.booking-comparison-headline td{font-weight:800;font-size:15pt;text-align:center}
+.booking-comparison-side-by-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:11mm;align-items:start}
+.booking-comparison-register{min-width:0}
+.booking-comparison-register h3{border-bottom:2px solid #176e9b;font-size:12pt}
+.booking-comparison-register:nth-child(2) h3{border-color:#b66b39;color:#874b28}
+.booking-comparison-compact-table{width:100%;table-layout:fixed}
+.booking-comparison-compact-table td,.booking-comparison-compact-table th{overflow-wrap:anywhere}
+.booking-comparison-compact-table th:nth-child(1){width:29%}.booking-comparison-compact-table th:nth-child(2){width:33%}.booking-comparison-compact-table th:nth-child(3){width:38%}
+.booking-comparison-picto-group{border-left:4px solid #176e9b;padding:0 0 0 10px;margin:9px 0 18px}
+.booking-comparison-picto-group+.booking-comparison-picto-group{border-color:#b66b39}
+.booking-comparison-picto-group .appointments-print-picto-icons{max-width:100%}
+.booking-comparison-visual-row{margin:10px 0 16px}
+.booking-comparison-visual-row .appointments-print-bar-row{margin:7px 0}
+.booking-comparison-choice{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #abc9db;border-radius:8px;background:#edf6fc;color:#1d526e;font-size:13px;font-weight:750;cursor:pointer}
+.booking-comparison-choice:has(input:checked){background:#d9edf8;border-color:#4284a4}
+.booking-comparison-choice input{accent-color:#1b719b;width:16px;height:16px}
+@media(max-width:600px){.booking-comparison-screen-metrics{grid-template-columns:1fr}}
+@media print{
+  .booking-comparison-screen{display:none!important}
+  .booking-comparison-print{display:block!important}
+  .booking-comparison-side-by-side{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .booking-comparison-compact-table{font-size:7pt!important}
+  .booking-comparison-register{break-inside:auto}
+  .booking-comparison-register tr{break-inside:avoid}
+  .reporting-page:has(.booking-comparison-print) .page-header,
+  .reporting-page:has(.booking-comparison-print) .report-selector,
+  .reporting-page:has(.booking-comparison-print) .reporting-disclaimer{display:none!important}
+  .reporting-page:has(.booking-comparison-print) .report-content{display:block!important;padding:0!important;margin:0!important}
+  .reporting-page:has(.booking-comparison-print) .report-content> :not(.booking-comparison){display:none!important}
+  .reporting-page:has(.booking-comparison-print) .self-report> :not(.booking-comparison){display:none!important}
+  .reporting-page:has(.booking-comparison-print) .self-report{display:block!important;break-inside:auto!important;margin:0!important;padding:0!important}
+  .reporting-page:has(.booking-comparison-print) .booking-comparison{display:block!important;margin:0!important}
+}
+
+
+/* Paired comparisons stay adjacent in every print mode. */
+.booking-comparison-visual-pair,.booking-comparison-picto-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.booking-comparison-visual-pair .appointments-print-bar-row{display:grid;grid-template-columns:1fr 48px;gap:6px;align-items:center;min-width:0}
+.booking-comparison-visual-pair .appointments-print-bar-row>span{grid-column:1/-1;font-size:11px;overflow-wrap:anywhere}
+.booking-comparison-visual-pair .appointments-print-rail{grid-column:1}
+.booking-comparison-visual-pair .appointments-print-bar-row>strong{grid-column:2;white-space:nowrap}
+.booking-comparison-picto-pair .booking-comparison-picto-group{min-width:0;overflow-wrap:anywhere}
+.booking-comparison-picto-pair .booking-comparison-picto-group .appointments-print-picto-row{display:block}
+.booking-comparison-picto-pair .booking-comparison-picto-group .appointments-print-picto-icons{margin-top:6px}
+@media print{.booking-comparison-visual-pair,.booking-comparison-picto-pair{gap:9mm;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
+
+/* Board PDF comparison uses the same restrained A4 executive-table treatment
+   as Self-Booking Slot Availability & Usage. */
+.booking-comparison-print .appointments-print-header {
+  background:#fff!important;
+  border-bottom:2px solid #174765!important;
+  padding-bottom:10px!important;
+  margin-bottom:12px!important;
+}
+.booking-comparison-print .appointments-print-header h1 {
+  color:#153e5b!important;
+  font-size:22pt!important;
+  line-height:1.18!important;
+}
+.booking-comparison-print .appointments-print-summary>h2 {
+  font-size:15pt!important;
+  color:#173e60!important;
+  border-bottom:1px solid #d9e4ee!important;
+  padding-bottom:7px!important;
+}
+.booking-comparison-print .booking-comparison-headline {
+  width:100%!important;
+  border-collapse:collapse!important;
+  table-layout:fixed!important;
+  margin:12px 0 16px!important;
+}
+.booking-comparison-print .booking-comparison-headline th,
+.booking-comparison-print .booking-comparison-headline td {
+  border:1px solid #becbd4!important;
+  padding:8px 9px!important;
+  vertical-align:middle!important;
+  overflow-wrap:anywhere!important;
+}
+.booking-comparison-print .booking-comparison-headline th {
+  background:#f4f8fa!important;
+  color:#234b64!important;
+  font-size:9pt!important;
+  font-weight:750!important;
+}
+.booking-comparison-print .booking-comparison-headline td {
+  background:#fff!important;
+  color:#183f5b!important;
+  font-size:12pt!important;
+  font-weight:800!important;
+  text-align:center!important;
+}
+.booking-comparison-print .booking-comparison-headline th:nth-child(2) {
+  background:#eaf4fa!important;
+  color:#11557b!important;
+}
+.booking-comparison-print .booking-comparison-headline th:nth-child(3) {
+  background:#fcf1e9!important;
+  color:#874b28!important;
+}
+.booking-comparison-print .appointments-print-register,
+.booking-comparison-print .appointments-print-chart,
+.booking-comparison-print .appointments-print-pictograph {
+  padding-top:5mm!important;
+}
+.booking-comparison-print .booking-comparison-compact-table th {
+  background:#eaf2f8!important;
+  color:#214c67!important;
+}
+.booking-comparison-print .booking-comparison-compact-table tr:nth-child(even) {
+  background:#f9fbfc!important;
+}

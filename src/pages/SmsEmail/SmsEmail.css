@@ -1,0 +1,261 @@
+/* SMS workspace refinements — builds on existing page colours and panels. */
+.sms-summary-interactive { position: relative; min-width: 0; cursor: grab; }
+.sms-summary-interactive:active { cursor: grabbing; }
+.sms-summary-open { display: flex; flex-direction: column; gap: 5px; text-align: left; width: 100%; height: 100%; min-height: 88px; padding: 15px 40px 15px 16px; border: 0; color: inherit; background: transparent; cursor: pointer; }
+.sms-summary-open strong { font-size: 25px; line-height: 1.15; }
+.sms-summary-open span { font-size: 12px; font-weight: 650; }
+.sms-summary-options { position: absolute; top: 6px; right: 7px; z-index: 5; }
+.sms-summary-menu-button { border: 0; background: transparent; color: inherit; font-size: 21px; min-width: 32px; min-height: 30px; }
+.sms-summary-menu { position: absolute; top: 100%; right: 0; width: 135px; display: grid; padding: 5px; background: var(--card-bg, #fff); border: 1px solid var(--border, #dbe3ec); border-radius: 9px; box-shadow: 0 8px 24px #132c4226; }
+.sms-summary-menu button { padding: 8px; border: 0; text-align: left; background: transparent; color: var(--text-primary, #233a50); font-size: 12px; }
+.sms-summary-menu button:hover { background: var(--secondary, #eef5f9); }
+.sms-workspace-toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; justify-content: space-between; margin: 15px 0; }
+.sms-workspace-heading { flex: 1 1 230px; display: grid; gap: 4px; }
+.sms-workspace-heading span { color: var(--text-secondary, #667789); font-size: 12px; }
+.sms-workspace-toolbar label { display: grid; gap: 4px; font-size: 12px; font-weight: 650; }
+.sms-workspace-toolbar select { min-width: 185px; min-height: 37px; }
+.sms-section-restore { margin: 12px 0; }
+.sms-panel-controls, .sms-view-toggle { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.sms-view-toggle { margin: 10px 0 16px; }
+.sms-conversation { display: grid; gap: 13px; max-height: 540px; overflow: auto; background: color-mix(in srgb, var(--secondary, #eef5f9) 55%, white); border: 1px solid var(--border, #dbe3ec); border-radius: 12px; padding: 16px; }
+.sms-message-bubble { width: min(82%, 620px); padding: 12px 14px; border: 1px solid #dce6ef; border-radius: 13px; background: #fff; color: #293a49; }
+.sms-message-bubble.is-sent { justify-self: end; background: color-mix(in srgb, var(--primary, #216892) 10%, white); border-color: color-mix(in srgb, var(--primary, #216892) 20%, white); }
+.sms-message-bubble.is-received { justify-self: start; }
+.sms-bubble-heading, .sms-bubble-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-size: 11px; }
+.sms-bubble-heading time, .sms-bubble-footer { color: #607080; }
+.sms-message-bubble p { margin: 9px 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
+.sms-empty-conversation { text-align: center; color: var(--text-secondary, #667789); }
+.sms-new-template { display: grid; gap: 10px; }
+.sms-new-template label { display: grid; gap: 4px; }
+.sms-new-template h4 { margin: 0; }
+.sms-summary-open:focus-visible, .sms-summary-menu-button:focus-visible, .sms-workspace-toolbar button:focus-visible { outline: 2px solid var(--primary, #216892); outline-offset: 2px; }
+@media (max-width: 680px) { .sms-message-bubble { width: 95%; } .sms-workspace-toolbar { align-items: stretch; } .sms-workspace-toolbar select { width: 100%; } }
+
+.sms-client-row { flex-wrap: wrap; align-items: flex-end; }
+.sms-client-row .sms-recipient-wrap { flex: 1 1 210px; min-width: 0; }
+.sms-client-view-select { display: grid; gap: 4px; flex: 0 1 205px; color: var(--text-secondary, #667789); font-size: 11px; font-weight: 650; }
+.sms-client-view-select select { width: 100%; min-height: 35px; }
+@media (max-width: 580px) { .sms-client-view-select { flex: 1 1 100%; } }
+
+/* Printable communication record: preserve the on-screen SMS design. */
+.sms-print-sheet { display:none }
+@media print {
+  @page { size:A4; margin:14mm }
+  body * { visibility:hidden !important }
+  .sms-print-sheet, .sms-print-sheet * { visibility:visible !important }
+  .sms-print-sheet { display:block !important;position:absolute;top:0;left:0;right:0;width:100%;padding:0;background:#fff;color:#172b3d;font:11px/1.4 Arial,sans-serif }
+  .sms-print-sheet h1 { font-size:18px;margin:0 0 12px }
+  .sms-print-sheet p { font-size:11px;margin:4px 0 10px }
+  .sms-print-sheet table { width:100%;border-collapse:collapse;table-layout:fixed }
+  .sms-print-sheet th,.sms-print-sheet td { border:1px solid #9daab7;padding:7px;vertical-align:top;overflow-wrap:anywhere;text-align:left }
+  .sms-print-sheet th { background:#eaf0f5 !important }
+  .sms-print-sheet tr { break-inside:avoid;page-break-inside:avoid }
+  .sms-print-footer { margin-top:15px !important;font-size:10px !important }
+  .app-shell,.main-content,.sms-record-panel { display:block!important;overflow:visible!important;background:#fff!important;box-shadow:none!important }
+}
+
+
+/* Dashboard-inspired tactile 2.5D summary cards, without changing SMS data or actions. */
+.sms-summary { gap: 18px; margin-bottom: 24px; }
+.sms-summary > .sms-summary-interactive {
+  --sms-card-tone: #5688ad;
+  position: relative; isolation: isolate; overflow: visible;
+  min-height: 134px; border: 1px solid color-mix(in srgb, var(--sms-card-tone) 34%, white);
+  border-bottom: 3px solid color-mix(in srgb, var(--sms-card-tone) 46%, white);
+  border-radius: 19px;
+  background-image: linear-gradient(148deg, rgba(255,255,255,.90), rgba(255,255,255,.33) 60%, rgba(255,255,255,.05));
+  box-shadow: 0 10px 0 -5px color-mix(in srgb, var(--sms-card-tone) 19%, white),
+              0 16px 26px -12px rgba(28,55,84,.23),
+              0 4px 9px rgba(29,56,86,.08), inset 0 2px 0 rgba(255,255,255,.96);
+  transform: translateY(0);
+  transition: transform .18s ease, filter .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.sms-summary .sms-summary-sent { --sms-card-tone: #508dbd; }
+.sms-summary .sms-summary-received { --sms-card-tone: #4b9b75; }
+.sms-summary .sms-summary-unread { --sms-card-tone: #d9a043; }
+.sms-summary .sms-summary-alert { --sms-card-tone: #ce786f; }
+.sms-summary .sms-summary-open { min-height: 131px; padding: 25px 52px 25px 24px; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 10px; align-items: center; }
+.sms-summary .sms-summary-open > span {
+  grid-column: 1; font: 750 clamp(16px,1.45vw,19px)/1.23 "Segoe UI",Inter,system-ui,sans-serif;
+  letter-spacing: -.025em; color: #243e55;
+}
+.sms-summary .sms-summary-open > strong {
+  grid-column: 2; margin: 0; font: 800 clamp(34px,3vw,43px)/1 "Segoe UI",Inter,system-ui,sans-serif;
+  letter-spacing: -.06em; font-variant-numeric: tabular-nums; color: #173b57;
+}
+.sms-summary .sms-summary-options { z-index: 6; }
+@media (hover: hover) and (pointer: fine) {
+  .sms-summary > .sms-summary-interactive:hover {
+    transform: translateY(3px);
+    filter: none;
+    box-shadow: 0 5px 0 -3px color-mix(in srgb, var(--sms-card-tone) 23%, white),
+                0 9px 17px -10px rgba(28,55,84,.25), inset 0 2px 6px rgba(44,70,96,.07);
+  }
+}
+.sms-summary > .sms-summary-interactive:has(.sms-summary-open:active) {
+  transform: translateY(6px) scale(.992); filter: brightness(.965) saturate(1.09);
+  box-shadow: 0 2px 0 -1px color-mix(in srgb, var(--sms-card-tone) 23%, white),
+              0 3px 7px rgba(28,55,84,.15), inset 0 3px 9px rgba(44,70,96,.13);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sms-summary > .sms-summary-interactive { transition: none; }
+}
+
+
+/* Colour-aware SMS button feedback: blue sent, green received, red unread. */
+.sms-summary .sms-summary-unread,
+.sms-summary .sms-summary-alert { --sms-card-tone: #c96a68; }
+.sms-summary > .sms-summary-interactive {
+  background-color: color-mix(in srgb, var(--sms-card-tone) 12%, white);
+  background-image: linear-gradient(145deg, rgba(255,255,255,.82), rgba(255,255,255,.12));
+}
+/* Hover never recolours the card or its inner button. */
+.sms-summary .sms-summary-open:hover,
+.sms-summary .sms-summary-open:focus-visible {
+  background: transparent;
+  color: inherit;
+}
+.sms-summary > .sms-summary-interactive:has(.sms-summary-open:active) {
+  background-color: color-mix(in srgb, var(--sms-card-tone) 86%, #173b57);
+  background-image: linear-gradient(145deg, rgba(255,255,255,.14), rgba(0,0,0,.17));
+  border-color: color-mix(in srgb, var(--sms-card-tone) 90%, #142b3b);
+  filter: none;
+}
+.sms-summary > .sms-summary-interactive:has(.sms-summary-open:active) .sms-summary-open > span,
+.sms-summary > .sms-summary-interactive:has(.sms-summary-open:active) .sms-summary-open > strong {
+  color: white;
+}
+
+/* Independent compose and read-only message viewer. */
+.sms-compose-view-layout { display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.88fr);gap:14px;align-items:start;margin-bottom:16px; }
+.sms-compose-view-layout > .panel { min-width:0;margin:0; }
+.sms-inline-preview { min-height:360px; }
+.sms-inline-preview .panel-heading {display:flex;justify-content:space-between;align-items:center;gap:12px;}
+.sms-preview-blank {min-height:270px;display:grid;place-items:center;border:1px dashed #cbdce8;border-radius:12px;color:#647c90;text-align:center;padding:16px;background:#f8fbfd;}
+.sms-inline-messages {display:grid;gap:10px;max-height:600px;overflow:auto;overscroll-behavior:contain;border-radius:12px;padding:10px;background:#f6fafc;}
+.sms-inline-messages .sms-message-bubble {width:min(95%,520px);}
+/* The whole header now floats and depresses via the shared Dashboard effect.
+   Don't also move its title button: double movement feels inconsistent. */
+.sms-page-header .sms-title-toggle {
+  cursor:pointer;transition:background-color .14s ease;border-radius:11px;padding:7px 12px;
+}
+@media (hover:hover) and (pointer:fine) {
+ .sms-page-header .sms-title-toggle:hover {background:rgba(38,113,152,.045);}
+}
+.sms-page-header .sms-title-toggle:active {background:rgba(38,113,152,.08);}
+@media(max-width:930px) {.sms-compose-view-layout {grid-template-columns:minmax(0,1fr);}.sms-inline-preview {min-height:230px;}.sms-preview-blank{min-height:150px;}}
+@media(prefers-reduced-motion:reduce){.sms-page-header .sms-title-toggle{transition:none;}}
+
+/* Refined A4 SMS record export: typography, information hierarchy and print legibility. */
+@media print {
+  @page { size:A4 portrait; margin:14mm 13mm 16mm; }
+  .sms-print-sheet {font:10.5px/1.5 "Segoe UI",Arial,sans-serif!important;color:#203449!important;}
+  .sms-print-header {padding:0 0 15px!important;margin:0 0 14px!important;border-bottom:3px solid #27678d!important;}
+  .sms-print-brand {font-size:10px!important;font-weight:800!important;letter-spacing:.12em!important;color:#21658d!important;}
+  .sms-print-brand span {font-size:9px!important;color:#567083!important;padding-left:8px!important;}
+  .sms-print-sheet .sms-print-header h1 {font-size:24px!important;line-height:1.2!important;letter-spacing:-.035em!important;margin:9px 0 5px!important;color:#183d59!important;}
+  .sms-print-subtitle {font-size:11px!important;color:#5b7184!important;margin:0!important;}
+  .sms-print-meta {display:grid!important;grid-template-columns:1fr 1fr!important;gap:11px 18px!important;padding:14px!important;margin:0 0 17px!important;border:1px solid #d9e5ed!important;border-radius:9px!important;background:#f2f7fb!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .sms-print-meta > div {min-width:0!important;display:flex!important;flex-direction:column!important;gap:4px!important;}
+  .sms-print-meta span {font-size:8px!important;font-weight:800!important;letter-spacing:.075em!important;color:#627d90!important;}
+  .sms-print-meta strong {font-size:11px!important;font-weight:700!important;color:#1a405a!important;overflow-wrap:anywhere!important;}
+  .sms-print-sheet table {border-collapse:separate!important;border-spacing:0!important;width:100%!important;table-layout:fixed!important;}
+  .sms-print-sheet thead {display:table-header-group!important;}
+  .sms-print-sheet th {padding:11px 8px!important;border:0!important;background:#255e83!important;color:white!important;font-size:9px!important;font-weight:800!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .sms-print-sheet td {padding:10px 8px!important;border:0!important;border-bottom:1px solid #d9e4ec!important;color:#243b4c!important;line-height:1.48!important;}
+  .sms-print-sheet tbody tr:nth-child(even) td {background:#f5f9fc!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .sms-print-sheet th:nth-child(1) {width:19%;}
+  .sms-print-sheet th:nth-child(2) {width:12%;}
+  .sms-print-sheet th:nth-child(3) {width:37%;}
+  .sms-print-sheet th:nth-child(4) {width:20%;}
+  .sms-print-sheet th:nth-child(5) {width:12%;}
+  .sms-print-sheet td div {font-size:9px!important;color:#65798a!important;margin-top:3px!important;}
+  .sms-print-footer {display:flex!important;justify-content:space-between!important;gap:18px!important;border-top:1px solid #ccdce7!important;padding-top:11px!important;margin-top:20px!important;color:#607589!important;font-size:9px!important;}
+  .sms-print-footer strong {color:#265c80!important;white-space:nowrap!important;}
+}
+
+/* Restore clear SMS workspace colour separation and chat reading hierarchy. */
+.sms-compose-view-layout > .panel {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--primary,#216892) 5%, white), var(--card-bg,#fff) 68%);
+  border: 1px solid color-mix(in srgb, var(--primary,#216892) 22%, #e1e9ef);
+}
+.sms-compose-view-layout .sms-inline-preview {
+  background: linear-gradient(150deg, #edf6fc 0%, #ffffff 52%, #f1f8fb 100%);
+}
+.sms-compose-view-layout .sms-inline-messages {
+  background: linear-gradient(140deg,#e6f0f8,#f1f7fb 60%,#e9f2f8);
+  border: 1px solid #cddfeb;
+  min-height: 260px;
+  align-content: start;
+}
+.sms-compose-view-layout .sms-message-bubble {
+  box-shadow: 0 3px 11px rgba(36,79,111,.09);
+}
+.sms-compose-view-layout .sms-message-bubble.is-sent {
+  background:#d8eefa;
+  border-color:#9fc8e2;
+  color:#173d57;
+}
+.sms-compose-view-layout .sms-message-bubble.is-received {
+  background:#e6f5e9;
+  border-color:#b6dec1;
+  color:#224c35;
+}
+.sms-compose-view-layout .sms-preview-blank {
+  background:#eef5fa;
+}
+
+/* Gentle warmth around the two SMS workspace panels. Keep the form and messages easy to read. */
+.sms-compose-view-layout {
+  background: #fff8df;
+  border: 1px solid #f1e3b5;
+  border-radius: 17px;
+  padding: 14px;
+}
+.sms-compose-view-layout > .panel,
+.sms-compose-view-layout .sms-inline-preview {
+  background: linear-gradient(145deg, #fffaf0 0%, #fffdf8 68%, #ffffff 100%);
+  border-color: #eadba9;
+}
+.sms-compose-view-layout .sms-inline-messages {
+  background: #fffdf6;
+  border: 1px solid #ede3c4;
+}
+.sms-compose-view-layout .sms-message-bubble.is-sent {
+  background: #f1f7fc;
+  border-color: #d4e7f5;
+  color: #253f52;
+}
+.sms-compose-view-layout .sms-message-bubble.is-received {
+  background: #f2f9f2;
+  border-color: #d6e9d9;
+  color: #2b4836;
+}
+.sms-compose-view-layout .sms-preview-blank {
+  background: #fffdf6;
+  border-color: #e7dcbf;
+}
+
+/* Keep Create SMS white; retain the gentle yellow treatment on Message Viewer only. */
+.sms-compose-view-layout {
+  background: #ffffff;
+  border-color: #e1e7eb;
+}
+.sms-compose-view-layout > .sms-create-panel {
+  background: #fffdf2;
+  border-color: #eee2bb;
+}
+
+/* Message Viewer: white outer panel, retain warm yellow inside the message list. */
+.sms-compose-view-layout > .sms-inline-preview {
+  background: #ffffff;
+  border-color: #dce5eb;
+}
+.sms-compose-view-layout .sms-inline-messages {
+  background: #fffdf6;
+}
+
+/* When Message Viewer is hidden, Create SMS uses the full workspace width. */
+.sms-compose-view-layout.is-viewer-hidden { grid-template-columns: minmax(0, 1fr); }
+.sms-viewer-restore { display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-3px 0 16px; }
+.sms-viewer-restore span {font-size:12px;color:var(--text-secondary,#667789);}
